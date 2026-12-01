@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 10
 excerpt: "On a Saturday afternoon in June 1873, in Leiden, a man who had once not been allowed to sit university examinations defended his doctoral thesis, “On the Continuity of the Gaseous and Liquid States.” His equation was never numerically accurate, but it wrote gas and liquid into the same formula, and thirty-five years later Onnes followed its path to turn helium into a liquid."
-draft: true
 ---
 
 **Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles

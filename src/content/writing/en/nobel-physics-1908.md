@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 8
 excerpt: "In December 1908, in Stockholm, Lippmann wet a color plate and all the color was gone; after a minute, the colors came back one after another. His colors were not pigment, but a stack of thin layers left by the standing wave that light set up in the sensitive layer."
-draft: true
 ---
 
 **Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles

@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 9
 excerpt: "In December 1901, in Newfoundland, Marconi heard three short dots in his earphone, said to have been sent from the other side of the Atlantic. Eight years later he shared the Nobel Prize in Physics with Braun: one sent the telegraph farther year by year, the other worked out why the spark let the waves swing only a few times before they died away."
-draft: true
 ---
 
 **Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
