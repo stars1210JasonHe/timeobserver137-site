@@ -157,6 +157,38 @@ const seriesHref = series ? (en ? `/series/${series.id}/` : `/zh/series/${series
     font-style: normal;
     margin-top: 0.4em;
   }
+  /* 2026-12-01 (Yeqiu: captions and references "look no different from the body").
+     Markdown renders an image and its caption as TWO paragraphs, <p><img></p><p><em>…</em></p>,
+     so the `img + em` rule above never matched them. Audited on dist before this change
+     (154 article pages): 770 caption paragraphs match, all of them captions; 0 numbered
+     captions missed; 0 matched paragraphs carry loose text outside the <em>. */
+  .article p:has(> img:only-child) + p:has(> em:only-child) {
+    margin-top: 0.4em;
+    text-align: center;
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--color-muted);
+  }
+  .article p:has(> img:only-child) + p:has(> em:only-child) > em {
+    font-style: normal;
+  }
+  /* References: everything after the references heading (41 pages; the only later
+     h2 is an "image sources" list, which belongs with it). */
+  .article h2:is(#参考来源, #references, #sources) ~ * {
+    font-size: 0.875rem;
+    line-height: 1.7;
+    color: var(--color-muted);
+  }
+  .article h2:is(#参考来源, #references, #sources) ~ * + * {
+    margin-top: 0.6em;
+  }
+  .article h2:is(#参考来源, #references, #sources) ~ h2 {
+    font-size: 1.1rem;
+    margin-top: 1.8em;
+  }
+  .article h2:is(#参考来源, #references, #sources) ~ ol li + li {
+    margin-top: 0.35em;
+  }
   .article pre {
     overflow-x: auto;
     border: 1px solid var(--color-line);
