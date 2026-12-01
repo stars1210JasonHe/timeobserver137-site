@@ -528,31 +528,31 @@ The next episode is 1906, J. J. Thomson: the one who in 1905 had 13 nominations 
 
 Numbered in order of first appearance in the main text. [primary] = original documents, newspapers and periodicals of the time, or institutions' own catalogue records; [secondary] = later research, reference works or retellings.
 
-1. P. Lenard, Über Kathodenstrahlen (On Cathode Rays), Nobel lecture, 1906-05-28, nobelprize.org (the official website's English translation; the German original not checked) [primary]
-2. A. Lindstedt, presentation speech, 1905-12-10, nobelprize.org [primary]
-3. A. Einstein, Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Ann. d. Phys. 17 (1905), p.145 (archive.org sim_annalen-der-physik_1905_17_1) [primary]
+1. P. Lenard, Über Kathodenstrahlen (On Cathode Rays), Nobel lecture, 1906-05-28, nobelprize.org (the official website's English translation; the German original not checked) [primary]: <https://www.nobelprize.org/prizes/physics/1905/lenard/lecture/>
+2. A. Lindstedt, presentation speech, 1905-12-10, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1905/ceremony-speech/>
+3. A. Einstein, Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Ann. d. Phys. 17 (1905), p.145 (archive.org sim_annalen-der-physik_1905_17_1) [primary]: <https://archive.org/details/sim_annalen-der-physik_1905_17_1>
 4. Nature 137 (1936), pp.92–93 (the naming of the Philipp Lenard Institute) [primary]
 5. W. Crookes, Strahlende Materie (German translation of the 1879 lecture) [primary]
-6. H. Hertz, Ueber den Durchgang der Kathodenstrahlen durch dünne Metallschichten, Wied. Ann. 45 (1892), pp.28–32 (archive.org sim_annalen-der-physik_1892_45_1) [primary]
-7. P. Lenard, Ueber Kathodenstrahlen in Gasen von atmosphärischem Druck und im äussersten Vacuum, Wied. Ann. 51 (1894), pp.225–267, plate IV (archive.org sim_annalen-der-physik_1894_51_2, _51_4) [primary]
-8. P. Lenard, Ueber die magnetische Ablenkung der Kathodenstrahlen, Wied. Ann. 52 (1894), pp.23–33 (archive.org sim_annalen-der-physik_1894_52_5) [primary]
-9. H. Hertz, The Principles of Mechanics, Miscellaneous Papers (English translations), with Lenard's prefaces, the latter signed 1895-02 (archive.org principlesofmech00hertuoft, miscellaneouspap00hertuoft) [primary]
+6. H. Hertz, Ueber den Durchgang der Kathodenstrahlen durch dünne Metallschichten, Wied. Ann. 45 (1892), pp.28–32 (archive.org sim_annalen-der-physik_1892_45_1) [primary]: <https://archive.org/details/sim_annalen-der-physik_1892_45_1>
+7. P. Lenard, Ueber Kathodenstrahlen in Gasen von atmosphärischem Druck und im äussersten Vacuum, Wied. Ann. 51 (1894), pp.225–267, plate IV (archive.org sim_annalen-der-physik_1894_51_2, _51_4) [primary]: <https://archive.org/details/sim_annalen-der-physik_1894_51_2>
+8. P. Lenard, Ueber die magnetische Ablenkung der Kathodenstrahlen, Wied. Ann. 52 (1894), pp.23–33 (archive.org sim_annalen-der-physik_1894_52_5) [primary]: <https://archive.org/details/sim_annalen-der-physik_1894_52_5>
+9. H. Hertz, The Principles of Mechanics, Miscellaneous Papers (English translations), with Lenard's prefaces, the latter signed 1895-02 (archive.org principlesofmech00hertuoft, miscellaneouspap00hertuoft) [primary]: <https://archive.org/details/principlesofmech00hertuoft>
 10. W. C. Röntgen, Ueber eine neue Art von Strahlen (the first paper, 1895), §1, §10 [primary]
 11. Royal Society archives NLB/13/697 (Rumford Medal 1896, Frankland to Lenard) [primary, institutional]
 12. F. Schönbeck, Lenard, Philipp, Neue Deutsche Biographie 14 (1985), pp.193–195 (deutsche-biographie.de; MDZ scan of the printed volume bsb00016332) [secondary; the "oases" sentence is Lenard's own words]
-13. Les Prix Nobel en 1905 (Stockholm, 1907), p.7 (laureates not present), pp.69–70 (biography) (archive.org lesprixnobel00clevgoog) [primary]
+13. Les Prix Nobel en 1905 (Stockholm, 1907), p.7 (laureates not present), pp.69–70 (biography) (archive.org lesprixnobel00clevgoog) [primary]: <https://archive.org/details/lesprixnobel00clevgoog>
 14. P. Lenard, Ueber die Electricität der Wasserfälle, Wied. Ann. 46 (1892), pp.584–636, signed "Bonn … Mai 1892" [primary]
-15. Official Nobel Prize: Lenard's biography and facts pages, nobelprize.org (the biography was rewritten later, so it is used as secondary) [secondary, institutional]
+15. Official Nobel Prize: Lenard's biography and facts pages, nobelprize.org (the biography was rewritten later, so it is used as secondary) [secondary, institutional]: <https://www.nobelprize.org/prizes/physics/1905/lenard/biographical/> · <https://www.nobelprize.org/prizes/physics/1905/lenard/facts/>
 16. German Historical Museum LeMO, Philipp Lenard (2014); the University of Kiel's directory of professors [secondary]
 17. Berliner Tageblatt, 1922-06-28 evening edition, p.1, Zwischenfall an der Heidelberger Universität; 1922-06-25 morning edition, p.2 (the assassination of Rathenau) [primary]
-18. J. J. Thomson, Cathode Rays, Phil. Mag. (5) 44 (1897), pp.293–316, p.310 (archive.org londonedinburg5441897lond) [primary]
+18. J. J. Thomson, Cathode Rays, Phil. Mag. (5) 44 (1897), pp.293–316, p.310 (archive.org londonedinburg5441897lond) [primary]: <https://archive.org/details/londonedinburg5441897lond>
 19. E. Rutherford, Phil. Mag. 21 (1911), p.669; H. Geiger, E. Marsden, On a Diffuse Reflection of the α-Particles, Proc. Roy. Soc. A 82 (1909), pp.495–500 [primary]
-20. P. Lenard, Über die Absorption von Kathodenstrahlen verschiedener Geschwindigkeit, Ann. d. Phys. 12 (1903), pp.714–744 (the platinum-block sentence is on p.739) (archive.org sim_annalen-der-physik_1903_12_4) [primary]
-21. P. Lenard, Ueber die lichtelektrische Wirkung, Ann. d. Phys. 8 (1902), pp.149–198 (archive.org sim_annalen-der-physik_1902_8_1) [primary]
-22. R. A. Millikan, A Direct Photoelectric Determination of Planck's "h", Phys. Rev. 7 (1916), pp.355–388 (archive.org sim_physical-review_1916-03_7_3) [primary]
+20. P. Lenard, Über die Absorption von Kathodenstrahlen verschiedener Geschwindigkeit, Ann. d. Phys. 12 (1903), pp.714–744 (the platinum-block sentence is on p.739) (archive.org sim_annalen-der-physik_1903_12_4) [primary]: <https://archive.org/details/sim_annalen-der-physik_1903_12_4>
+21. P. Lenard, Ueber die lichtelektrische Wirkung, Ann. d. Phys. 8 (1902), pp.149–198 (archive.org sim_annalen-der-physik_1902_8_1) [primary]: <https://archive.org/details/sim_annalen-der-physik_1902_8_1>
+22. R. A. Millikan, A Direct Photoelectric Determination of Planck's "h", Phys. Rev. 7 (1916), pp.355–388 (archive.org sim_physical-review_1916-03_7_3) [primary]: <https://archive.org/details/sim_physical-review_1916-03_7_3>
 23. Checks: physical constants taken from CODATA 2018 (Faraday constant, electron charge-to-mass ratio); the derivation checked by Abel (physics-check-script-1905-v0.1/v0.2, verify_s6.py); the numbers in this article independently recomputed by Euler [secondary]
 24. Lenard's Nobel diploma and medal, held in the archives of the Deutsches Museum, photographed by Burkhard Mücke (Wikimedia Commons, CC BY 4.0) [primary, institutional]
-25. Nobel nomination archive, physics prize 1901, 1904, 1905, 1921, 1923, 1924, nobelprize.org/nomination/archive [primary, institutional]
+25. Nobel nomination archive, physics prize 1901, 1904, 1905, 1921, 1923, 1924, nobelprize.org/nomination/archive [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1901> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1904> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1905> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1921> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1923> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1924>
 26. R. W. Wood, The n-Rays, Nature 70 (1904), pp.530–531 (only the bibliographic record checked) [primary]
 27. Nobel Foundation prize amount table; official Nobel data API prizeAmount [primary]
 28. The Collected Papers of Albert Einstein, vol. 1, English translation, p.35 (Mileva 1897), p.174 (Einstein 1901) [primary (in English translation)]
@@ -565,5 +565,5 @@ Numbered in order of first appearance in the main text. [primary] = original doc
 35. P. Lenard, Great Men of Science (New York, 1938, translated from the 2nd German edition), p.347; Große Naturforscher, 6th edition (München, 1943), title page [primary; a Nazi-era publication]
 36. Deutschtum im Ausland 25 (1942), p.173 (the honors at 80) [primary]
 37. USGS Gazetteer of Planetary Nomenclature, entry Lenard (Feature 14503): "Name dropped on August 12, 2020" [primary, institutional]
-38. W. D. Coolidge, High Voltage Cathode Rays Outside the Generating Tube, Science 62 (1925-11-13), pp.441–442 (archive.org sim_science_1925-11-13_62) [primary]
+38. W. D. Coolidge, High Voltage Cathode Rays Outside the Generating Tube, Science 62 (1925-11-13), pp.441–442 (archive.org sim_science_1925-11-13_62) [primary]: <https://archive.org/details/sim_science_1925-11-13_62_1611>
 39. IAEA, Use of Mathematical Modelling in Electron Beam Processing: A Guidebook (Radiation Technology Series No. 1, Vienna, 2010), p.3, p.6 (the titanium window of the electron beam; the book does not use the term "Lenard window") [secondary, institutional]

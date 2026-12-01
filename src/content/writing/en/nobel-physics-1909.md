@@ -698,41 +698,41 @@ The next episode is 1910, van der Waals, awarded for his work on the equation of
 
 Numbered in order of first appearance in the main text. [primary] = original documents, newspapers and periodicals of the time, or institutions' own catalogue records; [secondary] = later research, reference works or retellings.
 
-1. G. Marconi, letter to the New York Herald, reprinted in Electrical World and Engineer 38(25) (1901-12-21), p.1024, with the editors' report in the same issue, p.1023 (archive.org sim_electrical-world_1901-12-21_38_25, leaf n13) [primary]
-2. Official Nobel Prize: the 1909 physics prize facts page (prize motivation, the two laureates' affiliations), presentation speech page (H. Hildebrand), Marconi's and Braun's Nobel lecture pages, nobelprize.org [primary, institutional]
-3. G. Marconi, Wireless Telegraphic Communication, Nobel lecture (1909-12-11), nobelprize.org/uploads/2018/06/marconi-lecture.pdf, PDF p.1, p.8, p.12–14, p.18 and others [primary]
-4. F. Braun, Electrical Oscillations and Wireless Telegraphy, Nobel lecture (1909-12-11), nobelprize.org/uploads/2018/06/braun-lecture.pdf, PDF p.1–3, p.6, p.9, p.20 [primary]
-5. Official Nobel Prize: the biographies of Marconi and Braun, nobelprize.org (used as secondary) [secondary, institutional]
+1. G. Marconi, letter to the New York Herald, reprinted in Electrical World and Engineer 38(25) (1901-12-21), p.1024, with the editors' report in the same issue, p.1023 (archive.org sim_electrical-world_1901-12-21_38_25, leaf n13) [primary]: <https://archive.org/details/sim_electrical-world_1901-12-21_38_25>
+2. Official Nobel Prize: the 1909 physics prize facts page (prize motivation, the two laureates' affiliations), presentation speech page (H. Hildebrand), Marconi's and Braun's Nobel lecture pages, nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1909/marconi/facts/> · <https://www.nobelprize.org/prizes/physics/1909/ceremony-speech/> · <https://www.nobelprize.org/prizes/physics/1909/marconi/lecture/> · <https://www.nobelprize.org/prizes/physics/1909/braun/lecture/>
+3. G. Marconi, Wireless Telegraphic Communication, Nobel lecture (1909-12-11), nobelprize.org/uploads/2018/06/marconi-lecture.pdf, PDF p.1, p.8, p.12–14, p.18 and others [primary]: <https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf>
+4. F. Braun, Electrical Oscillations and Wireless Telegraphy, Nobel lecture (1909-12-11), nobelprize.org/uploads/2018/06/braun-lecture.pdf, PDF p.1–3, p.6, p.9, p.20 [primary]: <https://www.nobelprize.org/uploads/2018/06/braun-lecture.pdf>
+5. Official Nobel Prize: the biographies of Marconi and Braun, nobelprize.org (used as secondary) [secondary, institutional]: <https://www.nobelprize.org/prizes/physics/1909/marconi/biographical/> · <https://www.nobelprize.org/prizes/physics/1909/braun/biographical/>
 6. H. Hertz, Electric Waves (English translation by D. E. Jones, 1893), p.41, p.132–133 [primary]
-7. J. J. Fahie, A History of Wireless Telegraphy (Blackwood, 1901), Appendix E, the full text of Marconi's British patent no. 12,039 of 1896, reset (archive.org historywirelesst00fahirich) [primary (reset text)]
+7. J. J. Fahie, A History of Wireless Telegraphy (Blackwood, 1901), Appendix E, the full text of Marconi's British patent no. 12,039 of 1896, reset (archive.org historywirelesst00fahirich) [primary (reset text)]: <https://archive.org/details/historywirelesst00fahirich>
 8. Treccani encyclopedia, entry on Marconi [secondary]
 9. Museum of the History of Science, Oxford, Coherer Receiver (Inv. 86390) description page, hsm.ox.ac.uk [secondary, institutional]
-10. Science Museum, London, collection records co35556, co36025, collection.sciencemuseumgroup.org.uk [secondary, institutional]
-11. G. Marconi, The Progress of Electric Space Telegraphy (1902-06-13), Notices of the Proceedings of the Royal Institution 17, p.208 (archive.org noticesofproceed1719roya, leaf n247) [primary]
+10. Science Museum, London, collection records co35556, co36025, collection.sciencemuseumgroup.org.uk [secondary, institutional]: <https://collection.sciencemuseumgroup.org.uk/objects/co35556> · <https://collection.sciencemuseumgroup.org.uk/objects/co36025>
+11. G. Marconi, The Progress of Electric Space Telegraphy (1902-06-13), Notices of the Proceedings of the Royal Institution 17, p.208 (archive.org noticesofproceed1719roya, leaf n247) [primary]: <https://archive.org/details/noticesofproceed1719roya>
 12. F. Braun, article on conduction in metal sulfides, Annalen der Physik und Chemie 153 (1874), p.557 [primary]
-13. F. Braun, Drahtlose Telegraphie durch Wasser und Luft (Veit & Comp., Leipzig, 1901), pp.35–37 (archive.org drahtlosetelegr00braugoog) [primary]
+13. F. Braun, Drahtlose Telegraphie durch Wasser und Luft (Veit & Comp., Leipzig, 1901), pp.35–37 (archive.org drahtlosetelegr00braugoog) [primary]: <https://archive.org/details/drahtlosetelegr00braugoog>
 14. IEEE milestone descriptions (Marconi 1894–1895, Popov 1895, Bose 1895) [secondary, institutional]
-15. M. Scott, J. Wild, Astronomy & Geophysics 66(2) (2025), centaur.reading.ac.uk/121830/, citing J. A. Ratcliffe, Proc. IEE 121 (1974) [secondary]
+15. M. Scott, J. Wild, Astronomy & Geophysics 66(2) (2025), centaur.reading.ac.uk/121830/, citing J. A. Ratcliffe, Proc. IEE 121 (1974) [secondary]: <https://centaur.reading.ac.uk/121830/>
 16. Neue Deutsche Biographie, entry on Braun (by J. Zenneck, 1955) [secondary]
 17. Brooklyn Daily Eagle (1915-05-16), via a transcription on teslauniverse.com [primary (transcription)]
 18. The New York Times (1918-04-22), Braun's obituary [primary]
 19. Chicago Tribune (1909-01-25), front page [primary]
-20. Electrical Review and Western Electrician 54(5) (1909-01-30), p.197, To the Credit of the Wireless (archive.org sim_factory_1909-01-30_54_5) [primary]
-21. Electrical World 53(5) (1909-01-28), p.254, editorial C. Q. D. (archive.org sim_electrical-world_1909-01-28_53_5) [primary]
-22. Electrical Review and Western Electrician 57(6) (1910-08-06), p.254, The Wireless as a Police Help (archive.org sim_factory_1910-08-06_57_6) [primary]
-23. The New York Times (1910-08-01) (archive.org sim_new-york-times_the-new-york-times_1910-08-01_59_19182) [primary]
-24. Trial of Hawley Harvey Crippen (1920), Appendix A, reprinting the Daily Mail of 1910-07-31 (archive.org trialofhawleyhar00cripiala) [primary]
-25. Nobel nomination archive, physics prize 1909 (49 entries), nobelprize.org/nomination/archive, the Granqvist entry show.php?id=461 [primary, institutional]
-26. Les Prix Nobel en 1909 (bound with 1908 and 1910, archive.org lesprixnobel1908nobe): the Academy's decision, the time of the ceremony, the attendance list, the banquet speeches [primary]
+20. Electrical Review and Western Electrician 54(5) (1909-01-30), p.197, To the Credit of the Wireless (archive.org sim_factory_1909-01-30_54_5) [primary]: <https://archive.org/details/sim_factory_1909-01-30_54_5>
+21. Electrical World 53(5) (1909-01-28), p.254, editorial C. Q. D. (archive.org sim_electrical-world_1909-01-28_53_5) [primary]: <https://archive.org/details/sim_electrical-world_1909-01-28_53_5>
+22. Electrical Review and Western Electrician 57(6) (1910-08-06), p.254, The Wireless as a Police Help (archive.org sim_factory_1910-08-06_57_6) [primary]: <https://archive.org/details/sim_factory_1910-08-06_57_6>
+23. The New York Times (1910-08-01) (archive.org sim_new-york-times_the-new-york-times_1910-08-01_59_19182) [primary]: <https://archive.org/details/sim_new-york-times_the-new-york-times_1910-08-01_59_19182>
+24. Trial of Hawley Harvey Crippen (1920), Appendix A, reprinting the Daily Mail of 1910-07-31 (archive.org trialofhawleyhar00cripiala) [primary]: <https://archive.org/details/trialofhawleyhar00cripiala>
+25. Nobel nomination archive, physics prize 1909 (49 entries), nobelprize.org/nomination/archive, the Granqvist entry show.php?id=461 [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1909> · <https://www.nobelprize.org/nomination/archive/show.php?id=461>
+26. Les Prix Nobel en 1909 (bound with 1908 and 1910, archive.org lesprixnobel1908nobe): the Academy's decision, the time of the ceremony, the attendance list, the banquet speeches [primary]: <https://archive.org/details/lesprixnobel1908nobe>
 27. Nobel Foundation prize amount table; official Nobel data API prizeAmount [primary]
-28. Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (1943-06-21), full text at Cornell Law School's LII [primary]
-29. PBS, pbs.org/tesla/ll/ll_whoradio.html [secondary]
+28. Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (1943-06-21), full text at Cornell Law School's LII [primary]: <https://www.law.cornell.edu/supremecourt/text/320/1>
+29. PBS, pbs.org/tesla/ll/ll_whoradio.html [secondary]: <https://www.pbs.org/tesla/ll/ll_whoradio.html>
 30. US Senate Titanic inquiry record (from 1912-04-19), transcription at titanicinquiry.org [primary (transcription)]
 31. Electrical World (1915-05-15), p.1263; The New York Times (1915-05-07) [primary]
 32. Wikimedia Commons, Nobelpreis_Ferdinand_Braun_1.jpg (photo by B. Mücke, 2024) [secondary]
 33. The Christian Science Monitor (1923-09-17); Gazzetta Ufficiale del Regno d'Italia (1930-09-24), no. 223, p.3798 [primary]
 34. The Manchester Guardian (1937-07-21) [primary]
-35. Proceedings of the Institute of Radio Engineers 21(12) (1933-12), p.1752, book review (archive.org proceedings-of-the-institute-of-radio-engineers_1933-12_21_12, leaf n135) [primary]
-36. Official Nobel Prize: the 1947 physics prize facts page (Appleton) [primary, institutional]
-37. Official Nobel Prize: the 1910 physics prize facts page (van der Waals); nomination archive 1910 (58 entries) [primary, institutional]
+35. Proceedings of the Institute of Radio Engineers 21(12) (1933-12), p.1752, book review (archive.org proceedings-of-the-institute-of-radio-engineers_1933-12_21_12, leaf n135) [primary]: <https://archive.org/details/proceedings-of-the-institute-of-radio-engineers_1933-12_21_12>
+36. Official Nobel Prize: the 1947 physics prize facts page (Appleton) [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1947/appleton/facts/>
+37. Official Nobel Prize: the 1910 physics prize facts page (van der Waals); nomination archive 1910 (58 entries) [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1910/waals/facts/> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1910>
 38. Physics and numbers: Abel, physics-1909-v0.1 (verify_1909.py), and verify_1909_script.py, verify_1909_v02.py, verify_1909_socrates.py, verify_1909_groundwave.py of 2026-11-11; the numbers in this article independently recomputed by Euler (recompute_1909.py) [secondary]

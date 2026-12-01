@@ -531,36 +531,36 @@ The next episode is 1905, Lenard. In that year's nominations, J. J. Thomson had 
 
 Numbered in order of first appearance in the main text. [primary] = original documents, newspapers and periodicals of the time, or institutions' own catalogue records; [near-primary] = the narrative parts of the biography written in 1924 by Rayleigh's son (the letters printed in the book count as primary); [secondary] = later research or retellings.
 
-1. Lord Rayleigh, Density of Nitrogen, Nature 46 (1892-09-29), pp.512–513 (archive.org paper-doi-10_1038_046512c0) [primary]
-2. Lord Rayleigh, The Density of Gases in the Air and the Discovery of Argon, Nobel lecture, 1904-12, nobelprize.org [primary]
-3. R. J. Strutt (4th Baron Rayleigh), Life of John William Strutt, Third Baron Rayleigh (London: Edward Arnold, 1924), pp.4, 35–36, 53, 58–68, 102–103, 147–149, 152, 158, 174–175, 187–219, 299, 314–315, 321, 340, 372–373, 380–384 (Wellcome Collection w87hhrgj; archive.org lifeofjohnwillia0000thir) [near-primary; the letters printed in the book are primary]
-4. Science Museum, London, Two globes used in determining the densities of gases, object no. 1930-476 (collection.sciencemuseumgroup.org.uk co1475) [primary, institutional]
-5. Lord Rayleigh, On an Anomaly encountered in Determinations of the Density of Nitrogen Gas, Proc. Roy. Soc. 55 (1894), pp.340–344 (archive.org philtrans03245985) [primary]
-6. Lord Rayleigh, W. Ramsay, Argon, a New Constituent of the Atmosphere, Phil. Trans. A 186 (1895), pp.187–241 (archive.org philtrans03853788); abstract version Proc. Roy. Soc. 57, pp.265–287 [primary]
-7. Hon. J. W. Strutt, On the Light from the Sky, its Polarization and Colour, Phil. Mag. 41 (1871), pp.107–120, 274–279; On the Scattering of Light by small Particles, same volume pp.447–454 (archive.org londonedinburg4411871lond) [primary]
-8. Lord Rayleigh, On the Transmission of Light through an Atmosphere containing Small Particles in Suspension, and on the Origin of the Blue of the Sky, Phil. Mag. 47 (1899), pp.375–384; the footnote on p.376 prints Maxwell's letter of 1873-08-28 (archive.org londonedinburgh5471899lon) [primary]
-9. Lord Rayleigh, Experiments on Colour, Nature (1881); reprinted in Scientific Papers vol. 1, no. 77, pp.542–547 (archive.org scientificpaper01raylgoog) [primary]
+1. Lord Rayleigh, Density of Nitrogen, Nature 46 (1892-09-29), pp.512–513 (archive.org paper-doi-10_1038_046512c0) [primary]: <https://archive.org/details/paper-doi-10_1038_046512c0>
+2. Lord Rayleigh, The Density of Gases in the Air and the Discovery of Argon, Nobel lecture, 1904-12, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1904/strutt/lecture/>
+3. R. J. Strutt (4th Baron Rayleigh), Life of John William Strutt, Third Baron Rayleigh (London: Edward Arnold, 1924), pp.4, 35–36, 53, 58–68, 102–103, 147–149, 152, 158, 174–175, 187–219, 299, 314–315, 321, 340, 372–373, 380–384 (Wellcome Collection w87hhrgj; archive.org lifeofjohnwillia0000thir) [near-primary; the letters printed in the book are primary]: <https://archive.org/details/lifeofjohnwillia0000thir>
+4. Science Museum, London, Two globes used in determining the densities of gases, object no. 1930-476 (collection.sciencemuseumgroup.org.uk co1475) [primary, institutional]: <https://collection.sciencemuseumgroup.org.uk/objects/co1475>
+5. Lord Rayleigh, On an Anomaly encountered in Determinations of the Density of Nitrogen Gas, Proc. Roy. Soc. 55 (1894), pp.340–344 (archive.org philtrans03245985) [primary]: <https://archive.org/details/philtrans03245985>
+6. Lord Rayleigh, W. Ramsay, Argon, a New Constituent of the Atmosphere, Phil. Trans. A 186 (1895), pp.187–241 (archive.org philtrans03853788); abstract version Proc. Roy. Soc. 57, pp.265–287 [primary]: <https://archive.org/details/philtrans03853788>
+7. Hon. J. W. Strutt, On the Light from the Sky, its Polarization and Colour, Phil. Mag. 41 (1871), pp.107–120, 274–279; On the Scattering of Light by small Particles, same volume pp.447–454 (archive.org londonedinburg4411871lond) [primary]: <https://archive.org/details/londonedinburg4411871lond>
+8. Lord Rayleigh, On the Transmission of Light through an Atmosphere containing Small Particles in Suspension, and on the Origin of the Blue of the Sky, Phil. Mag. 47 (1899), pp.375–384; the footnote on p.376 prints Maxwell's letter of 1873-08-28 (archive.org londonedinburgh5471899lon) [primary]: <https://archive.org/details/londonedinburgh5471899lon>
+9. Lord Rayleigh, Experiments on Colour, Nature (1881); reprinted in Scientific Papers vol. 1, no. 77, pp.542–547 (archive.org scientificpaper01raylgoog) [primary]: <https://archive.org/details/scientificpaper01raylgoog>
 10. A. Thomas, J. D. Mollon, Visual Neuroscience 21(3) (2004) (today's use of the Rayleigh match) [secondary]
-11. Lord Rayleigh, Presidential Address, Proc. Society for Psychical Research 30 (1919), pp.275–290 (archive.org proceedingsofsoc30soci); reprinted in Scientific Papers vol. 6, no. 443 [primary]
-12. Official Nobel Prize: biographies and facts pages of Rayleigh and Ramsay, nobelprize.org [primary, institutional]
-13. W. A. Tilden, Sir William Ramsay (London: Macmillan, 1918), pp.11, 13–14, 28, 31, 41, 127–130 (archive.org sirwilliamramsay00tilduoft) [secondary; the letters printed in the book are primary]
+11. Lord Rayleigh, Presidential Address, Proc. Society for Psychical Research 30 (1919), pp.275–290 (archive.org proceedingsofsoc30soci); reprinted in Scientific Papers vol. 6, no. 443 [primary]: <https://archive.org/details/proceedingsofsoc30soci>
+12. Official Nobel Prize: biographies and facts pages of Rayleigh and Ramsay, nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1904/strutt/biographical/> · <https://www.nobelprize.org/prizes/physics/1904/strutt/facts/> · <https://www.nobelprize.org/prizes/chemistry/1904/ramsay/biographical/> · <https://www.nobelprize.org/prizes/chemistry/1904/ramsay/facts/>
+13. W. A. Tilden, Sir William Ramsay (London: Macmillan, 1918), pp.11, 13–14, 28, 31, 41, 127–130 (archive.org sirwilliamramsay00tilduoft) [secondary; the letters printed in the book are primary]: <https://archive.org/details/sirwilliamramsay00tilduoft>
 14. The magnesium experiment of W. Ramsay and P. Williams: W. Ramsay, Phil. Mag. 38, p.218 ("my late assistant, Mr. Percy Williams") [primary]
-15. Science Museum, London, the tube in which Ramsay first passed an electric discharge through argon, 1894-08-06 (co13218) [primary, institutional]
+15. Science Museum, London, the tube in which Ramsay first passed an electric discharge through argon, 1894-08-06 (co13218) [primary, institutional]: <https://collection.sciencemuseumgroup.org.uk/objects/co13218>
 16. H. Cavendish, Experiments on Air, Phil. Trans. 75 (1785), p.382 [primary]
-17. W. Ramsay, The Rare Gases of the Atmosphere, Nobel lecture (chemistry), 1904-12-12, nobelprize.org [primary]
-18. Report of the British Association for the Advancement of Science, Oxford 1894, p.614 (archive.org reportofbritisha94oxfo); Nature 50 (1894-08-16), pp.369–370 (archive.org paper-doi-10_1038_050369a0) [primary]
+17. W. Ramsay, The Rare Gases of the Atmosphere, Nobel lecture (chemistry), 1904-12-12, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/chemistry/1904/ramsay/lecture/>
+18. Report of the British Association for the Advancement of Science, Oxford 1894, p.614 (archive.org reportofbritisha94oxfo); Nature 50 (1894-08-16), pp.369–370 (archive.org paper-doi-10_1038_050369a0) [primary]: <https://archive.org/details/reportofbritisha94oxfo> · <https://archive.org/details/paper-doi-10_1038_050369a0>
 19. Punch, 1894-09-01, p.107 [primary]
 20. Letter from J. Dewar, Chemical News 70, p.87 [primary]
 21. D. Mendeleev, Nature 51 (1895-04-04), p.543 (Ramsay's Terrestrial Helium is on the same page) [primary]
 22. W. Ramsay, M. W. Travers, Proc. Roy. Soc. 63 (1898), p.407 (krypton), p.438 (neon) [primary]
 23. D. Mendeleev, An Attempt towards a Chemical Conception of the Ether (English translation, 1904), pp.22–23 (zero group) [primary]
-24. Royal Society of Chemistry, Periodic Table: Argon (rsc.org) (uses in light bulbs and welding) [secondary, institutional]
+24. Royal Society of Chemistry, Periodic Table: Argon (rsc.org) (uses in light bulbs and welding) [secondary, institutional]: <https://www.rsc.org/periodic-table/element/18/argon>
 25. NASA Earth Fact Sheet (composition of dry air: Argon 9340 ppm) [primary, institutional]
 26. G. Claude, Comptes rendus 151 (1910), p.1122 (neon tubes); I. Langmuir, U.S. Patent 1,180,159 (gas-filled lamp) [primary]
-27. Nobel nomination archive, physics prize 1902–1905, nobelprize.org/nomination/archive [primary, institutional]
-28. J. E. Cederblom, presentation speech, 1904-12-10, nobelprize.org [primary]
-29. Les Prix Nobel en 1904 (Stockholm, 1907), p.7 (the three laureates present) (archive.org lesprixnobel00clevgoog) [primary]
+27. Nobel nomination archive, physics prize 1902–1905, nobelprize.org/nomination/archive [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1902> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1903> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1904> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1905>
+28. J. E. Cederblom, presentation speech, 1904-12-10, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1904/ceremony-speech/>
+29. Les Prix Nobel en 1904 (Stockholm, 1907), p.7 (the three laureates present) (archive.org lesprixnobel00clevgoog) [primary]: <https://archive.org/details/lesprixnobel00clevgoog>
 30. Nobel Foundation, Prize amount and market value of invested capital (2023 edition); official Nobel data API prizeAmount [primary]
 31. Cambridge Digital Library, The Rayleigh Wing (PH-CAVENDISH-P-00768) [primary, institutional]
-32. A. Schuster, obituary of Rayleigh, Proc. Roy. Soc. A 98 (1921) (archive.org philtrans03649224); J. N. Collie, obituary of Ramsay, 1917 [primary]
+32. A. Schuster, obituary of Rayleigh, Proc. Roy. Soc. A 98 (1921) (archive.org philtrans03649224); J. N. Collie, obituary of Ramsay, 1917 [primary]: <https://archive.org/details/philtrans03649224>
 33. Checks: atomic weights, molar volume and the composition of dry air taken from standard data; the derivation checked by Abel (check-1904-v0.4.md, verify_script_1904.py; this section of the blog checked separately in check-blog-1904-v0.1.md, verify_blog_1904.py); the numbers in this article independently recomputed by Euler [secondary]

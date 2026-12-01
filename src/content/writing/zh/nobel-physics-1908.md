@@ -637,40 +637,40 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录。【二手】= 后人的研究、辞书或转述。
 
-1. Les Prix Nobel en 1908（Stockholm，P. A. Norstedt & Söner，1909），archive.org lesprixnobel1908nobe：李普曼诺贝尔演讲法文原文 Conférence sur la photographie des couleurs，p.2（叶 n109，打湿的实验、明胶胀大、颜色回来的顺序），生平页，出席名单，证书法文译文，证书书写人【一手】
-2. 诺贝尔奖官方：1908 年物理学奖 facts 页（获奖理由）、颁奖演说页（K. B. Hasselberg）、诺贝尔演讲英译页 Colour Photography（1908-12-14），nobelprize.org【一手·机构】
-3. 法国科学院悼词，Comptes rendus 173（1921-07-18 会议），p.113 起（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1921-07_173_3）【一手】
-4. 诺贝尔奖官方：李普曼传记，nobelprize.org（当二手用）【二手·机构】
-5. A. D. Waller，A Demonstration on Man of Electromotive Changes accompanying the Heart's Beat，Journal of Physiology 8(5)（1887-10），pp.229–234，p.229（archive.org sim_journal-of-physiology_the-journal-of-physiology_1887_8，叶 n252）【一手】
-6. 诺贝尔奖官方：亨利·贝克勒尔传记（父亲 Alexandre Edmond Becquerel），nobelprize.org【二手·机构】
-7. O. Wiener，Stehende Lichtwellen und die Schwingungsrichtung polarisirten Lichtes，Annalen der Physik und Chemie N. F. 40（1890），pp.203–243（archive.org sim_annalen-der-physik_1890_40_6，p.203 开头，pp.210–211 装置，pp.239–241 结论）【一手】
-8. G. Lippmann，La photographie des couleurs，Comptes rendus 112（1891-02-02），pp.274–275，同页 Edm. Becquerel 的发言（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1891-02-02_112_5）【一手】
-9. Nature 43，no.1111（1891-02-12），p.360，Societies and Academies，Paris（archive.org sim_nature-uk_1891-02-12_43_1111）【一手】
+1. Les Prix Nobel en 1908（Stockholm，P. A. Norstedt & Söner，1909），archive.org lesprixnobel1908nobe：李普曼诺贝尔演讲法文原文 Conférence sur la photographie des couleurs，p.2（叶 n109，打湿的实验、明胶胀大、颜色回来的顺序），生平页，出席名单，证书法文译文，证书书写人【一手】：<https://archive.org/details/lesprixnobel1908nobe>
+2. 诺贝尔奖官方：1908 年物理学奖 facts 页（获奖理由）、颁奖演说页（K. B. Hasselberg）、诺贝尔演讲英译页 Colour Photography（1908-12-14），nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1908/lippmann/facts/> · <https://www.nobelprize.org/prizes/physics/1908/ceremony-speech/> · <https://www.nobelprize.org/prizes/physics/1908/lippmann/lecture/>
+3. 法国科学院悼词，Comptes rendus 173（1921-07-18 会议），p.113 起（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1921-07_173_3）【一手】：<https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1921-07_173_3>
+4. 诺贝尔奖官方：李普曼传记，nobelprize.org（当二手用）【二手·机构】：<https://www.nobelprize.org/prizes/physics/1908/lippmann/biographical/>
+5. A. D. Waller，A Demonstration on Man of Electromotive Changes accompanying the Heart's Beat，Journal of Physiology 8(5)（1887-10），pp.229–234，p.229（archive.org sim_journal-of-physiology_the-journal-of-physiology_1887_8，叶 n252）【一手】：<https://archive.org/details/sim_journal-of-physiology_the-journal-of-physiology_1887_8>
+6. 诺贝尔奖官方：亨利·贝克勒尔传记（父亲 Alexandre Edmond Becquerel），nobelprize.org【二手·机构】：<https://www.nobelprize.org/prizes/physics/1903/becquerel/biographical/>
+7. O. Wiener，Stehende Lichtwellen und die Schwingungsrichtung polarisirten Lichtes，Annalen der Physik und Chemie N. F. 40（1890），pp.203–243（archive.org sim_annalen-der-physik_1890_40_6，p.203 开头，pp.210–211 装置，pp.239–241 结论）【一手】：<https://archive.org/details/sim_annalen-der-physik_1890_40_6>
+8. G. Lippmann，La photographie des couleurs，Comptes rendus 112（1891-02-02），pp.274–275，同页 Edm. Becquerel 的发言（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1891-02-02_112_5）【一手】：<https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1891-02-02_112_5>
+9. Nature 43，no.1111（1891-02-12），p.360，Societies and Academies，Paris（archive.org sim_nature-uk_1891-02-12_43_1111）【一手】：<https://archive.org/details/sim_nature-uk_1891-02-12_43_1111>
 10. G. Tissandier，La photographie des couleurs. Expériences de M. Lippmann，La Nature no.924（1891-02-14），p.161（CNUM）【一手】
-11. Anthony's Photographic Bulletin 22(6)（1891-03-28），p.161（本期首页不印页码，下一叶印 162，Gauss 12-01 看过页图，archive.org anthonysphotogra1891newy）【一手】
+11. Anthony's Photographic Bulletin 22(6)（1891-03-28），p.161（本期首页不印页码，下一叶印 162，Gauss 12-01 看过页图，archive.org anthonysphotogra1891newy）【一手】：<https://archive.org/details/anthonysphotogra1891newy>
 12. G. Lippmann，Sur la photographie des couleurs（deuxième Note），Comptes rendus 114（1892-04-25），pp.961–962【一手】
 13. G. Lippmann，Sur la théorie de la photographie des couleurs simples et composées par la méthode interférentielle，Journal de Physique (3) 3（1894-03），pp.97–107，先刊于 Comptes rendus 118（1894-01-15），pp.92–102【一手】
-14. M. Baechler 等，Shedding light on 19th century spectra by analyzing Lippmann photography，PNAS 118(17)，e2008819118（2021），PMC8092472：图 1、图 4、明胶折射率、感光层厚度、水银和空气的反射【一手（2021 年的测量），讲历史的部分当二手用】
-15. H. Inagaki 等，Phys. Rev. B 23，5246（1981），液态水银的光学常数，经 refractiveindex.info 取得【一手】
+14. M. Baechler 等，Shedding light on 19th century spectra by analyzing Lippmann photography，PNAS 118(17)，e2008819118（2021），PMC8092472：图 1、图 4、明胶折射率、感光层厚度、水银和空气的反射【一手（2021 年的测量），讲历史的部分当二手用】：<https://pmc.ncbi.nlm.nih.gov/articles/PMC8092472/>
+15. H. Inagaki 等，Phys. Rev. B 23，5246（1981），液态水银的光学常数，经 refractiveindex.info 取得【一手】：<https://refractiveindex.info/?shelf=main&book=Hg&page=Inagaki>
 16. Popular Science Monthly 40（1891 年 12 月号），p.288，转述 Charles B. Thwing 的实验（Gauss 12-01 看过页图）【一手】
-17. Comptes rendus 116（1893-04-17），p.784，Correspondance 栏，李普曼代卢米埃尔兄弟呈交（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16，叶 n11）【一手】
+17. Comptes rendus 116（1893-04-17），p.784，Correspondance 栏，李普曼代卢米埃尔兄弟呈交（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16，叶 n11）【一手】：<https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16>
 18. J. Languille、B. Lavédrine，Photoniques（2025），李普曼法综述【二手】
 19. Hannouch（2022），讲诺伊豪斯那只鹦鹉的书章（诺伊豪斯 1898 年的手册）【二手】
 20. M. Curie，Recherches sur les substances radioactives（1903），扉页【一手】
-21. A. et L. Lumière，Sur une nouvelle méthode d'obtention de photographies en couleurs，Comptes rendus 138（1904-05-30），pp.1337–1338（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1904-05-30_138_22，叶 n40、n41）【一手】
-22. Bulletin de la Société française de photographie (2) 23（1907），Assemblée générale du 21 juin 1907，p.283（archive.org bulletindelasoci223soci）【一手】
+21. A. et L. Lumière，Sur une nouvelle méthode d'obtention de photographies en couleurs，Comptes rendus 138（1904-05-30），pp.1337–1338（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1904-05-30_138_22，叶 n40、n41）【一手】：<https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1904-05-30_138_22>
+22. Bulletin de la Société française de photographie (2) 23（1907），Assemblée générale du 21 juin 1907，p.283（archive.org bulletindelasoci223soci）【一手】：<https://archive.org/details/bulletindelasoci223soci>
 23. American Photography（1907-08），p.59【一手】
 24. M. Harris，Nobel prizes you've never heard of: how an obscure version of colour photography beat quantum theory…，Physics World，2025-10-01（引 K. Grandin 和 B. Nagel 1981 的档案研究）【二手】
-25. 诺贝尔奖官方：1918 年物理学奖（普朗克），nobelprize.org【一手·机构】
-26. Nature 79，no.2041（1908-12-10），p.164，Notes（archive.org sim_nature-uk_1908-12-10_79_2041，叶 n13），no.2042（1908-12-17），Notes（sim_nature-uk_1908-12-17_79_2042）【一手】
+25. 诺贝尔奖官方：1918 年物理学奖（普朗克），nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1918/planck/facts/>
+26. Nature 79，no.2041（1908-12-10），p.164，Notes（archive.org sim_nature-uk_1908-12-10_79_2041，叶 n13），no.2042（1908-12-17），Notes（sim_nature-uk_1908-12-17_79_2042）【一手】：<https://archive.org/details/sim_nature-uk_1908-12-10_79_2041>
 27. Stockholms stadsmuseum：旧皇家音乐学院大楼（Musikaliska akademien）照片说明，Wikimedia Commons【二手】
-28. 诺贝尔提名档案，物理学奖 1908（24 条）、1907（30 条）、1909（49 条），nobelprize.org/nomination/archive【一手·机构】
-29. 诺贝尔奖官方：1908 年化学奖 facts 页（卢瑟福），nobelprize.org【一手·机构】
+28. 诺贝尔提名档案，物理学奖 1908（24 条）、1907（30 条）、1909（49 条），nobelprize.org/nomination/archive【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1908> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1907> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1909>
+29. 诺贝尔奖官方：1908 年化学奖 facts 页（卢瑟福），nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/chemistry/1908/rutherford/facts/>
 30. 诺贝尔基金会奖金表，诺贝尔官方数据接口 prizeAmount【一手】
 31. 维基共享资源 Parrot photo made by Gabriel Lippmann in 1891 的文件页，伦敦科学博物馆 co8210415【二手】
-32. Comptes rendus 154（1912），各次会议页眉，I. Fechete，Jonas Ferdinand Gabriel Lippmann: The pioneer of color photography，Comptes Rendus Chimie（2016），DOI 10.1016/j.crci.2016.06.003【一手 / 二手】
-33. D. Gabor，Holography, 1948–1971，诺贝尔演讲（1971），印刷页 pp.32–34，图 26b（nobelprize.org gabor-lecture.pdf），Gabor 的诺贝尔自传，nobelprize.org【一手】
+32. Comptes rendus 154（1912），各次会议页眉，I. Fechete，Jonas Ferdinand Gabriel Lippmann: The pioneer of color photography，Comptes Rendus Chimie（2016），DOI 10.1016/j.crci.2016.06.003【一手 / 二手】：<https://doi.org/10.1016/j.crci.2016.06.003>
+33. D. Gabor，Holography, 1948–1971，诺贝尔演讲（1971），印刷页 pp.32–34，图 26b（nobelprize.org gabor-lecture.pdf），Gabor 的诺贝尔自传，nobelprize.org【一手】：<https://www.nobelprize.org/uploads/2018/06/gabor-lecture.pdf> · <https://www.nobelprize.org/prizes/physics/1971/gabor/biographical/>
 34. Yu. N. Denisyuk，My Way in Holography，Leonardo 25(5)（1992），pp.425–430【一手（本人回忆）】
-35. Photo Elysée，Gabriel Lippmann 展览页（elysee.ch/en/exhibitions/gabriel-lippmann/）【一手·机构】
-36. 诺贝尔奖官方：1909 年物理学奖 facts 页（马可尼、布劳恩），nobelprize.org【一手·机构】
+35. Photo Elysée，Gabriel Lippmann 展览页（elysee.ch/en/exhibitions/gabriel-lippmann/）【一手·机构】：<https://elysee.ch/en/exhibitions/gabriel-lippmann/>
+36. 诺贝尔奖官方：1909 年物理学奖 facts 页（马可尼、布劳恩），nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1909/marconi/facts/> · <https://www.nobelprize.org/prizes/physics/1909/braun/facts/>
 37. 核算：物理部分由 Abel 核过（physics-1908-v0.2、verify_1908_v02.py、verify_1908_v05.py、verify_1908_s5_v2.py、verify_1908_s5_node.py），本文数字 Euler 独立重算【二手】

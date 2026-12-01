@@ -643,30 +643,30 @@ $3/8$ 对不上实测，有两层原因。一层是方程的样子太粗，$V-b$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的出版物或机构自己的著录。【二手】= 后人的研究、辞书或转述。
 
-1. J. D. van der Waals，Over de continuiteit van den gas- en vloeistoftoestand，莱顿大学博士论文（A. W. Sijthoff，1873），扉页、p.55（莱顿藏本 Diss. Leiden 1873: 17 的扫描，ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf）【一手】
-2. J. C. Maxwell，对上书的书评，Nature 10(259)（1874-10-15），pp.477–480（archive.org sim_nature-uk_1874-10-15_10_259）【一手】
-3. J. C. Maxwell，On the Dynamical Evidence of the Molecular Constitution of Bodies，Nature 11（1875-03-04），p.359（archive.org sim_nature-uk_1875-03-04_11_279），重印于 The Scientific Papers of James Clerk Maxwell 第 2 卷（archive.org scientificpapers02maxwuoft）【一手】
-4. 诺贝尔奖官方：1910 年物理学奖 facts 页（获奖理由、生卒、单位）、颁奖演说页（O. Montelius），nobelprize.org【一手·机构】
-5. 诺贝尔奖官方：范德瓦耳斯传记、昂内斯传记，nobelprize.org（当二手用）【二手·机构】
-6. Biografisch Woordenboek van Nederland（BWN），范德瓦耳斯条（Snelders，1979），resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr【二手】
-7. Les Prix Nobel en 1910（archive.org lesprixnobel1908nobe）：科学院决定、典礼和出席名单、获奖者小传 p.49、宴会记录 pp.43–44【一手】
-8. J. D. van der Waals，The Equation of State for Gases and Liquids，诺贝尔演讲（1910-12-12），nobelprize.org/uploads/2018/06/waals-lecture.pdf，印刷页 254–265【一手】
-9. T. Andrews，The Bakerian Lecture. On the Continuity of the Gaseous and Liquid States of Matter，Philosophical Transactions of the Royal Society 159（1869），pp.575–590、p.578、pp.581–583、p.589，图版 LXIII（archive.org jstor-109009）【一手】
-10. 伦敦科学博物馆藏品记录 co2533，collection.sciencemuseumgroup.org.uk【二手·机构】
-11. H. Kamerlingh Onnes，The liquefaction of helium，莱顿大学物理实验室《Communications》No.108（1908），p.3、p.8，KNAW Proceedings 11 p.175（archive.org communicationsfr9710leid）【一手】
+1. J. D. van der Waals，Over de continuiteit van den gas- en vloeistoftoestand，莱顿大学博士论文（A. W. Sijthoff，1873），扉页、p.55（莱顿藏本 Diss. Leiden 1873: 17 的扫描，ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf）【一手】：<https://ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf>
+2. J. C. Maxwell，对上书的书评，Nature 10(259)（1874-10-15），pp.477–480（archive.org sim_nature-uk_1874-10-15_10_259）【一手】：<https://archive.org/details/sim_nature-uk_1874-10-15_10_259>
+3. J. C. Maxwell，On the Dynamical Evidence of the Molecular Constitution of Bodies，Nature 11（1875-03-04），p.359（archive.org sim_nature-uk_1875-03-04_11_279），重印于 The Scientific Papers of James Clerk Maxwell 第 2 卷（archive.org scientificpapers02maxwuoft）【一手】：<https://archive.org/details/sim_nature-uk_1875-03-04_11_279> · <https://archive.org/details/scientificpapers02maxwuoft>
+4. 诺贝尔奖官方：1910 年物理学奖 facts 页（获奖理由、生卒、单位）、颁奖演说页（O. Montelius），nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1910/waals/facts/> · <https://www.nobelprize.org/prizes/physics/1910/ceremony-speech/>
+5. 诺贝尔奖官方：范德瓦耳斯传记、昂内斯传记，nobelprize.org（当二手用）【二手·机构】：<https://www.nobelprize.org/prizes/physics/1910/waals/biographical/> · <https://www.nobelprize.org/prizes/physics/1913/onnes/biographical/>
+6. Biografisch Woordenboek van Nederland（BWN），范德瓦耳斯条（Snelders，1979），resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr【二手】：<https://resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr>
+7. Les Prix Nobel en 1910（archive.org lesprixnobel1908nobe）：科学院决定、典礼和出席名单、获奖者小传 p.49、宴会记录 pp.43–44【一手】：<https://archive.org/details/lesprixnobel1908nobe>
+8. J. D. van der Waals，The Equation of State for Gases and Liquids，诺贝尔演讲（1910-12-12），nobelprize.org/uploads/2018/06/waals-lecture.pdf，印刷页 254–265【一手】：<https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf>
+9. T. Andrews，The Bakerian Lecture. On the Continuity of the Gaseous and Liquid States of Matter，Philosophical Transactions of the Royal Society 159（1869），pp.575–590、p.578、pp.581–583、p.589，图版 LXIII（archive.org jstor-109009）【一手】：<https://archive.org/details/jstor-109009>
+10. 伦敦科学博物馆藏品记录 co2533，collection.sciencemuseumgroup.org.uk【二手·机构】：<https://collection.sciencemuseumgroup.org.uk/objects/co2533>
+11. H. Kamerlingh Onnes，The liquefaction of helium，莱顿大学物理实验室《Communications》No.108（1908），p.3、p.8，KNAW Proceedings 11 p.175（archive.org communicationsfr9710leid）【一手】：<https://archive.org/details/communicationsfr9710leid>
 12. NIST Chemistry WebBook，七种气体的临界常数和饱和数据（Abel 2026-10-24、11-12 取）【二手】
-13. J. D. van der Waals，Die Continuität des gasförmigen und flüssigen Zustandes（F. Roth 译，J. A. Barth，莱比锡，1881），扉页、译者序、p.124、p.127（archive.org diecontinuittde00waalgoog）【一手】
-14. Physical Memoirs，Physical Society of London，第 1 卷（Taylor and Francis，1889–90），p.333（archive.org physicalmemoirss1188unse）【一手】
+13. J. D. van der Waals，Die Continuität des gasförmigen und flüssigen Zustandes（F. Roth 译，J. A. Barth，莱比锡，1881），扉页、译者序、p.124、p.127（archive.org diecontinuittde00waalgoog）【一手】：<https://archive.org/details/diecontinuittde00waalgoog>
+14. Physical Memoirs，Physical Society of London，第 1 卷（Taylor and Francis，1889–90），p.333（archive.org physicalmemoirss1188unse）【一手】：<https://archive.org/details/physicalmemoirss1188unse>
 15. J. Dewar，液氢初报，Proceedings of the Royal Society 63（1898），p.256【一手】
-16. J. Dewar，皇家研究所百年纪念讲演（1899-06-07），Proceedings of the Royal Institution 16，pp.212–217，图版 I–V（archive.org proceedings16roya）【一手】
-17. 诺贝尔奖官方：1910 年物理学奖提名档案（58 条），nobelprize.org/nomination/archive，show.php?id=6636（Richards）、show.php?id=1615（Ostwald 提爱因斯坦）【一手·机构】
+16. J. Dewar，皇家研究所百年纪念讲演（1899-06-07），Proceedings of the Royal Institution 16，pp.212–217，图版 I–V（archive.org proceedings16roya）【一手】：<https://archive.org/details/proceedings16roya>
+17. 诺贝尔奖官方：1910 年物理学奖提名档案（58 条），nobelprize.org/nomination/archive，show.php?id=6636（Richards）、show.php?id=1615（Ostwald 提爱因斯坦）【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1910> · <https://www.nobelprize.org/nomination/archive/show.php?id=6636> · <https://www.nobelprize.org/nomination/archive/show.php?id=1615>
 18. Wikimedia Commons，NobelPhysics1910.jpg（证书，2016 年荷兰杂志翻拍）【二手】
 19. 诺贝尔基金会奖金表，诺贝尔官方数据接口 prizeAmount【一手】
 20. 林德（Linde），空气液化的美国专利第 728,173 号【一手】
-21. P. Debye，Die van der Waals'schen Kohäsionskräfte，哥廷根科学会通报（1920），pp.55–73（eudml.org/doc/59074）【一手】
-22. Autumn 等，Evidence for van der Waals adhesion in gecko setae，PNAS 99(19)（2002），pp.12252–12256，摘要（pubmed 12198184）【一手】
-23. H. Kamerlingh Onnes，诺贝尔演讲（1913），p.325，nobelprize.org【一手】
+21. P. Debye，Die van der Waals'schen Kohäsionskräfte，哥廷根科学会通报（1920），pp.55–73（eudml.org/doc/59074）【一手】：<https://eudml.org/doc/59074>
+22. Autumn 等，Evidence for van der Waals adhesion in gecko setae，PNAS 99(19)（2002），pp.12252–12256，摘要（pubmed 12198184）【一手】：<https://pubmed.ncbi.nlm.nih.gov/12198184/>
+23. H. Kamerlingh Onnes，诺贝尔演讲（1913），p.325，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1913/onnes/lecture/>
 24. 阿姆斯特丹大学档案（小范德瓦耳斯任正教授的日期），经 Gauss 史料清单转引【二手】
 25. 布尔哈弗博物馆藏品 V08346（1898 年石膏 p-v-T 模型）【二手·机构】
-26. 诺贝尔奖官方：1911 年物理学奖 facts 页、颁奖演说页，提名档案 1911【一手·机构】
+26. 诺贝尔奖官方：1911 年物理学奖 facts 页、颁奖演说页，提名档案 1911【一手·机构】：<https://www.nobelprize.org/prizes/physics/1911/wien/facts/> · <https://www.nobelprize.org/prizes/physics/1911/ceremony-speech/> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1911>
 27. 物理和数字：Abel，physics-1910-v0.1（verify_1910.py），script-1910-v0.1-physics-check、script-1910-v0.1-socrates-wording（2026-11-12），corresponding_1910.py，本文数字 Euler 独立重算（recompute_1910.py）【二手】

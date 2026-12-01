@@ -485,33 +485,33 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录；【二手】= 后人的研究、辞书或转述。
 
-1. J. J. Thomson，Cathode Rays，《Notices of the Proceedings of the Royal Institution》15（1897），pp.419–432（1897-04-30 晚间讲座；archive.org noticesofproceed1518roya）【一手】
+1. J. J. Thomson，Cathode Rays，《Notices of the Proceedings of the Royal Institution》15（1897），pp.419–432（1897-04-30 晚间讲座；archive.org noticesofproceed1518roya）【一手】：<https://archive.org/details/noticesofproceed1518roya>
 2. G. F. FitzGerald，Dissociation of Atoms，《The Electrician》39（1897-05-21），p.103–104【一手】
-3. 诺贝尔官网，The Nobel Prize in Physics 1906，J. J. Thomson，Facts、Biographical【一手·机构】
-4. H. Hertz，Versuche über die Glimmentladung，Ann. d. Phys. 19（1883），p.782 起，p.813（archive.org sim_annalen-der-physik_1883_19_8）【一手】
-5. J. J. Thomson，Cathode Rays，Phil. Mag. 5th ser. 44（1897-10），pp.293–316（archive.org londonedinburg5441897lond）【一手】
-6. 伦敦科学博物馆，藏品 co5644，J. J. Thomson's original e/m cathode ray tube【一手·机构】
-7. Rayleigh（第四代瑞利男爵），The Life of Sir J. J. Thomson，Cambridge，1942（archive.org b29932208），pp.2、3、7、9、10、20–25、34、48–49、53、59、62、95、130、153、173–174、179、181、254、287【二手，书里印了信件原文】
-8. 《Les Prix Nobel en 1904–1906》（archive.org lesprixnobel00clevgoog）：1906 年的授奖决定、到场名单、宴会、汤姆孙自填的简历【一手】
+3. 诺贝尔官网，The Nobel Prize in Physics 1906，J. J. Thomson，Facts、Biographical【一手·机构】：<https://www.nobelprize.org/prizes/physics/1906/thomson/facts/> · <https://www.nobelprize.org/prizes/physics/1906/thomson/biographical/>
+4. H. Hertz，Versuche über die Glimmentladung，Ann. d. Phys. 19（1883），p.782 起，p.813（archive.org sim_annalen-der-physik_1883_19_8）【一手】：<https://archive.org/details/sim_annalen-der-physik_1883_19_8>
+5. J. J. Thomson，Cathode Rays，Phil. Mag. 5th ser. 44（1897-10），pp.293–316（archive.org londonedinburg5441897lond）【一手】：<https://archive.org/details/londonedinburg5441897lond>
+6. 伦敦科学博物馆，藏品 co5644，J. J. Thomson's original e/m cathode ray tube【一手·机构】：<https://collection.sciencemuseumgroup.org.uk/objects/co5644>
+7. Rayleigh（第四代瑞利男爵），The Life of Sir J. J. Thomson，Cambridge，1942（archive.org b29932208），pp.2、3、7、9、10、20–25、34、48–49、53、59、62、95、130、153、173–174、179、181、254、287【二手，书里印了信件原文】：<https://archive.org/details/b29932208>
+8. 《Les Prix Nobel en 1904–1906》（archive.org lesprixnobel00clevgoog）：1906 年的授奖决定、到场名单、宴会、汤姆孙自填的简历【一手】：<https://archive.org/details/lesprixnobel00clevgoog>
 9. 剑桥大学卡文迪许实验室，1897 年 6 月研究生合影（剑桥数字图书馆）【一手·机构】
-10. J. J. Thomson、E. Rutherford，On the Passage of Electricity through Gases exposed to Röntgen Rays，Phil. Mag. 5th ser. 42（1896-11），pp.392–407（archive.org londonedinburgh5421896lon）【一手】
-11. C. T. R. Wilson，Condensation of Water Vapour in the Presence of Dust-free Air and other Gases，Phil. Trans. A 189（1897），p.265 起（archive.org philtrans08866558）【一手】
-12. J. J. Thomson，On the Charge of Electricity carried by the Ions produced by Röntgen Rays，Phil. Mag. 5th ser. 46（1898-12），pp.528–545（archive.org londonedinburgh5461898lon）【一手】
+10. J. J. Thomson、E. Rutherford，On the Passage of Electricity through Gases exposed to Röntgen Rays，Phil. Mag. 5th ser. 42（1896-11），pp.392–407（archive.org londonedinburgh5421896lon）【一手】：<https://archive.org/details/londonedinburgh5421896lon>
+11. C. T. R. Wilson，Condensation of Water Vapour in the Presence of Dust-free Air and other Gases，Phil. Trans. A 189（1897），p.265 起（archive.org philtrans08866558）【一手】：<https://archive.org/details/philtrans08866558>
+12. J. J. Thomson，On the Charge of Electricity carried by the Ions produced by Röntgen Rays，Phil. Mag. 5th ser. 46（1898-12），pp.528–545（archive.org londonedinburgh5461898lon）【一手】：<https://archive.org/details/londonedinburgh5461898lon>
 13. J. J. Thomson，On the Masses of the Ions in Gases at Low Pressures，Phil. Mag. 5th ser. 48（1899），pp.547–567，p.554、p.555、p.563【一手】
-14. 诺贝尔官网，1906 年物理学奖提名档案（18 条）【一手·机构】
-15. J. P. Klason，颁奖演说，1906-12-10，nobelprize.org【一手】
-16. J. J. Thomson，Carriers of Negative Electricity，诺贝尔演讲，1906-12-11，nobelprize.org【一手】
+14. 诺贝尔官网，1906 年物理学奖提名档案（18 条）【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1906>
+15. J. P. Klason，颁奖演说，1906-12-10，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1906/ceremony-speech/>
+16. J. J. Thomson，Carriers of Negative Electricity，诺贝尔演讲，1906-12-11，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1906/thomson/lecture/>
 17. 诺贝尔基金会，历年奖金表（1906 年 138,536 瑞典克朗）【一手·机构】
-18. G. J. Stoney，On the Cause of Double Lines and of Equidistant Satellites in the Spectra of Gases，Scientific Transactions of the Royal Dublin Society 4（1891），p.583（archive.org 11468449bsb）【一手】
+18. G. J. Stoney，On the Cause of Double Lines and of Equidistant Satellites in the Spectra of Gases，Scientific Transactions of the Royal Dublin Society 4（1891），p.583（archive.org 11468449bsb）【一手】：<https://archive.org/details/11468449bsb>
 19. J. J. Thomson，Electricity and Matter，1904，p.50【一手】
 20. H. A. Lorentz，The Theory of Electrons，1909，p.117【一手】
-21. J. J. Thomson，On the Structure of the Atom，Phil. Mag. 6th ser. 7（1904-03），p.237（archive.org londonedinburgh671904lond）【一手】
+21. J. J. Thomson，On the Structure of the Atom，Phil. Mag. 6th ser. 7（1904-03），p.237（archive.org londonedinburgh671904lond）【一手】：<https://archive.org/details/londonedinburgh671904lond>
 22. F. Braun，Ueber ein Verfahren zur Demonstration und zum Studium des zeitlichen Verlaufes variabler Ströme，Ann. d. Phys. 60（1897），p.552【一手】
 23. J. A. Fleming，美国专利 803,684；On the Conversion of Electric Oscillations into Continuous Currents by means of a Vacuum Valve，Proc. Roy. Soc. 74（1905），pp.476–487，p.477【一手】
 24. 《The London Gazette》第 28206 期，1908-12-18，p.9650（封爵）【一手】
-25. G. P. Thomson，Electronic Waves，诺贝尔演讲，1938-06-07，nobelprize.org；1937 年物理学奖 Facts【一手】
-26. 诺贝尔官网传记：E. Rutherford（1908 化学）、F. W. Aston（1922 化学）、C. G. Barkla（1917）、N. Bohr（1922）、C. T. R. Wilson（1927）、O. W. Richardson（1928）、E. V. Appleton（1947）、M. Born（1954）【一手·机构】
+25. G. P. Thomson，Electronic Waves，诺贝尔演讲，1938-06-07，nobelprize.org；1937 年物理学奖 Facts【一手】：<https://www.nobelprize.org/prizes/physics/1937/thomson/lecture/> · <https://www.nobelprize.org/prizes/physics/1937/thomson/facts/>
+26. 诺贝尔官网传记：E. Rutherford（1908 化学）、F. W. Aston（1922 化学）、C. G. Barkla（1917）、N. Bohr（1922）、C. T. R. Wilson（1927）、O. W. Richardson（1928）、E. V. Appleton（1947）、M. Born（1954）【一手·机构】：<https://www.nobelprize.org/prizes/chemistry/1908/rutherford/biographical/> · <https://www.nobelprize.org/prizes/chemistry/1922/aston/biographical/> · <https://www.nobelprize.org/prizes/physics/1917/barkla/biographical/> · <https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/> · <https://www.nobelprize.org/prizes/physics/1927/wilson/biographical/> · <https://www.nobelprize.org/prizes/physics/1928/richardson/biographical/> · <https://www.nobelprize.org/prizes/physics/1947/appleton/biographical/> · <https://www.nobelprize.org/prizes/physics/1954/born/biographical/>
 27. 威斯敏斯特教堂网站，Sir Joseph John Thomson 条【一手·机构】
-28. P. G. Tait，Properties of Matter，1885，§26（archive.org cu31924002949141）【一手】
-29. G. Hon、B. R. Goldstein，J. J. Thomson's plum-pudding atomic model: The making of a scientific myth，Annalen der Physik 525（2013），doi:10.1002/andp.201300732【二手】
-30. 诺贝尔官网，The Nobel Prize in Physics 1907，A. A. Michelson，Facts【一手·机构】
+28. P. G. Tait，Properties of Matter，1885，§26（archive.org cu31924002949141）【一手】：<https://archive.org/details/cu31924002949141>
+29. G. Hon、B. R. Goldstein，J. J. Thomson's plum-pudding atomic model: The making of a scientific myth，Annalen der Physik 525（2013），doi:10.1002/andp.201300732【二手】：<https://doi.org/10.1002/andp.201300732>
+30. 诺贝尔官网，The Nobel Prize in Physics 1907，A. A. Michelson，Facts【一手·机构】：<https://www.nobelprize.org/prizes/physics/1907/michelson/facts/>

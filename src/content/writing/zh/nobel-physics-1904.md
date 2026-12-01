@@ -531,36 +531,36 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录；【近一手】= 瑞利的儿子 1924 年写的传记的叙述部分（书里印的信件算一手）；【二手】= 后人的研究或转述。
 
-1. Lord Rayleigh，Density of Nitrogen，Nature 46（1892-09-29），pp.512–513（archive.org paper-doi-10_1038_046512c0）【一手】
-2. Lord Rayleigh，The Density of Gases in the Air and the Discovery of Argon，诺贝尔演讲，1904-12，nobelprize.org【一手】
-3. R. J. Strutt（第四代瑞利男爵），Life of John William Strutt, Third Baron Rayleigh（London：Edward Arnold，1924），pp.4、35–36、53、58–68、102–103、147–149、152、158、174–175、187–219、299、314–315、321、340、372–373、380–384（Wellcome Collection w87hhrgj；archive.org lifeofjohnwillia0000thir）【近一手；书中所印信件为一手】
-4. 伦敦科学博物馆，Two globes used in determining the densities of gases，物件号 1930-476（collection.sciencemuseumgroup.org.uk co1475）【一手·机构】
-5. Lord Rayleigh，On an Anomaly encountered in Determinations of the Density of Nitrogen Gas，Proc. Roy. Soc. 55（1894），pp.340–344（archive.org philtrans03245985）【一手】
-6. Lord Rayleigh、W. Ramsay，Argon, a New Constituent of the Atmosphere，Phil. Trans. A 186（1895），pp.187–241（archive.org philtrans03853788）；摘要版 Proc. Roy. Soc. 57，pp.265–287【一手】
-7. Hon. J. W. Strutt，On the Light from the Sky, its Polarization and Colour，Phil. Mag. 41（1871），pp.107–120、274–279；On the Scattering of Light by small Particles，同卷 pp.447–454（archive.org londonedinburg4411871lond）【一手】
-8. Lord Rayleigh，On the Transmission of Light through an Atmosphere containing Small Particles in Suspension, and on the Origin of the Blue of the Sky，Phil. Mag. 47（1899），pp.375–384，p.376 脚注印麦克斯韦 1873-08-28 的信（archive.org londonedinburgh5471899lon）【一手】
-9. Lord Rayleigh，Experiments on Colour，Nature（1881）；重印于 Scientific Papers 第 1 卷第 77 篇，pp.542–547（archive.org scientificpaper01raylgoog）【一手】
+1. Lord Rayleigh，Density of Nitrogen，Nature 46（1892-09-29），pp.512–513（archive.org paper-doi-10_1038_046512c0）【一手】：<https://archive.org/details/paper-doi-10_1038_046512c0>
+2. Lord Rayleigh，The Density of Gases in the Air and the Discovery of Argon，诺贝尔演讲，1904-12，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1904/strutt/lecture/>
+3. R. J. Strutt（第四代瑞利男爵），Life of John William Strutt, Third Baron Rayleigh（London：Edward Arnold，1924），pp.4、35–36、53、58–68、102–103、147–149、152、158、174–175、187–219、299、314–315、321、340、372–373、380–384（Wellcome Collection w87hhrgj；archive.org lifeofjohnwillia0000thir）【近一手；书中所印信件为一手】：<https://archive.org/details/lifeofjohnwillia0000thir>
+4. 伦敦科学博物馆，Two globes used in determining the densities of gases，物件号 1930-476（collection.sciencemuseumgroup.org.uk co1475）【一手·机构】：<https://collection.sciencemuseumgroup.org.uk/objects/co1475>
+5. Lord Rayleigh，On an Anomaly encountered in Determinations of the Density of Nitrogen Gas，Proc. Roy. Soc. 55（1894），pp.340–344（archive.org philtrans03245985）【一手】：<https://archive.org/details/philtrans03245985>
+6. Lord Rayleigh、W. Ramsay，Argon, a New Constituent of the Atmosphere，Phil. Trans. A 186（1895），pp.187–241（archive.org philtrans03853788）；摘要版 Proc. Roy. Soc. 57，pp.265–287【一手】：<https://archive.org/details/philtrans03853788>
+7. Hon. J. W. Strutt，On the Light from the Sky, its Polarization and Colour，Phil. Mag. 41（1871），pp.107–120、274–279；On the Scattering of Light by small Particles，同卷 pp.447–454（archive.org londonedinburg4411871lond）【一手】：<https://archive.org/details/londonedinburg4411871lond>
+8. Lord Rayleigh，On the Transmission of Light through an Atmosphere containing Small Particles in Suspension, and on the Origin of the Blue of the Sky，Phil. Mag. 47（1899），pp.375–384，p.376 脚注印麦克斯韦 1873-08-28 的信（archive.org londonedinburgh5471899lon）【一手】：<https://archive.org/details/londonedinburgh5471899lon>
+9. Lord Rayleigh，Experiments on Colour，Nature（1881）；重印于 Scientific Papers 第 1 卷第 77 篇，pp.542–547（archive.org scientificpaper01raylgoog）【一手】：<https://archive.org/details/scientificpaper01raylgoog>
 10. A. Thomas、J. D. Mollon，Visual Neuroscience 21(3)（2004）（Rayleigh match 的今天的用法）【二手】
-11. Lord Rayleigh，Presidential Address，Proc. Society for Psychical Research 30（1919），pp.275–290（archive.org proceedingsofsoc30soci）；重印于 Scientific Papers 第 6 卷第 443 篇【一手】
-12. 诺贝尔奖官方：瑞利、拉姆齐的传记和 facts 页，nobelprize.org【一手·机构】
-13. W. A. Tilden，Sir William Ramsay（London：Macmillan，1918），pp.11、13–14、28、31、41、127–130（archive.org sirwilliamramsay00tilduoft）【二手；书中所印信件为一手】
+11. Lord Rayleigh，Presidential Address，Proc. Society for Psychical Research 30（1919），pp.275–290（archive.org proceedingsofsoc30soci）；重印于 Scientific Papers 第 6 卷第 443 篇【一手】：<https://archive.org/details/proceedingsofsoc30soci>
+12. 诺贝尔奖官方：瑞利、拉姆齐的传记和 facts 页，nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1904/strutt/biographical/> · <https://www.nobelprize.org/prizes/physics/1904/strutt/facts/> · <https://www.nobelprize.org/prizes/chemistry/1904/ramsay/biographical/> · <https://www.nobelprize.org/prizes/chemistry/1904/ramsay/facts/>
+13. W. A. Tilden，Sir William Ramsay（London：Macmillan，1918），pp.11、13–14、28、31、41、127–130（archive.org sirwilliamramsay00tilduoft）【二手；书中所印信件为一手】：<https://archive.org/details/sirwilliamramsay00tilduoft>
 14. W. Ramsay、P. Williams 的镁法实验：W. Ramsay，Phil. Mag. 38，p.218（"my late assistant, Mr. Percy Williams"）【一手】
-15. 伦敦科学博物馆，拉姆齐 1894-08-06 第一次给氩放电的管子（co13218）【一手·机构】
+15. 伦敦科学博物馆，拉姆齐 1894-08-06 第一次给氩放电的管子（co13218）【一手·机构】：<https://collection.sciencemuseumgroup.org.uk/objects/co13218>
 16. H. Cavendish，Experiments on Air，Phil. Trans. 75（1785），p.382【一手】
-17. W. Ramsay，The Rare Gases of the Atmosphere，诺贝尔演讲（化学），1904-12-12，nobelprize.org【一手】
-18. Report of the British Association for the Advancement of Science, Oxford 1894，p.614（archive.org reportofbritisha94oxfo）；Nature 50（1894-08-16），pp.369–370（archive.org paper-doi-10_1038_050369a0）【一手】
+17. W. Ramsay，The Rare Gases of the Atmosphere，诺贝尔演讲（化学），1904-12-12，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/chemistry/1904/ramsay/lecture/>
+18. Report of the British Association for the Advancement of Science, Oxford 1894，p.614（archive.org reportofbritisha94oxfo）；Nature 50（1894-08-16），pp.369–370（archive.org paper-doi-10_1038_050369a0）【一手】：<https://archive.org/details/reportofbritisha94oxfo> · <https://archive.org/details/paper-doi-10_1038_050369a0>
 19. Punch，1894-09-01，p.107【一手】
 20. J. Dewar 的来信，Chemical News 70，p.87【一手】
 21. D. Mendeleev，Nature 51（1895-04-04），p.543（同页有拉姆齐的 Terrestrial Helium）【一手】
 22. W. Ramsay、M. W. Travers，Proc. Roy. Soc. 63（1898），p.407（krypton）、p.438（neon）【一手】
 23. D. Mendeleev，An Attempt towards a Chemical Conception of the Ether（英译本，1904），pp.22–23（零族）【一手】
-24. 英国皇家化学会，元素周期表：氩（rsc.org）（灯泡和电焊的用途）【二手·机构】
+24. 英国皇家化学会，元素周期表：氩（rsc.org）（灯泡和电焊的用途）【二手·机构】：<https://www.rsc.org/periodic-table/element/18/argon>
 25. NASA Earth Fact Sheet（干空气成分：Argon 9340 ppm）【一手·机构】
 26. G. Claude，Comptes rendus 151（1910），p.1122（氖管）；I. Langmuir，美国专利 1,180,159（充气灯泡）【一手】
-27. 诺贝尔提名档案，物理学奖 1902–1905，nobelprize.org/nomination/archive【一手·机构】
-28. J. E. Cederblom，颁奖演说，1904-12-10，nobelprize.org【一手】
-29. Les Prix Nobel en 1904（Stockholm，1907），p.7（三位得主到场）（archive.org lesprixnobel00clevgoog）【一手】
+27. 诺贝尔提名档案，物理学奖 1902–1905，nobelprize.org/nomination/archive【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1902> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1903> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1904> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1905>
+28. J. E. Cederblom，颁奖演说，1904-12-10，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1904/ceremony-speech/>
+29. Les Prix Nobel en 1904（Stockholm，1907），p.7（三位得主到场）（archive.org lesprixnobel00clevgoog）【一手】：<https://archive.org/details/lesprixnobel00clevgoog>
 30. 诺贝尔基金会，Prize amount and market value of invested capital（2023 版）；诺贝尔官方数据接口 prizeAmount【一手】
 31. 剑桥数字图书馆，The Rayleigh Wing（PH-CAVENDISH-P-00768）【一手·机构】
-32. A. Schuster，瑞利讣告，Proc. Roy. Soc. A 98（1921）（archive.org philtrans03649224）；J. N. Collie，拉姆齐讣告，1917【一手】
+32. A. Schuster，瑞利讣告，Proc. Roy. Soc. A 98（1921）（archive.org philtrans03649224）；J. N. Collie，拉姆齐讣告，1917【一手】：<https://archive.org/details/philtrans03649224>
 33. 核算：原子量、摩尔体积、干空气成分取标准数据；推导由 Abel 核过（check-1904-v0.4.md、verify_script_1904.py；博客这一节另核 check-blog-1904-v0.1.md、verify_blog_1904.py），本文数字 Euler 独立重算【二手】

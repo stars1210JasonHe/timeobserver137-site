@@ -528,31 +528,31 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录；【二手】= 后人的研究、辞书或转述。
 
-1. P. Lenard，Über Kathodenstrahlen（On Cathode Rays），诺贝尔演讲，1906-05-28，nobelprize.org（官网英译本；德文原本没对）【一手】
-2. A. Lindstedt，颁奖演说，1905-12-10，nobelprize.org【一手】
-3. A. Einstein，Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt，Ann. d. Phys. 17（1905），p.145（archive.org sim_annalen-der-physik_1905_17_1）【一手】
+1. P. Lenard，Über Kathodenstrahlen（On Cathode Rays），诺贝尔演讲，1906-05-28，nobelprize.org（官网英译本；德文原本没对）【一手】：<https://www.nobelprize.org/prizes/physics/1905/lenard/lecture/>
+2. A. Lindstedt，颁奖演说，1905-12-10，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1905/ceremony-speech/>
+3. A. Einstein，Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt，Ann. d. Phys. 17（1905），p.145（archive.org sim_annalen-der-physik_1905_17_1）【一手】：<https://archive.org/details/sim_annalen-der-physik_1905_17_1>
 4. Nature 137（1936），pp.92–93（菲利普·勒纳德研究所命名）【一手】
 5. W. Crookes，Strahlende Materie（1879 年讲座的德译本）【一手】
-6. H. Hertz，Ueber den Durchgang der Kathodenstrahlen durch dünne Metallschichten，Wied. Ann. 45（1892），pp.28–32（archive.org sim_annalen-der-physik_1892_45_1）【一手】
-7. P. Lenard，Ueber Kathodenstrahlen in Gasen von atmosphärischem Druck und im äussersten Vacuum，Wied. Ann. 51（1894），pp.225–267，图版 IV（archive.org sim_annalen-der-physik_1894_51_2、_51_4）【一手】
-8. P. Lenard，Ueber die magnetische Ablenkung der Kathodenstrahlen，Wied. Ann. 52（1894），pp.23–33（archive.org sim_annalen-der-physik_1894_52_5）【一手】
-9. H. Hertz，The Principles of Mechanics、Miscellaneous Papers（英译本），勒纳德的序，后者署 1895-02（archive.org principlesofmech00hertuoft、miscellaneouspap00hertuoft）【一手】
+6. H. Hertz，Ueber den Durchgang der Kathodenstrahlen durch dünne Metallschichten，Wied. Ann. 45（1892），pp.28–32（archive.org sim_annalen-der-physik_1892_45_1）【一手】：<https://archive.org/details/sim_annalen-der-physik_1892_45_1>
+7. P. Lenard，Ueber Kathodenstrahlen in Gasen von atmosphärischem Druck und im äussersten Vacuum，Wied. Ann. 51（1894），pp.225–267，图版 IV（archive.org sim_annalen-der-physik_1894_51_2、_51_4）【一手】：<https://archive.org/details/sim_annalen-der-physik_1894_51_2>
+8. P. Lenard，Ueber die magnetische Ablenkung der Kathodenstrahlen，Wied. Ann. 52（1894），pp.23–33（archive.org sim_annalen-der-physik_1894_52_5）【一手】：<https://archive.org/details/sim_annalen-der-physik_1894_52_5>
+9. H. Hertz，The Principles of Mechanics、Miscellaneous Papers（英译本），勒纳德的序，后者署 1895-02（archive.org principlesofmech00hertuoft、miscellaneouspap00hertuoft）【一手】：<https://archive.org/details/principlesofmech00hertuoft>
 10. W. C. Röntgen，Ueber eine neue Art von Strahlen（1895 年第一篇），§1、§10【一手】
 11. 英国皇家学会档案 NLB/13/697（1896 年伦福德奖章，Frankland 致勒纳德）【一手·机构】
 12. F. Schönbeck，Lenard, Philipp，Neue Deutsche Biographie 14（1985），pp.193–195（deutsche-biographie.de；MDZ 印本扫描 bsb00016332）【二手；「绿洲」一句是勒纳德本人的话】
-13. Les Prix Nobel en 1905（Stockholm，1907），p.7（得主未到场）、pp.69–70（小传）（archive.org lesprixnobel00clevgoog）【一手】
+13. Les Prix Nobel en 1905（Stockholm，1907），p.7（得主未到场）、pp.69–70（小传）（archive.org lesprixnobel00clevgoog）【一手】：<https://archive.org/details/lesprixnobel00clevgoog>
 14. P. Lenard，Ueber die Electricität der Wasserfälle，Wied. Ann. 46（1892），pp.584–636，署「Bonn … Mai 1892」【一手】
-15. 诺贝尔奖官方：勒纳德的传记和 facts 页，nobelprize.org（传记后来改写过，当二手用）【二手·机构】
+15. 诺贝尔奖官方：勒纳德的传记和 facts 页，nobelprize.org（传记后来改写过，当二手用）【二手·机构】：<https://www.nobelprize.org/prizes/physics/1905/lenard/biographical/> · <https://www.nobelprize.org/prizes/physics/1905/lenard/facts/>
 16. 德国历史博物馆 LeMO，Philipp Lenard（2014）；基尔大学教授名录【二手】
 17. 《柏林日报》1922-06-28 晚刊第 1 版，Zwischenfall an der Heidelberger Universität；1922-06-25 晨刊第 2 版（拉特瑙遇刺）【一手】
-18. J. J. Thomson，Cathode Rays，Phil. Mag. (5) 44（1897），pp.293–316，p.310（archive.org londonedinburg5441897lond）【一手】
+18. J. J. Thomson，Cathode Rays，Phil. Mag. (5) 44（1897），pp.293–316，p.310（archive.org londonedinburg5441897lond）【一手】：<https://archive.org/details/londonedinburg5441897lond>
 19. E. Rutherford，Phil. Mag. 21（1911），p.669；H. Geiger、E. Marsden，On a Diffuse Reflection of the α-Particles，Proc. Roy. Soc. A 82（1909），pp.495–500【一手】
-20. P. Lenard，Über die Absorption von Kathodenstrahlen verschiedener Geschwindigkeit，Ann. d. Phys. 12（1903），pp.714–744（铂块一句在 p.739）（archive.org sim_annalen-der-physik_1903_12_4）【一手】
-21. P. Lenard，Ueber die lichtelektrische Wirkung，Ann. d. Phys. 8（1902），pp.149–198（archive.org sim_annalen-der-physik_1902_8_1）【一手】
-22. R. A. Millikan，A Direct Photoelectric Determination of Planck's "h"，Phys. Rev. 7（1916），pp.355–388（archive.org sim_physical-review_1916-03_7_3）【一手】
+20. P. Lenard，Über die Absorption von Kathodenstrahlen verschiedener Geschwindigkeit，Ann. d. Phys. 12（1903），pp.714–744（铂块一句在 p.739）（archive.org sim_annalen-der-physik_1903_12_4）【一手】：<https://archive.org/details/sim_annalen-der-physik_1903_12_4>
+21. P. Lenard，Ueber die lichtelektrische Wirkung，Ann. d. Phys. 8（1902），pp.149–198（archive.org sim_annalen-der-physik_1902_8_1）【一手】：<https://archive.org/details/sim_annalen-der-physik_1902_8_1>
+22. R. A. Millikan，A Direct Photoelectric Determination of Planck's "h"，Phys. Rev. 7（1916），pp.355–388（archive.org sim_physical-review_1916-03_7_3）【一手】：<https://archive.org/details/sim_physical-review_1916-03_7_3>
 23. 核算：物理常数取 CODATA 2018（法拉第常数、电子荷质比）；推导由 Abel 核过（physics-check-script-1905-v0.1/v0.2、verify_s6.py），本文数字 Euler 独立重算【二手】
 24. 勒纳德的诺贝尔证书和奖章，德意志博物馆档案藏，Burkhard Mücke 摄（Wikimedia Commons，CC BY 4.0）【一手·机构】
-25. 诺贝尔提名档案，物理学奖 1901、1904、1905、1921、1923、1924，nobelprize.org/nomination/archive【一手·机构】
+25. 诺贝尔提名档案，物理学奖 1901、1904、1905、1921、1923、1924，nobelprize.org/nomination/archive【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1901> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1904> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1905> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1921> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1923> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1924>
 26. R. W. Wood，The n-Rays，Nature 70（1904），pp.530–531（只核了著录）【一手】
 27. 诺贝尔基金会奖金表；诺贝尔官方数据接口 prizeAmount【一手】
 28. The Collected Papers of Albert Einstein，第 1 卷英译本，p.35（米列娃 1897）、p.174（爱因斯坦 1901）【一手（英译）】
@@ -565,5 +565,5 @@ $$
 35. P. Lenard，Great Men of Science（New York，1938，译自德文第 2 版），p.347；Große Naturforscher 第 6 版（München，1943），扉页【一手；纳粹时期出版物】
 36. 《Deutschtum im Ausland》25（1942），p.173（80 岁时的荣誉）【一手】
 37. USGS 行星命名库，Lenard 条（Feature 14503）：「Name dropped on August 12, 2020」【一手·机构】
-38. W. D. Coolidge，High Voltage Cathode Rays Outside the Generating Tube，Science 62（1925-11-13），pp.441–442（archive.org sim_science_1925-11-13_62）【一手】
+38. W. D. Coolidge，High Voltage Cathode Rays Outside the Generating Tube，Science 62（1925-11-13），pp.441–442（archive.org sim_science_1925-11-13_62）【一手】：<https://archive.org/details/sim_science_1925-11-13_62_1611>
 39. IAEA，Use of Mathematical Modelling in Electron Beam Processing: A Guidebook（Radiation Technology Series No. 1，Vienna，2010），p.3、p.6（电子束的钛窗；书里没有「勒纳德窗」这个词）【二手·机构】

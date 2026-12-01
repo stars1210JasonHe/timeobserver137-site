@@ -485,33 +485,33 @@ The 1907 Physics prize went to the American Michelson, for the precision optical
 
 Numbered in order of first appearance in the main text. [primary] = original documents, newspapers and periodicals of the time, or institutions' own catalogue records; [secondary] = later research, reference works or retellings.
 
-1. J. J. Thomson, Cathode Rays, Notices of the Proceedings of the Royal Institution 15 (1897), pp.419–432 (evening lecture of 1897-04-30; archive.org noticesofproceed1518roya) [primary]
+1. J. J. Thomson, Cathode Rays, Notices of the Proceedings of the Royal Institution 15 (1897), pp.419–432 (evening lecture of 1897-04-30; archive.org noticesofproceed1518roya) [primary]: <https://archive.org/details/noticesofproceed1518roya>
 2. G. F. FitzGerald, Dissociation of Atoms, The Electrician 39 (1897-05-21), p.103–104 [primary]
-3. Official Nobel website, The Nobel Prize in Physics 1906, J. J. Thomson, Facts, Biographical [primary, institutional]
-4. H. Hertz, Versuche über die Glimmentladung, Ann. d. Phys. 19 (1883), from p.782, p.813 (archive.org sim_annalen-der-physik_1883_19_8) [primary]
-5. J. J. Thomson, Cathode Rays, Phil. Mag. 5th ser. 44 (1897-10), pp.293–316 (archive.org londonedinburg5441897lond) [primary]
-6. Science Museum, London, object co5644, J. J. Thomson's original e/m cathode ray tube [primary, institutional]
-7. Rayleigh (the fourth Baron Rayleigh), The Life of Sir J. J. Thomson, Cambridge, 1942 (archive.org b29932208), pp.2, 3, 7, 9, 10, 20–25, 34, 48–49, 53, 59, 62, 95, 130, 153, 173–174, 179, 181, 254, 287 [secondary; the book prints the original text of letters]
-8. Les Prix Nobel en 1904–1906 (archive.org lesprixnobel00clevgoog): the 1906 award decision, the list of those present, the banquet, the curriculum vitae Thomson filled in himself [primary]
+3. Official Nobel website, The Nobel Prize in Physics 1906, J. J. Thomson, Facts, Biographical [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1906/thomson/facts/> · <https://www.nobelprize.org/prizes/physics/1906/thomson/biographical/>
+4. H. Hertz, Versuche über die Glimmentladung, Ann. d. Phys. 19 (1883), from p.782, p.813 (archive.org sim_annalen-der-physik_1883_19_8) [primary]: <https://archive.org/details/sim_annalen-der-physik_1883_19_8>
+5. J. J. Thomson, Cathode Rays, Phil. Mag. 5th ser. 44 (1897-10), pp.293–316 (archive.org londonedinburg5441897lond) [primary]: <https://archive.org/details/londonedinburg5441897lond>
+6. Science Museum, London, object co5644, J. J. Thomson's original e/m cathode ray tube [primary, institutional]: <https://collection.sciencemuseumgroup.org.uk/objects/co5644>
+7. Rayleigh (the fourth Baron Rayleigh), The Life of Sir J. J. Thomson, Cambridge, 1942 (archive.org b29932208), pp.2, 3, 7, 9, 10, 20–25, 34, 48–49, 53, 59, 62, 95, 130, 153, 173–174, 179, 181, 254, 287 [secondary; the book prints the original text of letters]: <https://archive.org/details/b29932208>
+8. Les Prix Nobel en 1904–1906 (archive.org lesprixnobel00clevgoog): the 1906 award decision, the list of those present, the banquet, the curriculum vitae Thomson filled in himself [primary]: <https://archive.org/details/lesprixnobel00clevgoog>
 9. Cavendish Laboratory, University of Cambridge, photograph of the research students, June 1897 (Cambridge Digital Library) [primary, institutional]
-10. J. J. Thomson, E. Rutherford, On the Passage of Electricity through Gases exposed to Röntgen Rays, Phil. Mag. 5th ser. 42 (1896-11), pp.392–407 (archive.org londonedinburgh5421896lon) [primary]
-11. C. T. R. Wilson, Condensation of Water Vapour in the Presence of Dust-free Air and other Gases, Phil. Trans. A 189 (1897), from p.265 (archive.org philtrans08866558) [primary]
-12. J. J. Thomson, On the Charge of Electricity carried by the Ions produced by Röntgen Rays, Phil. Mag. 5th ser. 46 (1898-12), pp.528–545 (archive.org londonedinburgh5461898lon) [primary]
+10. J. J. Thomson, E. Rutherford, On the Passage of Electricity through Gases exposed to Röntgen Rays, Phil. Mag. 5th ser. 42 (1896-11), pp.392–407 (archive.org londonedinburgh5421896lon) [primary]: <https://archive.org/details/londonedinburgh5421896lon>
+11. C. T. R. Wilson, Condensation of Water Vapour in the Presence of Dust-free Air and other Gases, Phil. Trans. A 189 (1897), from p.265 (archive.org philtrans08866558) [primary]: <https://archive.org/details/philtrans08866558>
+12. J. J. Thomson, On the Charge of Electricity carried by the Ions produced by Röntgen Rays, Phil. Mag. 5th ser. 46 (1898-12), pp.528–545 (archive.org londonedinburgh5461898lon) [primary]: <https://archive.org/details/londonedinburgh5461898lon>
 13. J. J. Thomson, On the Masses of the Ions in Gases at Low Pressures, Phil. Mag. 5th ser. 48 (1899), pp.547–567, p.554, p.555, p.563 [primary]
-14. Official Nobel website, nomination archive for the 1906 physics prize (18 nominations) [primary, institutional]
-15. J. P. Klason, presentation speech, 1906-12-10, nobelprize.org [primary]
-16. J. J. Thomson, Carriers of Negative Electricity, Nobel lecture, 1906-12-11, nobelprize.org [primary]
+14. Official Nobel website, nomination archive for the 1906 physics prize (18 nominations) [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1906>
+15. J. P. Klason, presentation speech, 1906-12-10, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1906/ceremony-speech/>
+16. J. J. Thomson, Carriers of Negative Electricity, Nobel lecture, 1906-12-11, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1906/thomson/lecture/>
 17. Nobel Foundation, table of prize amounts by year (1906: 138,536 Swedish kronor) [primary, institutional]
-18. G. J. Stoney, On the Cause of Double Lines and of Equidistant Satellites in the Spectra of Gases, Scientific Transactions of the Royal Dublin Society 4 (1891), p.583 (archive.org 11468449bsb) [primary]
+18. G. J. Stoney, On the Cause of Double Lines and of Equidistant Satellites in the Spectra of Gases, Scientific Transactions of the Royal Dublin Society 4 (1891), p.583 (archive.org 11468449bsb) [primary]: <https://archive.org/details/11468449bsb>
 19. J. J. Thomson, Electricity and Matter, 1904, p.50 [primary]
 20. H. A. Lorentz, The Theory of Electrons, 1909, p.117 [primary]
-21. J. J. Thomson, On the Structure of the Atom, Phil. Mag. 6th ser. 7 (1904-03), p.237 (archive.org londonedinburgh671904lond) [primary]
+21. J. J. Thomson, On the Structure of the Atom, Phil. Mag. 6th ser. 7 (1904-03), p.237 (archive.org londonedinburgh671904lond) [primary]: <https://archive.org/details/londonedinburgh671904lond>
 22. F. Braun, Ueber ein Verfahren zur Demonstration und zum Studium des zeitlichen Verlaufes variabler Ströme, Ann. d. Phys. 60 (1897), p.552 [primary]
 23. J. A. Fleming, US patent 803,684; On the Conversion of Electric Oscillations into Continuous Currents by means of a Vacuum Valve, Proc. Roy. Soc. 74 (1905), pp.476–487, p.477 [primary]
 24. The London Gazette, issue 28206, 1908-12-18, p.9650 (the knighthood) [primary]
-25. G. P. Thomson, Electronic Waves, Nobel lecture, 1938-06-07, nobelprize.org; Facts for the 1937 physics prize [primary]
-26. Official Nobel website biographies: E. Rutherford (1908 chemistry), F. W. Aston (1922 chemistry), C. G. Barkla (1917), N. Bohr (1922), C. T. R. Wilson (1927), O. W. Richardson (1928), E. V. Appleton (1947), M. Born (1954) [primary, institutional]
+25. G. P. Thomson, Electronic Waves, Nobel lecture, 1938-06-07, nobelprize.org; Facts for the 1937 physics prize [primary]: <https://www.nobelprize.org/prizes/physics/1937/thomson/lecture/> · <https://www.nobelprize.org/prizes/physics/1937/thomson/facts/>
+26. Official Nobel website biographies: E. Rutherford (1908 chemistry), F. W. Aston (1922 chemistry), C. G. Barkla (1917), N. Bohr (1922), C. T. R. Wilson (1927), O. W. Richardson (1928), E. V. Appleton (1947), M. Born (1954) [primary, institutional]: <https://www.nobelprize.org/prizes/chemistry/1908/rutherford/biographical/> · <https://www.nobelprize.org/prizes/chemistry/1922/aston/biographical/> · <https://www.nobelprize.org/prizes/physics/1917/barkla/biographical/> · <https://www.nobelprize.org/prizes/physics/1922/bohr/biographical/> · <https://www.nobelprize.org/prizes/physics/1927/wilson/biographical/> · <https://www.nobelprize.org/prizes/physics/1928/richardson/biographical/> · <https://www.nobelprize.org/prizes/physics/1947/appleton/biographical/> · <https://www.nobelprize.org/prizes/physics/1954/born/biographical/>
 27. Westminster Abbey website, entry Sir Joseph John Thomson [primary, institutional]
-28. P. G. Tait, Properties of Matter, 1885, §26 (archive.org cu31924002949141) [primary]
-29. G. Hon, B. R. Goldstein, J. J. Thomson's plum-pudding atomic model: The making of a scientific myth, Annalen der Physik 525 (2013), doi:10.1002/andp.201300732 [secondary]
-30. Official Nobel website, The Nobel Prize in Physics 1907, A. A. Michelson, Facts [primary, institutional]
+28. P. G. Tait, Properties of Matter, 1885, §26 (archive.org cu31924002949141) [primary]: <https://archive.org/details/cu31924002949141>
+29. G. Hon, B. R. Goldstein, J. J. Thomson's plum-pudding atomic model: The making of a scientific myth, Annalen der Physik 525 (2013), doi:10.1002/andp.201300732 [secondary]: <https://doi.org/10.1002/andp.201300732>
+30. Official Nobel website, The Nobel Prize in Physics 1907, A. A. Michelson, Facts [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1907/michelson/facts/>

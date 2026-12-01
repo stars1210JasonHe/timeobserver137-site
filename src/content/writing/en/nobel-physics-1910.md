@@ -643,30 +643,30 @@ The next episode is 1911, Wien, with the prize motivation his discoveries concer
 
 Numbered in order of first appearance in the main text. [primary] = original documents, publications of the time, or institutions' own catalog records. [secondary] = later research, reference works or retellings.
 
-1. J. D. van der Waals, Over de continuiteit van den gas- en vloeistoftoestand, doctoral thesis, Leiden University (A. W. Sijthoff, 1873), title page, p.55 (scan of the Leiden copy Diss. Leiden 1873: 17, ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf) [primary]
-2. J. C. Maxwell, review of the above, Nature 10(259) (1874-10-15), pp.477–480 (archive.org sim_nature-uk_1874-10-15_10_259) [primary]
-3. J. C. Maxwell, On the Dynamical Evidence of the Molecular Constitution of Bodies, Nature 11 (1875-03-04), p.359 (archive.org sim_nature-uk_1875-03-04_11_279), reprinted in The Scientific Papers of James Clerk Maxwell, vol. 2 (archive.org scientificpapers02maxwuoft) [primary]
-4. Official Nobel Prize: the 1910 physics prize facts page (prize motivation, dates of birth and death, affiliation), presentation speech page (O. Montelius), nobelprize.org [primary, institutional]
-5. Official Nobel Prize: biographies of van der Waals and of Onnes, nobelprize.org (used as secondary) [secondary, institutional]
-6. Biografisch Woordenboek van Nederland (BWN), entry on van der Waals (Snelders, 1979), resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr [secondary]
-7. Les Prix Nobel en 1910 (archive.org lesprixnobel1908nobe): the Academy's decision, the ceremony and attendance list, the laureate's short biography p.49, the banquet record pp.43–44 [primary]
-8. J. D. van der Waals, The Equation of State for Gases and Liquids, Nobel lecture (1910-12-12), nobelprize.org/uploads/2018/06/waals-lecture.pdf, printed pages 254–265 [primary]
-9. T. Andrews, The Bakerian Lecture. On the Continuity of the Gaseous and Liquid States of Matter, Philosophical Transactions of the Royal Society 159 (1869), pp.575–590, p.578, pp.581–583, p.589, plate LXIII (archive.org jstor-109009) [primary]
-10. Science Museum, London, collection record co2533, collection.sciencemuseumgroup.org.uk [secondary, institutional]
-11. H. Kamerlingh Onnes, The liquefaction of helium, Communications of the Physical Laboratory at Leiden No.108 (1908), p.3, p.8, KNAW Proceedings 11 p.175 (archive.org communicationsfr9710leid) [primary]
+1. J. D. van der Waals, Over de continuiteit van den gas- en vloeistoftoestand, doctoral thesis, Leiden University (A. W. Sijthoff, 1873), title page, p.55 (scan of the Leiden copy Diss. Leiden 1873: 17, ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf) [primary]: <https://ilorentz.org/history/proefschriften/sources/vanderWaals_1873.pdf>
+2. J. C. Maxwell, review of the above, Nature 10(259) (1874-10-15), pp.477–480 (archive.org sim_nature-uk_1874-10-15_10_259) [primary]: <https://archive.org/details/sim_nature-uk_1874-10-15_10_259>
+3. J. C. Maxwell, On the Dynamical Evidence of the Molecular Constitution of Bodies, Nature 11 (1875-03-04), p.359 (archive.org sim_nature-uk_1875-03-04_11_279), reprinted in The Scientific Papers of James Clerk Maxwell, vol. 2 (archive.org scientificpapers02maxwuoft) [primary]: <https://archive.org/details/sim_nature-uk_1875-03-04_11_279> · <https://archive.org/details/scientificpapers02maxwuoft>
+4. Official Nobel Prize: the 1910 physics prize facts page (prize motivation, dates of birth and death, affiliation), presentation speech page (O. Montelius), nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1910/waals/facts/> · <https://www.nobelprize.org/prizes/physics/1910/ceremony-speech/>
+5. Official Nobel Prize: biographies of van der Waals and of Onnes, nobelprize.org (used as secondary) [secondary, institutional]: <https://www.nobelprize.org/prizes/physics/1910/waals/biographical/> · <https://www.nobelprize.org/prizes/physics/1913/onnes/biographical/>
+6. Biografisch Woordenboek van Nederland (BWN), entry on van der Waals (Snelders, 1979), resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr [secondary]: <https://resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr>
+7. Les Prix Nobel en 1910 (archive.org lesprixnobel1908nobe): the Academy's decision, the ceremony and attendance list, the laureate's short biography p.49, the banquet record pp.43–44 [primary]: <https://archive.org/details/lesprixnobel1908nobe>
+8. J. D. van der Waals, The Equation of State for Gases and Liquids, Nobel lecture (1910-12-12), nobelprize.org/uploads/2018/06/waals-lecture.pdf, printed pages 254–265 [primary]: <https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf>
+9. T. Andrews, The Bakerian Lecture. On the Continuity of the Gaseous and Liquid States of Matter, Philosophical Transactions of the Royal Society 159 (1869), pp.575–590, p.578, pp.581–583, p.589, plate LXIII (archive.org jstor-109009) [primary]: <https://archive.org/details/jstor-109009>
+10. Science Museum, London, collection record co2533, collection.sciencemuseumgroup.org.uk [secondary, institutional]: <https://collection.sciencemuseumgroup.org.uk/objects/co2533>
+11. H. Kamerlingh Onnes, The liquefaction of helium, Communications of the Physical Laboratory at Leiden No.108 (1908), p.3, p.8, KNAW Proceedings 11 p.175 (archive.org communicationsfr9710leid) [primary]: <https://archive.org/details/communicationsfr9710leid>
 12. NIST Chemistry WebBook, critical constants and saturation data for seven gases (taken by Abel, 2026-10-24 and 11-12) [secondary]
-13. J. D. van der Waals, Die Continuität des gasförmigen und flüssigen Zustandes (translated by F. Roth, J. A. Barth, Leipzig, 1881), title page, translator's preface, p.124, p.127 (archive.org diecontinuittde00waalgoog) [primary]
-14. Physical Memoirs, Physical Society of London, vol. 1 (Taylor and Francis, 1889–90), p.333 (archive.org physicalmemoirss1188unse) [primary]
+13. J. D. van der Waals, Die Continuität des gasförmigen und flüssigen Zustandes (translated by F. Roth, J. A. Barth, Leipzig, 1881), title page, translator's preface, p.124, p.127 (archive.org diecontinuittde00waalgoog) [primary]: <https://archive.org/details/diecontinuittde00waalgoog>
+14. Physical Memoirs, Physical Society of London, vol. 1 (Taylor and Francis, 1889–90), p.333 (archive.org physicalmemoirss1188unse) [primary]: <https://archive.org/details/physicalmemoirss1188unse>
 15. J. Dewar, preliminary report on liquid hydrogen, Proceedings of the Royal Society 63 (1898), p.256 [primary]
-16. J. Dewar, centenary lecture at the Royal Institution (1899-06-07), Proceedings of the Royal Institution 16, pp.212–217, plates I–V (archive.org proceedings16roya) [primary]
-17. Official Nobel Prize: nomination archive for the 1910 physics prize (58 entries), nobelprize.org/nomination/archive, show.php?id=6636 (Richards), show.php?id=1615 (Ostwald nominating Einstein) [primary, institutional]
+16. J. Dewar, centenary lecture at the Royal Institution (1899-06-07), Proceedings of the Royal Institution 16, pp.212–217, plates I–V (archive.org proceedings16roya) [primary]: <https://archive.org/details/proceedings16roya>
+17. Official Nobel Prize: nomination archive for the 1910 physics prize (58 entries), nobelprize.org/nomination/archive, show.php?id=6636 (Richards), show.php?id=1615 (Ostwald nominating Einstein) [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1910> · <https://www.nobelprize.org/nomination/archive/show.php?id=6636> · <https://www.nobelprize.org/nomination/archive/show.php?id=1615>
 18. Wikimedia Commons, NobelPhysics1910.jpg (the diploma, as photographed in a Dutch magazine in 2016) [secondary]
 19. Nobel Foundation prize amount table; official Nobel data API prizeAmount [primary]
 20. Linde, US patent no. 728,173 for the liquefaction of air [primary]
-21. P. Debye, Die van der Waals'schen Kohäsionskräfte, proceedings of the Göttingen Society of Sciences (1920), pp.55–73 (eudml.org/doc/59074) [primary]
-22. Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 99(19) (2002), pp.12252–12256, abstract (pubmed 12198184) [primary]
-23. H. Kamerlingh Onnes, Nobel lecture (1913), p.325, nobelprize.org [primary]
+21. P. Debye, Die van der Waals'schen Kohäsionskräfte, proceedings of the Göttingen Society of Sciences (1920), pp.55–73 (eudml.org/doc/59074) [primary]: <https://eudml.org/doc/59074>
+22. Autumn et al., Evidence for van der Waals adhesion in gecko setae, PNAS 99(19) (2002), pp.12252–12256, abstract (pubmed 12198184) [primary]: <https://pubmed.ncbi.nlm.nih.gov/12198184/>
+23. H. Kamerlingh Onnes, Nobel lecture (1913), p.325, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1913/onnes/lecture/>
 24. University of Amsterdam archives (the date J. D. van der Waals Jr. became full professor), as cited in Gauss's source list [secondary]
 25. Boerhaave Museum, object V08346 (1898 plaster p-v-T model) [secondary, institutional]
-26. Official Nobel Prize: the 1911 physics prize facts page, presentation speech page, nomination archive 1911 [primary, institutional]
+26. Official Nobel Prize: the 1911 physics prize facts page, presentation speech page, nomination archive 1911 [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1911/wien/facts/> · <https://www.nobelprize.org/prizes/physics/1911/ceremony-speech/> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1911>
 27. Physics and numbers: Abel, physics-1910-v0.1 (verify_1910.py), script-1910-v0.1-physics-check, script-1910-v0.1-socrates-wording (2026-11-12), corresponding_1910.py; the numbers in this article independently recomputed by Euler (recompute_1910.py) [secondary]

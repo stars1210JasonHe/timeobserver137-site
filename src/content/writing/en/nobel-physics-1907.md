@@ -545,33 +545,33 @@ The next episode is 1908, Lippmann. In 1907 he received 7 nominations, as many a
 
 Numbered in order of first appearance in the main text. [primary] = original documents, newspapers and periodicals of the time, or institutions' own catalogue records; [secondary] = later research, reference works or retellings.
 
-1. A. A. Michelson, The Relative Motion of the Earth and the Luminiferous Ether, American Journal of Science (3) 22 (1881-08), pp.120–129 (archive.org sim_american-journal-of-science_1881-08_22_128) [primary]
-2. A. A. Michelson, E. W. Morley, On the Relative Motion of the Earth and the Luminiferous Ether, American Journal of Science (3) 34 (1887-11), pp.333–345 (archive.org sim_american-journal-of-science_1887-11_34_203; p.336 the city at two in the morning, pp.334–335 the reason for repeating it, p.337 the stone slab, p.341 the result) [primary]
-3. Official Nobel Prize: the 1907 physics prize facts page (prize motivation), presentation speech page (with footnote), Nobel lecture page, the 1907 banquet page, nobelprize.org [primary, institutional]
-4. T. Young, A Course of Lectures on Natural Philosophy and the Mechanical Arts (London, 1807), vol. 1, Plate XXX, Fig. 442, p.787 (BSB scan, archive.org 10057961bsb); Young's card experiment, read in 1803 and published in 1804, Phil. Trans. 94 (1804), pp.1–16 [primary]
+1. A. A. Michelson, The Relative Motion of the Earth and the Luminiferous Ether, American Journal of Science (3) 22 (1881-08), pp.120–129 (archive.org sim_american-journal-of-science_1881-08_22_128) [primary]: <https://archive.org/details/sim_american-journal-of-science_1881-08_22_128>
+2. A. A. Michelson, E. W. Morley, On the Relative Motion of the Earth and the Luminiferous Ether, American Journal of Science (3) 34 (1887-11), pp.333–345 (archive.org sim_american-journal-of-science_1887-11_34_203; p.336 the city at two in the morning, pp.334–335 the reason for repeating it, p.337 the stone slab, p.341 the result) [primary]: <https://archive.org/details/sim_american-journal-of-science_1887-11_34_203>
+3. Official Nobel Prize: the 1907 physics prize facts page (prize motivation), presentation speech page (with footnote), Nobel lecture page, the 1907 banquet page, nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1907/michelson/facts/> · <https://www.nobelprize.org/prizes/physics/1907/ceremony-speech/> · <https://www.nobelprize.org/prizes/physics/1907/michelson/lecture/>
+4. T. Young, A Course of Lectures on Natural Philosophy and the Mechanical Arts (London, 1807), vol. 1, Plate XXX, Fig. 442, p.787 (BSB scan, archive.org 10057961bsb); Young's card experiment, read in 1803 and published in 1804, Phil. Trans. 94 (1804), pp.1–16 [primary]: <https://archive.org/details/10057961bsb>
 5. R. A. Millikan, Biographical Memoir of Albert Abraham Michelson 1852–1931, National Academy of Sciences Biographical Memoirs 19 (1938), pp.118–147 (pp.124, 128–137 page images read by Gauss; includes the naval records) [primary (a contemporary's recollections)]
-6. Official Nobel Prize: Michelson's biography, nobelprize.org (used as secondary) [secondary, institutional]
-7. A. A. Michelson, Experimental Determination of the Velocity of Light (abstract), American Journal of Science (3) 18 (1879-11), pp.390–393, and the correction slip inserted by the author (archive.org sim_american-journal-of-science_1879-11_18_107) [primary]
+6. Official Nobel Prize: Michelson's biography, nobelprize.org (used as secondary) [secondary, institutional]: <https://www.nobelprize.org/prizes/physics/1907/michelson/biographical/>
+7. A. A. Michelson, Experimental Determination of the Velocity of Light (abstract), American Journal of Science (3) 18 (1879-11), pp.390–393, and the correction slip inserted by the author (archive.org sim_american-journal-of-science_1879-11_18_107) [primary]: <https://archive.org/details/sim_american-journal-of-science_1879-11_18_107>
 8. A. A. Michelson, Experimental Determination of the Velocity of Light, Astronomical Papers of the American Ephemeris 1, part 3, pp.109–145 (1880), p.141; Figs. 3 and 4 of the report (Project Gutenberg #11753) [primary]
-9. Lord Kelvin, Nineteenth Century Clouds over the Dynamical Theory of Heat and Light, Phil. Mag. (6) 2 (1901-07), from p.1, p.7 (archive.org londonedinburgh621901lond) [primary]
+9. Lord Kelvin, Nineteenth Century Clouds over the Dynamical Theory of Heat and Light, Phil. Mag. (6) 2 (1901-07), from p.1, p.7 (archive.org londonedinburgh621901lond) [primary]: <https://archive.org/details/londonedinburgh621901lond>
 10. U.S. Naval Academy Library online exhibition, Albert A. Michelson (usna.edu) [secondary, institutional]
 11. H. L. Levy, 920 O'Farrell Street (memoir), p.47 (quoted via Wikipedia; the original book not read) [secondary]
 12. Encyclopedia of Cleveland History; the University of Chicago campus newspaper (the year he went to Clark University) [secondary]
-13. Comptes rendus 116 (1893-04-17), pp.790–794, A. A. Michelson, Comparaison du mètre international avec la longueur d'onde de la lumière du cadmium (archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16) [primary]
+13. Comptes rendus 116 (1893-04-17), pp.790–794, A. A. Michelson, Comparaison du mètre international avec la longueur d'onde de la lumière du cadmium (archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16) [primary]: <https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16>
 14. International Bureau of Weights and Measures, Comptes rendus des séances de la deuxième Conférence générale des poids et mesures (1895), pp.26–27 (bipm.org CGPM2.pdf) [primary, institutional]
 15. A. A. Michelson, Détermination expérimentale de la valeur du mètre en longueurs d'ondes lumineuses, translated by J.-R. Benoît, Travaux et Mémoires du BIPM 11 (1895) (only the cover and the catalogue record checked; the main text not read) [primary]
-16. Official Nobel Prize: the 1907 physics prize presentation speech (K. B. Hasselberg) and the words of President Mörner, nobelprize.org [primary, institutional]
-17. A. A. Michelson, Recent Advances in Spectroscopy, Nobel lecture, 1907-12-12, nobelprize.org [primary]
-18. Nobel nomination archive, physics prize 1907, nobelprize.org/nomination/archive (30 entries) [primary, institutional]
+16. Official Nobel Prize: the 1907 physics prize presentation speech (K. B. Hasselberg) and the words of President Mörner, nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/1907/ceremony-speech/>
+17. A. A. Michelson, Recent Advances in Spectroscopy, Nobel lecture, 1907-12-12, nobelprize.org [primary]: <https://www.nobelprize.org/prizes/physics/1907/michelson/lecture/>
+18. Nobel nomination archive, physics prize 1907, nobelprize.org/nomination/archive (30 entries) [primary, institutional]: <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1907>
 19. Nobel Foundation prize amount table; official Nobel data API prizeAmount [primary]
 20. Official Nobel data API: the 1906 Peace Prize (Theodore Roosevelt) [primary, institutional]
-21. A. A. Michelson, Light Waves and Their Uses (Chicago, 1903), pp.23–24, pp.158–160 (archive.org lightwavestheiru1903mich) [primary]
+21. A. A. Michelson, Light Waves and Their Uses (Chicago, 1903), pp.23–24, pp.158–160 (archive.org lightwavestheiru1903mich) [primary]: <https://archive.org/details/lightwavestheiru1903mich>
 22. A. A. Michelson, Studies in Optics (Chicago, 1927), pp.162–163 (OCR) [primary]
 23. A. Einstein, Zur Elektrodynamik bewegter Körper, Ann. d. Phys. 17 (1905), pp.891–921 (full text of 31 pages, searched by Abel) [primary]
-24. J. van Dongen, On the role of the Michelson-Morley experiment: Einstein in Chicago, arXiv:0908.1545 (Einstein's three statements of 1954, 1942 and 1921 are all quoted from here) [secondary]
+24. J. van Dongen, On the role of the Michelson-Morley experiment: Einstein in Chicago, arXiv:0908.1545 (Einstein's three statements of 1954, 1942 and 1921 are all quoted from here) [secondary]: <https://arxiv.org/abs/0908.1545>
 25. A. A. Michelson, F. G. Pease, Measurement of the Diameter of α Orionis with the Interferometer, Astrophysical Journal 53 (1921), pp.249–259 (ADS text layer) [primary]
 26. A. A. Michelson, F. G. Pease, F. Pearson, Measurement of the Velocity of Light in a Partial Vacuum, Astrophysical Journal 82 (1935), pp.26–61 (ADS text layer) [primary]
-27. General Conference on Weights and Measures, 11th meeting (1960) Resolution 6, 17th meeting (1983) Resolution 1, bipm.org [primary, institutional]
-28. LIGO Laboratory: LIGO's Interferometer (ligo.caltech.edu/page/ligos-ifo) [primary, institutional]
-29. Official Nobel Prize: the 2017 physics prize, nobelprize.org [primary, institutional]
+27. General Conference on Weights and Measures, 11th meeting (1960) Resolution 6, 17th meeting (1983) Resolution 1, bipm.org [primary, institutional]: <https://www.bipm.org/en/committees/cg/cgpm/11-1960/resolution-6> · <https://www.bipm.org/en/committees/cg/cgpm/17-1983/resolution-1>
+28. LIGO Laboratory: LIGO's Interferometer (ligo.caltech.edu/page/ligos-ifo) [primary, institutional]: <https://ligo.caltech.edu/page/ligos-ifo>
+29. Official Nobel Prize: the 2017 physics prize, nobelprize.org [primary, institutional]: <https://www.nobelprize.org/prizes/physics/2017/summary/>
 30. Checks: the derivation and numbers checked by Abel (physics-1907-v0.2, verify_1907.py, verify_1907_v05_wording.py; the rotating mirror against the original table of the 1880 report); the numbers in this article independently recomputed by Euler [secondary]

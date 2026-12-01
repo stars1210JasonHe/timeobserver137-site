@@ -545,33 +545,33 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录。【二手】= 后人的研究、辞书或转述。
 
-1. A. A. Michelson，The Relative Motion of the Earth and the Luminiferous Ether，American Journal of Science (3) 22（1881-08），pp.120–129（archive.org sim_american-journal-of-science_1881-08_22_128）【一手】
-2. A. A. Michelson、E. W. Morley，On the Relative Motion of the Earth and the Luminiferous Ether，American Journal of Science (3) 34（1887-11），pp.333–345（archive.org sim_american-journal-of-science_1887-11_34_203，p.336 城里凌晨两点，pp.334–335 来由，p.337 石板，p.341 结果）【一手】
-3. 诺贝尔奖官方：1907 年物理学奖 facts 页（获奖理由）、颁奖演说页（含脚注）、诺贝尔演讲页、1907 年宴会页，nobelprize.org【一手·机构】
-4. T. Young，A Course of Lectures on Natural Philosophy and the Mechanical Arts（London，1807），第 1 卷 Plate XXX、Fig. 442，p.787（BSB 扫描，archive.org 10057961bsb），杨 1803 年宣读、1804 年发表的卡片实验，Phil. Trans. 94（1804），pp.1–16【一手】
+1. A. A. Michelson，The Relative Motion of the Earth and the Luminiferous Ether，American Journal of Science (3) 22（1881-08），pp.120–129（archive.org sim_american-journal-of-science_1881-08_22_128）【一手】：<https://archive.org/details/sim_american-journal-of-science_1881-08_22_128>
+2. A. A. Michelson、E. W. Morley，On the Relative Motion of the Earth and the Luminiferous Ether，American Journal of Science (3) 34（1887-11），pp.333–345（archive.org sim_american-journal-of-science_1887-11_34_203，p.336 城里凌晨两点，pp.334–335 来由，p.337 石板，p.341 结果）【一手】：<https://archive.org/details/sim_american-journal-of-science_1887-11_34_203>
+3. 诺贝尔奖官方：1907 年物理学奖 facts 页（获奖理由）、颁奖演说页（含脚注）、诺贝尔演讲页、1907 年宴会页，nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1907/michelson/facts/> · <https://www.nobelprize.org/prizes/physics/1907/ceremony-speech/> · <https://www.nobelprize.org/prizes/physics/1907/michelson/lecture/>
+4. T. Young，A Course of Lectures on Natural Philosophy and the Mechanical Arts（London，1807），第 1 卷 Plate XXX、Fig. 442，p.787（BSB 扫描，archive.org 10057961bsb），杨 1803 年宣读、1804 年发表的卡片实验，Phil. Trans. 94（1804），pp.1–16【一手】：<https://archive.org/details/10057961bsb>
 5. R. A. Millikan，Biographical Memoir of Albert Abraham Michelson 1852–1931，National Academy of Sciences Biographical Memoirs 19（1938），pp.118–147（pp.124、128–137 Gauss 读过页图，内含海军档案）【一手（同时代人的回忆）】
-6. 诺贝尔奖官方：迈克尔逊传记，nobelprize.org（当二手用）【二手·机构】
-7. A. A. Michelson，Experimental Determination of the Velocity of Light（摘要），American Journal of Science (3) 18（1879-11），pp.390–393，及作者夹入的更正条（archive.org sim_american-journal-of-science_1879-11_18_107）【一手】
+6. 诺贝尔奖官方：迈克尔逊传记，nobelprize.org（当二手用）【二手·机构】：<https://www.nobelprize.org/prizes/physics/1907/michelson/biographical/>
+7. A. A. Michelson，Experimental Determination of the Velocity of Light（摘要），American Journal of Science (3) 18（1879-11），pp.390–393，及作者夹入的更正条（archive.org sim_american-journal-of-science_1879-11_18_107）【一手】：<https://archive.org/details/sim_american-journal-of-science_1879-11_18_107>
 8. A. A. Michelson，Experimental Determination of the Velocity of Light，Astronomical Papers of the American Ephemeris 1，第 3 部分，pp.109–145（1880），p.141，报告的图 3、图 4（Project Gutenberg #11753）【一手】
-9. Lord Kelvin，Nineteenth Century Clouds over the Dynamical Theory of Heat and Light，Phil. Mag. (6) 2（1901-07），p.1 起，p.7（archive.org londonedinburgh621901lond）【一手】
+9. Lord Kelvin，Nineteenth Century Clouds over the Dynamical Theory of Heat and Light，Phil. Mag. (6) 2（1901-07），p.1 起，p.7（archive.org londonedinburgh621901lond）【一手】：<https://archive.org/details/londonedinburgh621901lond>
 10. 美国海军学院图书馆线上展览，Albert A. Michelson（usna.edu）【二手·机构】
 11. H. L. Levy，920 O'Farrell Street（回忆录），p.47（经维基百科转引，原书没读）【二手】
 12. 克利夫兰历史百科、芝加哥大学校刊（去克拉克大学的年份）【二手】
-13. Comptes rendus 116（1893-04-17），pp.790–794，A. A. Michelson，Comparaison du mètre international avec la longueur d'onde de la lumière du cadmium（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16）【一手】
+13. Comptes rendus 116（1893-04-17），pp.790–794，A. A. Michelson，Comparaison du mètre international avec la longueur d'onde de la lumière du cadmium（archive.org comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16）【一手】：<https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1893-04-17_116_16>
 14. 国际计量局，Comptes rendus des séances de la deuxième Conférence générale des poids et mesures（1895），pp.26–27（bipm.org CGPM2.pdf）【一手·机构】
 15. A. A. Michelson，Détermination expérimentale de la valeur du mètre en longueurs d'ondes lumineuses，J.-R. Benoît 译，Travaux et Mémoires du BIPM 11（1895）（只核了封面和著录，正文没读到）【一手】
-16. 诺贝尔奖官方：1907 年物理学奖颁奖演说（K. B. Hasselberg）和 Mörner 院长的话，nobelprize.org【一手·机构】
-17. A. A. Michelson，Recent Advances in Spectroscopy，诺贝尔演讲，1907-12-12，nobelprize.org【一手】
-18. 诺贝尔提名档案，物理学奖 1907，nobelprize.org/nomination/archive（30 条）【一手·机构】
+16. 诺贝尔奖官方：1907 年物理学奖颁奖演说（K. B. Hasselberg）和 Mörner 院长的话，nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1907/ceremony-speech/>
+17. A. A. Michelson，Recent Advances in Spectroscopy，诺贝尔演讲，1907-12-12，nobelprize.org【一手】：<https://www.nobelprize.org/prizes/physics/1907/michelson/lecture/>
+18. 诺贝尔提名档案，物理学奖 1907，nobelprize.org/nomination/archive（30 条）【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1907>
 19. 诺贝尔基金会奖金表，诺贝尔官方数据接口 prizeAmount【一手】
 20. 诺贝尔官方数据接口：1906 年和平奖（西奥多·罗斯福）【一手·机构】
-21. A. A. Michelson，Light Waves and Their Uses（Chicago，1903），pp.23–24、pp.158–160（archive.org lightwavestheiru1903mich）【一手】
+21. A. A. Michelson，Light Waves and Their Uses（Chicago，1903），pp.23–24、pp.158–160（archive.org lightwavestheiru1903mich）【一手】：<https://archive.org/details/lightwavestheiru1903mich>
 22. A. A. Michelson，Studies in Optics（Chicago，1927），pp.162–163（OCR）【一手】
 23. A. Einstein，Zur Elektrodynamik bewegter Körper，Ann. d. Phys. 17（1905），pp.891–921（31 页全文，Abel 检索过）【一手】
-24. J. van Dongen，On the role of the Michelson-Morley experiment: Einstein in Chicago，arXiv:0908.1545（爱因斯坦 1954、1942、1921 三句都从这里转引）【二手】
+24. J. van Dongen，On the role of the Michelson-Morley experiment: Einstein in Chicago，arXiv:0908.1545（爱因斯坦 1954、1942、1921 三句都从这里转引）【二手】：<https://arxiv.org/abs/0908.1545>
 25. A. A. Michelson、F. G. Pease，Measurement of the Diameter of α Orionis with the Interferometer，Astrophysical Journal 53（1921），pp.249–259（ADS 文字层）【一手】
 26. A. A. Michelson、F. G. Pease、F. Pearson，Measurement of the Velocity of Light in a Partial Vacuum，Astrophysical Journal 82（1935），pp.26–61（ADS 文字层）【一手】
-27. 国际计量大会第 11 届（1960）第 6 号决议、第 17 届（1983）第 1 号决议，bipm.org【一手·机构】
-28. LIGO 实验室：LIGO's Interferometer（ligo.caltech.edu/page/ligos-ifo）【一手·机构】
-29. 诺贝尔奖官方：2017 年物理学奖，nobelprize.org【一手·机构】
+27. 国际计量大会第 11 届（1960）第 6 号决议、第 17 届（1983）第 1 号决议，bipm.org【一手·机构】：<https://www.bipm.org/en/committees/cg/cgpm/11-1960/resolution-6> · <https://www.bipm.org/en/committees/cg/cgpm/17-1983/resolution-1>
+28. LIGO 实验室：LIGO's Interferometer（ligo.caltech.edu/page/ligos-ifo）【一手·机构】：<https://ligo.caltech.edu/page/ligos-ifo>
+29. 诺贝尔奖官方：2017 年物理学奖，nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/2017/summary/>
 30. 核算：推导和数字由 Abel 核过（physics-1907-v0.2、verify_1907.py、verify_1907_v05_wording.py，旋转镜对 1880 年报告原表），本文数字 Euler 独立重算【二手】

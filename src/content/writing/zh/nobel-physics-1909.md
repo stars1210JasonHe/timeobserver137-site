@@ -698,41 +698,41 @@ $$
 
 按正文第一次出现的顺序编号。【一手】= 原始文献、当时的报刊或机构自己的著录。【二手】= 后人的研究、辞书或转述。
 
-1. G. Marconi，致《纽约先驱报》的信，转载于 Electrical World and Engineer 38(25)（1901-12-21），p.1024，同期 p.1023 编辑部报道（archive.org sim_electrical-world_1901-12-21_38_25，叶 n13）【一手】
-2. 诺贝尔奖官方：1909 年物理学奖 facts 页（获奖理由、两人的单位）、颁奖演说页（H. Hildebrand）、马可尼和布劳恩的诺贝尔演讲页，nobelprize.org【一手·机构】
-3. G. Marconi，Wireless Telegraphic Communication，诺贝尔演讲（1909-12-11），nobelprize.org/uploads/2018/06/marconi-lecture.pdf，PDF p.1、p.8、p.12–14、p.18 等【一手】
-4. F. Braun，Electrical Oscillations and Wireless Telegraphy，诺贝尔演讲（1909-12-11），nobelprize.org/uploads/2018/06/braun-lecture.pdf，PDF p.1–3、p.6、p.9、p.20【一手】
-5. 诺贝尔奖官方：马可尼传记、布劳恩传记，nobelprize.org（当二手用）【二手·机构】
+1. G. Marconi，致《纽约先驱报》的信，转载于 Electrical World and Engineer 38(25)（1901-12-21），p.1024，同期 p.1023 编辑部报道（archive.org sim_electrical-world_1901-12-21_38_25，叶 n13）【一手】：<https://archive.org/details/sim_electrical-world_1901-12-21_38_25>
+2. 诺贝尔奖官方：1909 年物理学奖 facts 页（获奖理由、两人的单位）、颁奖演说页（H. Hildebrand）、马可尼和布劳恩的诺贝尔演讲页，nobelprize.org【一手·机构】：<https://www.nobelprize.org/prizes/physics/1909/marconi/facts/> · <https://www.nobelprize.org/prizes/physics/1909/ceremony-speech/> · <https://www.nobelprize.org/prizes/physics/1909/marconi/lecture/> · <https://www.nobelprize.org/prizes/physics/1909/braun/lecture/>
+3. G. Marconi，Wireless Telegraphic Communication，诺贝尔演讲（1909-12-11），nobelprize.org/uploads/2018/06/marconi-lecture.pdf，PDF p.1、p.8、p.12–14、p.18 等【一手】：<https://www.nobelprize.org/uploads/2018/06/marconi-lecture.pdf>
+4. F. Braun，Electrical Oscillations and Wireless Telegraphy，诺贝尔演讲（1909-12-11），nobelprize.org/uploads/2018/06/braun-lecture.pdf，PDF p.1–3、p.6、p.9、p.20【一手】：<https://www.nobelprize.org/uploads/2018/06/braun-lecture.pdf>
+5. 诺贝尔奖官方：马可尼传记、布劳恩传记，nobelprize.org（当二手用）【二手·机构】：<https://www.nobelprize.org/prizes/physics/1909/marconi/biographical/> · <https://www.nobelprize.org/prizes/physics/1909/braun/biographical/>
 6. H. Hertz，Electric Waves（D. E. Jones 英译，1893），p.41、p.132–133【一手】
-7. J. J. Fahie，A History of Wireless Telegraphy（Blackwood，1901），附录 E，马可尼 1896 年英国专利第 12,039 号的重排全文（archive.org historywirelesst00fahirich）【一手（重排本）】
+7. J. J. Fahie，A History of Wireless Telegraphy（Blackwood，1901），附录 E，马可尼 1896 年英国专利第 12,039 号的重排全文（archive.org historywirelesst00fahirich）【一手（重排本）】：<https://archive.org/details/historywirelesst00fahirich>
 8. Treccani 百科，马可尼条【二手】
 9. 牛津科学史博物馆，Coherer Receiver（Inv. 86390）说明页，hsm.ox.ac.uk【二手·机构】
-10. 伦敦科学博物馆藏品记录 co35556、co36025，collection.sciencemuseumgroup.org.uk【二手·机构】
-11. G. Marconi，The Progress of Electric Space Telegraphy（1902-06-13），Notices of the Proceedings of the Royal Institution 17，p.208（archive.org noticesofproceed1719roya，叶 n247）【一手】
+10. 伦敦科学博物馆藏品记录 co35556、co36025，collection.sciencemuseumgroup.org.uk【二手·机构】：<https://collection.sciencemuseumgroup.org.uk/objects/co35556> · <https://collection.sciencemuseumgroup.org.uk/objects/co36025>
+11. G. Marconi，The Progress of Electric Space Telegraphy（1902-06-13），Notices of the Proceedings of the Royal Institution 17，p.208（archive.org noticesofproceed1719roya，叶 n247）【一手】：<https://archive.org/details/noticesofproceed1719roya>
 12. F. Braun，论金属硫化物导电的文章，Annalen der Physik und Chemie 153（1874），p.557【一手】
-13. F. Braun，Drahtlose Telegraphie durch Wasser und Luft（Veit & Comp.，莱比锡，1901），pp.35–37（archive.org drahtlosetelegr00braugoog）【一手】
+13. F. Braun，Drahtlose Telegraphie durch Wasser und Luft（Veit & Comp.，莱比锡，1901），pp.35–37（archive.org drahtlosetelegr00braugoog）【一手】：<https://archive.org/details/drahtlosetelegr00braugoog>
 14. IEEE 里程碑说明（马可尼 1894–1895、波波夫 1895、博斯 1895）【二手·机构】
-15. M. Scott、J. Wild，Astronomy & Geophysics 66(2)（2025），centaur.reading.ac.uk/121830/，文中引 J. A. Ratcliffe，Proc. IEE 121（1974）【二手】
+15. M. Scott、J. Wild，Astronomy & Geophysics 66(2)（2025），centaur.reading.ac.uk/121830/，文中引 J. A. Ratcliffe，Proc. IEE 121（1974）【二手】：<https://centaur.reading.ac.uk/121830/>
 16. Neue Deutsche Biographie，布劳恩条（J. Zenneck 撰，1955）【二手】
 17. Brooklyn Daily Eagle（1915-05-16），经 teslauniverse.com 转录【一手（转录）】
 18. The New York Times（1918-04-22），布劳恩讣告【一手】
 19. 《芝加哥论坛报》（1909-01-25）头版【一手】
-20. Electrical Review and Western Electrician 54(5)（1909-01-30），p.197，To the Credit of the Wireless（archive.org sim_factory_1909-01-30_54_5）【一手】
-21. Electrical World 53(5)（1909-01-28），p.254，社论 C. Q. D.（archive.org sim_electrical-world_1909-01-28_53_5）【一手】
-22. Electrical Review and Western Electrician 57(6)（1910-08-06），p.254，The Wireless as a Police Help（archive.org sim_factory_1910-08-06_57_6）【一手】
-23. The New York Times（1910-08-01）（archive.org sim_new-york-times_the-new-york-times_1910-08-01_59_19182）【一手】
-24. Trial of Hawley Harvey Crippen（1920），附录 A，转载《每日邮报》1910-07-31（archive.org trialofhawleyhar00cripiala）【一手】
-25. 诺贝尔提名档案，物理学奖 1909（49 条），nobelprize.org/nomination/archive，Granqvist 一条 show.php?id=461【一手·机构】
-26. Les Prix Nobel en 1909（与 1908、1910 合订，archive.org lesprixnobel1908nobe）：科学院决定、典礼时间、出席名单、宴会致辞【一手】
+20. Electrical Review and Western Electrician 54(5)（1909-01-30），p.197，To the Credit of the Wireless（archive.org sim_factory_1909-01-30_54_5）【一手】：<https://archive.org/details/sim_factory_1909-01-30_54_5>
+21. Electrical World 53(5)（1909-01-28），p.254，社论 C. Q. D.（archive.org sim_electrical-world_1909-01-28_53_5）【一手】：<https://archive.org/details/sim_electrical-world_1909-01-28_53_5>
+22. Electrical Review and Western Electrician 57(6)（1910-08-06），p.254，The Wireless as a Police Help（archive.org sim_factory_1910-08-06_57_6）【一手】：<https://archive.org/details/sim_factory_1910-08-06_57_6>
+23. The New York Times（1910-08-01）（archive.org sim_new-york-times_the-new-york-times_1910-08-01_59_19182）【一手】：<https://archive.org/details/sim_new-york-times_the-new-york-times_1910-08-01_59_19182>
+24. Trial of Hawley Harvey Crippen（1920），附录 A，转载《每日邮报》1910-07-31（archive.org trialofhawleyhar00cripiala）【一手】：<https://archive.org/details/trialofhawleyhar00cripiala>
+25. 诺贝尔提名档案，物理学奖 1909（49 条），nobelprize.org/nomination/archive，Granqvist 一条 show.php?id=461【一手·机构】：<https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1909> · <https://www.nobelprize.org/nomination/archive/show.php?id=461>
+26. Les Prix Nobel en 1909（与 1908、1910 合订，archive.org lesprixnobel1908nobe）：科学院决定、典礼时间、出席名单、宴会致辞【一手】：<https://archive.org/details/lesprixnobel1908nobe>
 27. 诺贝尔基金会奖金表，诺贝尔官方数据接口 prizeAmount【一手】
-28. Marconi Wireless Telegraph Co. of America v. United States，320 U.S. 1（1943-06-21），康奈尔大学法学院 LII 全文【一手】
-29. PBS，pbs.org/tesla/ll/ll_whoradio.html【二手】
+28. Marconi Wireless Telegraph Co. of America v. United States，320 U.S. 1（1943-06-21），康奈尔大学法学院 LII 全文【一手】：<https://www.law.cornell.edu/supremecourt/text/320/1>
+29. PBS，pbs.org/tesla/ll/ll_whoradio.html【二手】：<https://www.pbs.org/tesla/ll/ll_whoradio.html>
 30. 美国参议院泰坦尼克号调查记录（1912-04-19 起），titanicinquiry.org 转录【一手（转录）】
 31. Electrical World（1915-05-15），p.1263，The New York Times（1915-05-07）【一手】
 32. Wikimedia Commons，Nobelpreis_Ferdinand_Braun_1.jpg（B. Mücke 摄，2024）【二手】
 33. The Christian Science Monitor（1923-09-17），Gazzetta Ufficiale del Regno d'Italia（1930-09-24）第 223 号 p.3798【一手】
 34. The Manchester Guardian（1937-07-21）【一手】
-35. Proceedings of the Institute of Radio Engineers 21(12)（1933-12），p.1752 书评（archive.org proceedings-of-the-institute-of-radio-engineers_1933-12_21_12，叶 n135）【一手】
-36. 诺贝尔奖官方：1947 年物理学奖 facts 页（阿普尔顿）【一手·机构】
-37. 诺贝尔奖官方：1910 年物理学奖 facts 页（范德瓦尔斯），提名档案 1910（58 条）【一手·机构】
+35. Proceedings of the Institute of Radio Engineers 21(12)（1933-12），p.1752 书评（archive.org proceedings-of-the-institute-of-radio-engineers_1933-12_21_12，叶 n135）【一手】：<https://archive.org/details/proceedings-of-the-institute-of-radio-engineers_1933-12_21_12>
+36. 诺贝尔奖官方：1947 年物理学奖 facts 页（阿普尔顿）【一手·机构】：<https://www.nobelprize.org/prizes/physics/1947/appleton/facts/>
+37. 诺贝尔奖官方：1910 年物理学奖 facts 页（范德瓦尔斯），提名档案 1910（58 条）【一手·机构】：<https://www.nobelprize.org/prizes/physics/1910/waals/facts/> · <https://www.nobelprize.org/nomination/archive/list.php?prize=1&year=1910>
 38. 物理和数字：Abel，physics-1909-v0.1（verify_1909.py），2026-11-11 的 verify_1909_script.py、verify_1909_v02.py、verify_1909_socrates.py、verify_1909_groundwave.py，本文数字 Euler 独立重算（recompute_1909.py）【二手】
