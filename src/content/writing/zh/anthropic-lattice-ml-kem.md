@@ -11,6 +11,10 @@ tags:
 excerpt: "2026 年 11 月 30 日，Anthropic 公开了一个量子算法，针对新一代加密标准 ML-KEM 底下的那一类数学问题。同一个对称，让 ML-KEM 又小又快，也给破解它的算法留了口子。"
 ---
 
+**配套视频（YouTube）**：英文原声，可切换中文配音，中英字幕
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/Mo-jhVY5HG4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="RSA&#39;s Replacement Cracked? Is Your Bank Card Still Safe?"></iframe>
+
 ## 1　同一个算法，两种结局
 
 2026 年 11 月 30 日，Anthropic 在 GitHub 上公开了四篇数学论文，最长的论文有 283 页，这一期讲的主要是它，下文叫它论文 1。论文还附了一份完整的 Lean 证明。Lean 是数学形式化证明的软件，能让计算机逐行检查一个数学证明有没有漏洞。论文附带的说明文件写着，这个结果是 Anthropic 内部一个用来做研究的 Claude 模型发现的，而交给 Lean 检查的那份证明也是 AI 写的。
