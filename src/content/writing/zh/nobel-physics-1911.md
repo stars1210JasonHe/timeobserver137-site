@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 11
 excerpt: "1893 年 2 月，柏林的普鲁士科学院收到一篇论文，第 62 页上有四行字排得特别开。写下它们的维恩只用热力学和一只镜子做的盒子，推出「温度乘波长不变」，1911 年的奖给了他，颁奖演说却说解决问题的是普朗克。"
-draft: true
 ---
 
 **配套视频（YouTube）**：英文原声，可切换中文配音，中英字幕
@@ -882,23 +881,23 @@ $$u_\lambda = \frac{c_1\, \lambda^{-5}}{e^{c_2/(\lambda T)} - 1}$$
 
 ## 参考来源
 
-1. W. Wien，Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie，Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin 1893，pp.55 起（p.55、p.62 看过页图），https://archive.org/details/sitzungsberichte1893deut【一手】
-2. W. Wien，Temperatur und Entropie der Strahlung，Annalen der Physik und Chemie 52（1894）pp.132–165，https://archive.org/details/sim_annalen-der-physik_1894_52_5【一手】
-3. W. Wien，Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers，Annalen der Physik und Chemie 58（1896）pp.662–669，https://archive.org/details/sim_annalen-der-physik_1896_58_4【一手】
-4. W. Wien，Ein Rückblick（1927），收在 Aus dem Leben und Wirken eines Physikers，Leipzig：J. A. Barth，1930，pp.1–50。读的是 zeno.org 的全文转录，http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+Rückblick【一手，转录】
-5. F. Paschen，Annalen der Physik 58（1896）p.492，https://archive.org/details/sim_annalen-der-physik_1896_58_3 ，和 Annalen der Physik 60（1897）pp.710–711，https://archive.org/details/sim_annalen-der-physik_1897_60_4【一手】
-6. O. Lummer、E. Pringsheim，Verhandlungen der Deutschen Physikalischen Gesellschaft 1（1899）p.23 起、p.215 起，https://archive.org/details/verhandlungende63unkngoog ，和同刊 2（1900）p.163 起，https://archive.org/details/verhandlungende01goog【一手】
-7. M. Planck，Ueber eine Verbesserung der Wien'schen Spectralgleichung，Verhandlungen der Deutschen Physikalischen Gesellschaft 2（1900）pp.202–204，https://archive.org/details/verhandlungende01goog【一手】
-8. H. Rubens、F. Kurlbaum，Sitzungsberichte der Preußischen Akademie der Wissenschaften 1900，pp.929–941，https://archive.org/details/sitzungsbericht26unkngoog ，和 Annalen der Physik（4）4（1901）pp.649–666，https://archive.org/details/sim_annalen-der-physik_1901_4_4【一手】
-9. L. Boltzmann，Annalen der Physik und Chemie（Wiedemann）22（1884）pp.291–294，https://archive.org/details/sim_annalen-der-physik_1884_22_6【一手】
-10. A. Einstein，Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt，Annalen der Physik 17（1905）pp.132–148，https://archive.org/details/sim_annalen-der-physik_1905_17_1【一手】
-11. Annalen der Physik 21（1906）第 1 期封面，https://archive.org/details/sim_annalen-der-physik_1906_21_1【一手】
-12. 诺贝尔奖官方：1911 年物理学奖简介页、传记、颁奖演说（E. W. Dahlgren）、宴会致辞（德文）、诺贝尔演讲 On the Laws of Thermal Radiation、提名档案（1911 年 27 条，1910 年 id 4005，1912 年 id 1617）、官方数据接口、诺贝尔基金会历年奖金表，https://www.nobelprize.org/prizes/physics/1911/wien/facts/【一手·机构】
-13. S. L. Wolff，Wien, Wilhelm，Neue Deutsche Biographie 28（2024），https://www.deutsche-biographie.de/118767844.html【二手】，维尔茨堡大学档案馆的维恩页面【二手·机构】
+1. W. Wien，Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie，Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin 1893，pp.55 起（p.55、p.62 看过页图），<https://archive.org/details/sitzungsberichte1893deut>【一手】
+2. W. Wien，Temperatur und Entropie der Strahlung，Annalen der Physik und Chemie 52（1894）pp.132–165，<https://archive.org/details/sim_annalen-der-physik_1894_52_5>【一手】
+3. W. Wien，Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers，Annalen der Physik und Chemie 58（1896）pp.662–669，<https://archive.org/details/sim_annalen-der-physik_1896_58_4>【一手】
+4. W. Wien，Ein Rückblick（1927），收在 Aus dem Leben und Wirken eines Physikers，Leipzig：J. A. Barth，1930，pp.1–50。读的是 zeno.org 的全文转录，<http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+Rückblick>【一手，转录】
+5. F. Paschen，Annalen der Physik 58（1896）p.492，<https://archive.org/details/sim_annalen-der-physik_1896_58_3> ，和 Annalen der Physik 60（1897）pp.710–711，<https://archive.org/details/sim_annalen-der-physik_1897_60_4>【一手】
+6. O. Lummer、E. Pringsheim，Verhandlungen der Deutschen Physikalischen Gesellschaft 1（1899）p.23 起、p.215 起，<https://archive.org/details/verhandlungende63unkngoog> ，和同刊 2（1900）p.163 起，<https://archive.org/details/verhandlungende01goog>【一手】
+7. M. Planck，Ueber eine Verbesserung der Wien'schen Spectralgleichung，Verhandlungen der Deutschen Physikalischen Gesellschaft 2（1900）pp.202–204，<https://archive.org/details/verhandlungende01goog>【一手】
+8. H. Rubens、F. Kurlbaum，Sitzungsberichte der Preußischen Akademie der Wissenschaften 1900，pp.929–941，<https://archive.org/details/sitzungsbericht26unkngoog> ，和 Annalen der Physik（4）4（1901）pp.649–666，<https://archive.org/details/sim_annalen-der-physik_1901_4_4>【一手】
+9. L. Boltzmann，Annalen der Physik und Chemie（Wiedemann）22（1884）pp.291–294，<https://archive.org/details/sim_annalen-der-physik_1884_22_6>【一手】
+10. A. Einstein，Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt，Annalen der Physik 17（1905）pp.132–148，<https://archive.org/details/sim_annalen-der-physik_1905_17_1>【一手】
+11. Annalen der Physik 21（1906）第 1 期封面，<https://archive.org/details/sim_annalen-der-physik_1906_21_1>【一手】
+12. 诺贝尔奖官方：1911 年物理学奖简介页、传记、颁奖演说（E. W. Dahlgren）、宴会致辞（德文）、诺贝尔演讲 On the Laws of Thermal Radiation、提名档案（1911 年 27 条，1910 年 id 4005，1912 年 id 1617）、官方数据接口、诺贝尔基金会历年奖金表，<https://www.nobelprize.org/prizes/physics/1911/wien/facts/>【一手·机构】
+13. S. L. Wolff，Wien, Wilhelm，Neue Deutsche Biographie 28（2024），<https://www.deutsche-biographie.de/118767844.html>【二手】，维尔茨堡大学档案馆的维恩页面【二手·机构】
 14. Aufruf an die Kulturwelt（1914）签名名单，German History in Documents and Images，germanhistorydocs.org，ghdi:document-938【一手】
-15. NASA，Universe glossary（Wien's displacement law 条），https://science.nasa.gov/universe/glossary/ ，和 T. Risch，Understanding Radiation Thermometry – Part I（2015）p.49，https://ntrs.nasa.gov/api/citations/20150021314/downloads/20150021314.pdf【二手·机构】
-16. NIST CODATA，Wien wavelength displacement law constant，https://physics.nist.gov/cgi-bin/cuu/Value?bwien【一手·机构】
+15. NASA，Universe glossary（Wien's displacement law 条），<https://science.nasa.gov/universe/glossary/> ，和 T. Risch，Understanding Radiation Thermometry – Part I（2015）p.49，<https://ntrs.nasa.gov/api/citations/20150021314/downloads/20150021314.pdf>【二手·机构】
+16. NIST CODATA，Wien wavelength displacement law constant，<https://physics.nist.gov/cgi-bin/cuu/Value?bwien>【一手·机构】
 17. 国际天文学联合会 2015 年决议 B3（太阳标称值），arXiv:1510.07674【一手·机构】
-18. D. J. Fixsen，The Astrophysical Journal 707（2009）916，arXiv:0911.1955【一手】，COBE FIRAS 谱图，https://lambda.gsfc.nasa.gov/product/cobe/firas_image.html【一手·机构】，2006 年诺贝尔物理学奖新闻稿【一手·机构】
+18. D. J. Fixsen，The Astrophysical Journal 707（2009）916，arXiv:0911.1955【一手】，COBE FIRAS 谱图，<https://lambda.gsfc.nasa.gov/product/cobe/firas_image.html>【一手·机构】，2006 年诺贝尔物理学奖新闻稿【一手·机构】
 19. S. Shen、A. Narayanaswamy、G. Chen，Nano Letters 9（8）（2009）2909–2913（读的是摘要）【一手】
 20. 物理推导和数值：Abel 2026-10-24 的 1911 物理稿和 11-17 的推导核对，以及本文的复算 recompute_1911.py

@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 11
 excerpt: "In February 1893, the Prussian Academy of Sciences in Berlin received a paper; on page 62 of it, four lines were printed spaced especially far apart. With nothing but thermodynamics and a box made of mirrors, Wien, who wrote them, derived “temperature times wavelength stays constant”; the 1911 prize went to him, yet the presentation speech said that it was Planck who solved the problem."
-draft: true
 ---
 
 **Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
@@ -882,23 +881,23 @@ The next episode is 1912. That year's physics prize went to the Swede Nils Gusta
 
 ## References
 
-1. W. Wien, Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie, Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin 1893, pp.55 ff. (page images of p.55 and p.62 seen), https://archive.org/details/sitzungsberichte1893deut [primary]
-2. W. Wien, Temperatur und Entropie der Strahlung, Annalen der Physik und Chemie 52 (1894) pp.132–165, https://archive.org/details/sim_annalen-der-physik_1894_52_5 [primary]
-3. W. Wien, Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers, Annalen der Physik und Chemie 58 (1896) pp.662–669, https://archive.org/details/sim_annalen-der-physik_1896_58_4 [primary]
-4. W. Wien, Ein Rückblick (1927), in Aus dem Leben und Wirken eines Physikers, Leipzig: J. A. Barth, 1930, pp.1–50. Read in the full-text transcription at zeno.org, http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+Rückblick [primary, transcription]
-5. F. Paschen, Annalen der Physik 58 (1896) p.492, https://archive.org/details/sim_annalen-der-physik_1896_58_3 , and Annalen der Physik 60 (1897) pp.710–711, https://archive.org/details/sim_annalen-der-physik_1897_60_4 [primary]
-6. O. Lummer, E. Pringsheim, Verhandlungen der Deutschen Physikalischen Gesellschaft 1 (1899) p.23 ff., p.215 ff., https://archive.org/details/verhandlungende63unkngoog , and the same journal 2 (1900) p.163 ff., https://archive.org/details/verhandlungende01goog [primary]
-7. M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900) pp.202–204, https://archive.org/details/verhandlungende01goog [primary]
-8. H. Rubens, F. Kurlbaum, Sitzungsberichte der Preußischen Akademie der Wissenschaften 1900, pp.929–941, https://archive.org/details/sitzungsbericht26unkngoog , and Annalen der Physik (4) 4 (1901) pp.649–666, https://archive.org/details/sim_annalen-der-physik_1901_4_4 [primary]
-9. L. Boltzmann, Annalen der Physik und Chemie (Wiedemann) 22 (1884) pp.291–294, https://archive.org/details/sim_annalen-der-physik_1884_22_6 [primary]
-10. A. Einstein, Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 17 (1905) pp.132–148, https://archive.org/details/sim_annalen-der-physik_1905_17_1 [primary]
-11. Annalen der Physik 21 (1906), cover of no. 1, https://archive.org/details/sim_annalen-der-physik_1906_21_1 [primary]
-12. Official Nobel Prize: the 1911 physics prize facts page, biography, presentation speech (E. W. Dahlgren), banquet speech (German), Nobel lecture On the Laws of Thermal Radiation, nomination archive (1911, 27 entries; 1910 id 4005; 1912 id 1617), the official data API, the Nobel Foundation's table of prize amounts, https://www.nobelprize.org/prizes/physics/1911/wien/facts/ [primary, institutional]
-13. S. L. Wolff, Wien, Wilhelm, Neue Deutsche Biographie 28 (2024), https://www.deutsche-biographie.de/118767844.html [secondary]; the University of Würzburg archives page on Wien [secondary, institutional]
+1. W. Wien, Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie, Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften zu Berlin 1893, pp.55 ff. (page images of p.55 and p.62 seen), <https://archive.org/details/sitzungsberichte1893deut> [primary]
+2. W. Wien, Temperatur und Entropie der Strahlung, Annalen der Physik und Chemie 52 (1894) pp.132–165, <https://archive.org/details/sim_annalen-der-physik_1894_52_5> [primary]
+3. W. Wien, Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers, Annalen der Physik und Chemie 58 (1896) pp.662–669, <https://archive.org/details/sim_annalen-der-physik_1896_58_4> [primary]
+4. W. Wien, Ein Rückblick (1927), in Aus dem Leben und Wirken eines Physikers, Leipzig: J. A. Barth, 1930, pp.1–50. Read in the full-text transcription at zeno.org, <http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+Rückblick> [primary, transcription]
+5. F. Paschen, Annalen der Physik 58 (1896) p.492, <https://archive.org/details/sim_annalen-der-physik_1896_58_3> , and Annalen der Physik 60 (1897) pp.710–711, <https://archive.org/details/sim_annalen-der-physik_1897_60_4> [primary]
+6. O. Lummer, E. Pringsheim, Verhandlungen der Deutschen Physikalischen Gesellschaft 1 (1899) p.23 ff., p.215 ff., <https://archive.org/details/verhandlungende63unkngoog> , and the same journal 2 (1900) p.163 ff., <https://archive.org/details/verhandlungende01goog> [primary]
+7. M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900) pp.202–204, <https://archive.org/details/verhandlungende01goog> [primary]
+8. H. Rubens, F. Kurlbaum, Sitzungsberichte der Preußischen Akademie der Wissenschaften 1900, pp.929–941, <https://archive.org/details/sitzungsbericht26unkngoog> , and Annalen der Physik (4) 4 (1901) pp.649–666, <https://archive.org/details/sim_annalen-der-physik_1901_4_4> [primary]
+9. L. Boltzmann, Annalen der Physik und Chemie (Wiedemann) 22 (1884) pp.291–294, <https://archive.org/details/sim_annalen-der-physik_1884_22_6> [primary]
+10. A. Einstein, Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt, Annalen der Physik 17 (1905) pp.132–148, <https://archive.org/details/sim_annalen-der-physik_1905_17_1> [primary]
+11. Annalen der Physik 21 (1906), cover of no. 1, <https://archive.org/details/sim_annalen-der-physik_1906_21_1> [primary]
+12. Official Nobel Prize: the 1911 physics prize facts page, biography, presentation speech (E. W. Dahlgren), banquet speech (German), Nobel lecture On the Laws of Thermal Radiation, nomination archive (1911, 27 entries; 1910 id 4005; 1912 id 1617), the official data API, the Nobel Foundation's table of prize amounts, <https://www.nobelprize.org/prizes/physics/1911/wien/facts/> [primary, institutional]
+13. S. L. Wolff, Wien, Wilhelm, Neue Deutsche Biographie 28 (2024), <https://www.deutsche-biographie.de/118767844.html> [secondary]; the University of Würzburg archives page on Wien [secondary, institutional]
 14. Aufruf an die Kulturwelt (1914), list of signatures, German History in Documents and Images, germanhistorydocs.org, ghdi:document-938 [primary]
-15. NASA, Universe glossary (entry Wien's displacement law), https://science.nasa.gov/universe/glossary/ , and T. Risch, Understanding Radiation Thermometry – Part I (2015) p.49, https://ntrs.nasa.gov/api/citations/20150021314/downloads/20150021314.pdf [secondary, institutional]
-16. NIST CODATA, Wien wavelength displacement law constant, https://physics.nist.gov/cgi-bin/cuu/Value?bwien [primary, institutional]
+15. NASA, Universe glossary (entry Wien's displacement law), <https://science.nasa.gov/universe/glossary/> , and T. Risch, Understanding Radiation Thermometry – Part I (2015) p.49, <https://ntrs.nasa.gov/api/citations/20150021314/downloads/20150021314.pdf> [secondary, institutional]
+16. NIST CODATA, Wien wavelength displacement law constant, <https://physics.nist.gov/cgi-bin/cuu/Value?bwien> [primary, institutional]
 17. International Astronomical Union, 2015 Resolution B3 (nominal solar values), arXiv:1510.07674 [primary, institutional]
-18. D. J. Fixsen, The Astrophysical Journal 707 (2009) 916, arXiv:0911.1955 [primary]; COBE FIRAS spectrum plot, https://lambda.gsfc.nasa.gov/product/cobe/firas_image.html [primary, institutional]; 2006 Nobel Prize in Physics press release [primary, institutional]
+18. D. J. Fixsen, The Astrophysical Journal 707 (2009) 916, arXiv:0911.1955 [primary]; COBE FIRAS spectrum plot, <https://lambda.gsfc.nasa.gov/product/cobe/firas_image.html> [primary, institutional]; 2006 Nobel Prize in Physics press release [primary, institutional]
 19. S. Shen, A. Narayanaswamy, G. Chen, Nano Letters 9(8) (2009) 2909–2913 (abstract read) [primary]
 20. Physics derivations and numbers: Abel's 1911 physics draft of 2026-10-24 and his derivation check of 11-17, and this article's recomputation, recompute_1911.py
