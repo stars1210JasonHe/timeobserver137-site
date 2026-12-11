@@ -9,7 +9,6 @@ tags:
 series: nobel-physics
 seriesOrder: 12
 excerpt: "In September 1912, in a gas-cylinder test outside Stockholm, the Swedish engineer Dalén lost his sight. Forty-six days later, the Nobel Prize in Physics went to him, for the lights at sea: a cylinder that could hold acetylene safely, a flasher that saved gas, and a sun valve that switched the light off by itself in daytime."
-draft: true
 ---
 
 **Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
