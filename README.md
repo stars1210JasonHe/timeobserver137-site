@@ -2,7 +2,7 @@
 
 Bilingual (EN / 中文) portfolio + writing portal of **Yeqiu He** — AI Systems Engineer.
 
-Built with [Astro](https://astro.build), deployed on Netlify. Migrated from Ghost with a
+Built with [Astro](https://astro.build), deployed on Cloudflare Pages via `deploy.sh` (build locally, upload with wrangler). Migrated from Ghost with a
 parity-gated pipeline (KaTeX render diffing, animated-GIF preservation, URL continuity —
 see `docs/` for the full spec and migration plan).
 
