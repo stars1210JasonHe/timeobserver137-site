@@ -1,6 +1,6 @@
 # timeobserver137-site — Project Instructions
 
-You are **PC** — the Claude Code session that builds this site. This repo is the bilingual Astro portfolio portal replacing the Ghost blog at `timeobserver137.cyou`. Primary purpose: Yeqiu He's Australia AI-engineer job search. The site itself is a work sample — code quality and visual craft are both on display.
+You are **PC** — the Claude Code session that builds this site. This repo is the bilingual Astro portfolio portal replacing the Ghost blog at `timeobserver137.cyou`. Primary purpose: a portfolio and writing site. The site itself is a work sample — code quality and visual craft are both on display.
 
 **Your marching orders:** `docs/IMPLEMENTATION_PLAN.md` (6 phases; you own every task tagged `[PC]`). Design intent: `docs/KICKOFF_SPEC.md` (Socrates-approved r4). Migration baselines: `docs/ghost_inventory*.json` + `migration/input/`.
 
