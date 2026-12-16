@@ -15,6 +15,14 @@ excerpt: "1896 年夏末，莱顿大学的实验室里，一团撒了盐的火�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/aUhXuLOE-J0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1902: Lorentz, Zeeman and the Zeeman effect"></iframe>
 
+**动手玩**：下面四个装置，点一下才开始。给钠灯加上磁场，看谱线怎么分开，再看洛伦兹弹簧上的电子、塞曼用来判断电荷正负的波片和尼科耳，最后是今天实验室里还在用的塞曼减速器。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=magnet&lang=zh" title="塞曼的电磁铁：磁场里的谱线" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=oscillator&lang=zh" title="洛伦兹的模型：弹簧上的电子" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=plate&lang=zh" title="四分之一波片和尼科耳：电荷是正是负" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=slower&lang=zh" title="塞曼减速器：用磁场追上多普勒效应" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

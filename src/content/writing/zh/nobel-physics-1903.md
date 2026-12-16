@@ -15,6 +15,15 @@ excerpt: "1903 年 3 月，加拿大一张报纸的标题是：镭现在只要�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/yrrzFUN5Pk8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1903: Becquerel, the Curies and radioactivity"></iframe>
 
+**动手玩**：下面五个装置，点一下才开始。从贝克勒尔包在黑纸里的底片开始，到居里夫人的电离室、镭自己放出的热、磁场里分开的三种射线，最后用两个计数器比一比镭和铀。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=plate&lang=zh" title="贝克勒尔的底片：黑纸挡住了什么" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=chamber&lang=zh" title="居里夫人的电离室：用砝码和秒表读电流" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=heat&lang=zh" title="镭自己放热：冰量热计里的一管盐" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=magnet&lang=zh" title="贝克勒尔的磁铁：三种射线，弯得不一样" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=counters&lang=zh" title="镭为什么比铀强那么多：两个计数器" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

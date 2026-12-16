@@ -15,6 +15,14 @@ excerpt: "In late summer 1896, in a laboratory of Leiden University, a flame spr
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/aUhXuLOE-J0?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1902: Lorentz, Zeeman and the Zeeman effect"></iframe>
 
+**Try it yourself**: four devices below, each starts when you click it. Put a sodium lamp in a magnetic field and watch the line split; then Lorentz's electron on a spring, the quarter-wave plate and Nicol Zeeman used to tell the sign of the charge, and the Zeeman slower still used in laboratories today.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=magnet&lang=en" title="Zeeman's electromagnet: a spectral line in a magnetic field" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=oscillator&lang=en" title="Lorentz's model: an electron on a spring" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=plate&lang=en" title="Quarter-wave plate and Nicol: is the charge positive or negative?" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1902/index.html?d=slower&lang=en" title="Zeeman slower: a magnetic field keeps up with the Doppler shift" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

@@ -18,7 +18,7 @@ export default {
   "screen_distance_m": 2.0,
   "distance_quote": "§1, p.132: 'Die Fluorescenz ist noch in 2 m Entfernung vom Apparat bemerkbar.'",
   "book_pages": 1000,
-  "book_quote": "§2, p.133: 'hinter einem eingebundenen Buch von ca. 1000 Seiten sah ich den Fluorescenzschirm noch deutlich leuchten'",
+  "book_quote": "§2, pp.132-133 (the sentence starts at the foot of p.132): 'hinter einem eingebundenen Buch von ca. 1000 Seiten sah ich den Fluorescenzschirm noch deutlich leuchten'",
   "fir_cm": [
    2,
    3
@@ -26,7 +26,7 @@ export default {
   "fir_quote": "§2, p.133: 'zwei bis drei cm dicke Bretter aus Tannenholz absorbiren nur sehr wenig'",
   "aluminium_mm": 15,
   "aluminium_quote": "§2: about 15 mm of aluminium 'schwächte die Wirkung recht beträchtlich, war aber nicht im Stande, die Fluorescenz ganz zum Verschwinden zu bringen'",
-  "aluminium_status": "The German effect sentence is quoted in the fact-check; the thickness 15 mm is given there in paraphrase, its German words are not quoted.",
+  "aluminium_status": "checked on the p.133 page image (fact-check 2026-12-16): 'Eine ca. 15 mm dicke Aluminiumschicht schwächte die Wirkung recht beträchtlich, war aber nicht im Stande, die Fluorescenz ganz zum Verschwinden zu bringen.'",
   "lead_mm": 1.5,
   "lead_quote": "§2: 'Blei in 1.5 mm Dicke ist so gut wie undurchlässig'",
   "hand_quote": "§2, p.133: 'Hält man die Hand zwischen den Entladungsapparat und den Schirm, so sieht man die dunkleren Schatten der Handknochen in dem nur wenig dunklen Schattenbild der Hand.'"
@@ -121,7 +121,7 @@ export default {
    2.014,
    0.07102
   ],
-  "Al_Pb_status": "UNVERIFIED: the Al and Pb rows are not in a fact-checked document. They are copied from the NIST element tables z13 and z82 (re-read on 2026-12-16) and agree digit for digit with the values the film used (read from the same tables on 2026-10-26). Lead's K edge (88.0 keV) lies between the 80 and 100 keV rows: that is why lead's value jumps up at 100 keV."
+  "Al_Pb_status": "checked: all 63 Al/Pb/compound rows and 198 XCOM values compared with the NIST tables, 0 differences (fact-check 2026-12-16, with a planted wrong value caught). Lead's K edge (88.0 keV) lies between the 80 and 100 keV rows: that is why lead's value jumps up at 100 keV."
  },
  "density": {
   "soft_tissue": 1.06,
@@ -564,6 +564,6 @@ export default {
  },
  "kramers": {
   "citation": "H. A. Kramers, Phil. Mag. 46 (1923) 836",
-  "status": "UNVERIFIED: the film used this straight-line shape; the citation is not in a fact-checked document"
+  "status": "checked: Phil. Mag. 46 (1923) 836-871, doi 10.1080/14786442308565244; p.869 gives the thick-target intensity proportional to N(nu0 - nu) (fact-check 2026-12-16, read in the scan's text layer)"
  }
 };

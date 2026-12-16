@@ -15,6 +15,15 @@ excerpt: "In March 1903, the headline of a Canadian newspaper read: radium now o
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/yrrzFUN5Pk8?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1903: Becquerel, the Curies and radioactivity"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. Becquerel's plate wrapped in black paper, Marie Curie's ionisation chamber, the heat radium gives off by itself, three rays parted by a magnet, and two counters comparing radium with uranium.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=plate&lang=en" title="Becquerel's plate: what the black paper stops" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=chamber&lang=en" title="Marie Curie's chamber: reading a current with weights and a stopwatch" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=heat&lang=en" title="Radium gives off heat: a tube of salt in an ice calorimeter" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=magnet&lang=en" title="Becquerel's magnet: three rays, bent differently" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1903/index.html?d=counters&lang=en" title="Why radium is so much stronger than uranium: two counters" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

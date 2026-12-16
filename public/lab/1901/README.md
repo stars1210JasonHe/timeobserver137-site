@@ -35,7 +35,7 @@ Three devices, in the order of the film:
 | largest photon energy, highest frequency | computed | eV, eV/h |
 | electron speed | computed | K = (γ − 1) mₑc², mₑc² = 510.99895 keV (CODATA 2018); Newton's ½mv² shown next to it (4.4 % too high at 30 kV, 14 % at 100 kV, as in A1.2) |
 | visible light longer by | computed | 400 nm / λ_min to 700 nm / λ_min, rounded to two figures |
-| spectrum shape | **drawn**, a model | a straight line falling to zero at eV (Kramers' thick-target rule; citation H. A. Kramers, *Phil. Mag.* 46 (1923) 836 is **UNVERIFIED**); no absorption in the glass, no characteristic lines; height grows with V; no unit on the vertical axis |
+| spectrum shape | **drawn**, a model | a straight line falling to zero at eV (Kramers' thick-target rule, H. A. Kramers, *Phil. Mag.* 46 (1923) 836); no absorption in the glass, no characteristic lines; height grows with V; no unit on the vertical axis |
 | "classical expectation" | **drawn** | a grey dashed curve with no edge; its shape is a sketch; the readouts then say "no lower limit" |
 | electrons, photons, green glow | **drawn** | electrons speed up near the cathode, then coast (as in the film; the true field shape is not modelled); their drawn speed is proportional to the computed v; photon count and direction are a sketch |
 
@@ -51,12 +51,13 @@ Three devices, in the order of the film:
 | "where the difference comes from" | computed, worded | photoelectric share of bone above 50 %: "mostly photoelectric"; 10–50 %: "both"; below 10 %: "almost all scattering by electrons" |
 | gold dots | **drawn**, but sampled from the law | each dot is stopped at the depth −ln(u)/μ for its own random u, so on average the share that comes out is exp(−μx); the eight layers, the slabs' width (not to scale with the thickness) and the dots' speed are drawn |
 
-## UNVERIFIED (for the fact-checker)
+## Checked by the fact-checker (2026-12-16)
 
-- `mu_rho.Al`, `mu_rho.Pb`: NIST element tables z13, z82 at 20–150 keV and 1 MeV. Not in a fact-checked document. Re-read from the
-  NIST pages on 2026-12-16; they agree digit for digit with the values the film used (read 2026-10-26).
-- `kramers.citation`: H. A. Kramers, *Phil. Mag.* 46 (1923) 836, for the straight-line shape of the drawn spectrum.
-- `roentgen_1895.aluminium_mm` = 15: the fact-check gives it in paraphrase; the German words for the thickness are not quoted.
+- `mu_rho.Al`, `mu_rho.Pb` and the XCOM values: compared row by row with the NIST tables, 0 differences.
+- `kramers.citation`: H. A. Kramers, *Phil. Mag.* 46 (1923) 836-871; p.869 gives the thick-target intensity proportional to N(ν0 − ν).
+  Read in the scan's text layer.
+- `roentgen_1895.aluminium_mm` = 15: on the p.133 page image, "Eine ca. 15 mm dicke Aluminiumschicht ...".
+- The book sentence starts at the foot of p.132 and runs onto p.133.
 
 ## Not made
 
