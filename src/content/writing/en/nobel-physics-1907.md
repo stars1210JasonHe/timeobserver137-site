@@ -15,6 +15,15 @@ excerpt: "In 1881, in Potsdam, in a basement, Michelson set out to use light to 
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/4kwdpA0GZwQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Measuring Nothing, Precisely: Michelson and the Ether Wind | Nobel Physics 1907"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. Move the mirror of Michelson's interferometer and count fringes; Young's two slits; the rotating mirror he used to measure the speed of light in 1879; the 1887 search for the ether wind; and the 1920 stellar interferometer that measured the size of Betelgeuse.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=interferometer&lang=en" title="Michelson's interferometer: move a mirror, count the bands" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=young&lang=en" title="Young's two slits: where two beams overlap, some places grow darker" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=mirror&lang=en" title="The revolving mirror of 1879: how far the mirror turns while light goes and returns" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=drift&lang=en" title="The slab on mercury: looking for the ether wind, 1887" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=star&lang=en" title="How wide a star looks: Betelgeuse, 1920" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

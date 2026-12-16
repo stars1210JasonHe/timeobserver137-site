@@ -31,6 +31,12 @@
       { "tube": "1", "row": 10, "what": "carbonic acid, W/Q 8.4e11, I 260: m/e reproduces (.40e-7), the printed v 7.5e9 does not (6.5e9 computed)" }
     ],
     "print_inconsistency_count": 3,
+    "print_inconsistency_rule": "a printed m/e or v more than 12 % from what the row's own W/Q and I give",
+    "print_small_misses": [
+      { "tube": "2", "row": 2, "what": "air, W/Q 4.4e11, I 195: computed m/e .432e-7 and v 4.51e9, printed .47e-7 and 4.1e9 (about 9 % and 10 %)" },
+      { "tube": "2", "row": 6, "what": "carbonic acid: computed v 2.70e9, printed 2.5e9 (about 8 %)" }
+    ],
+    "print_small_miss_rule": "a printed m/e or v more than 8 % and at most 12 % from what the row's own numbers give; printed as in the paper (fact-check 2026-12-16)",
     "row1_SI": { "W_over_Q_V": 4600, "I_Tm": 2.3e-4, "m_over_e_kg_per_C": 5.75e-12, "e_over_m_C_per_kg": 1.74e11, "v_m_per_s": 4.0e7, "v_over_c": 0.13,
       "source": "blog 'Working it out from the start': row 1 in SI, 4600 J/C, 2.3e-4 T m, 5.75e-12 kg/C, 1.74e11 C/kg, 4.0e7 m/s, about 13 % of c; 'differs from today's value by only about one percent' (checked in the blog physics check 2026-11-09, recompute_blogs.py)." },
     "model": "m/e = I^2 / (2 W/Q), v = 2 (W/Q) / I (Thomson p.303), per row. The arc's radius at a field H is rho = I / H. Ideal: every particle has the same speed, all of its kinetic energy becomes heat in the cup (both Thomson's own assumptions)."

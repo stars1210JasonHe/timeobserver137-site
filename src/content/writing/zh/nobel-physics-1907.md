@@ -15,6 +15,15 @@ excerpt: "1881 年，波茨坦，一间地下室里，迈克尔逊想用光量�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/4kwdpA0GZwQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Measuring Nothing, Precisely: Michelson and the Ether Wind | Nobel Physics 1907"></iframe>
 
+**动手玩**：下面五个装置，点一下才开始。先在迈克尔逊干涉仪里挪动镜子数条纹，再看杨氏双缝，然后是他 1879 年量光速的旋转镜、1887 年找以太风的实验，最后用 1920 年的恒星干涉仪量参宿四有多大。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=interferometer&lang=zh" title="迈克尔逊干涉仪：挪动镜子，数条纹" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=young&lang=zh" title="杨的双缝：两束光叠在一起，有的地方反而变暗" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=mirror&lang=zh" title="1879 年的转镜：光跑一个来回，镜子转了多少" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=drift&lang=zh" title="浮在水银上的石板：1887 年找以太风" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1907/index.html?d=star&lang=zh" title="量一颗星有多宽：1920 年的参宿四" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

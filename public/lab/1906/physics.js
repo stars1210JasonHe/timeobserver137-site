@@ -242,6 +242,20 @@ export default {
    }
   ],
   "print_inconsistency_count": 3,
+  "print_inconsistency_rule": "a printed m/e or v more than 12 % from what the row's own W/Q and I give",
+  "print_small_misses": [
+   {
+    "tube": "2",
+    "row": 2,
+    "what": "air, W/Q 4.4e11, I 195: computed m/e .432e-7 and v 4.51e9, printed .47e-7 and 4.1e9 (about 9 % and 10 %)"
+   },
+   {
+    "tube": "2",
+    "row": 6,
+    "what": "carbonic acid: computed v 2.70e9, printed 2.5e9 (about 8 %)"
+   }
+  ],
+  "print_small_miss_rule": "a printed m/e or v more than 8 % and at most 12 % from what the row's own numbers give; printed as in the paper (fact-check 2026-12-16)",
   "row1_SI": {
    "W_over_Q_V": 4600,
    "I_Tm": 0.00023,

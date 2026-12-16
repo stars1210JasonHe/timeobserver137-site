@@ -57,7 +57,7 @@ sets the expansion and the number of ions.
 | Wilson's discovery | **source**, CHECKED | Thomson, *Phil. Mag.* 46 (1898) p. 528 |
 | v = 2ga²/9μ, μ = 1.8 × 10⁻⁴ | **source**, CHECKED | p. 530 (Thomson does not name Stokes) |
 | expansion 1.25 to 1.40 | **measured**, CHECKED (as quoted) | p. 531 |
-| the worked run: 16 °C, 1.36, −18.2 °C, 1.2 °C, 47.7 × 10⁻⁷ g, 0.14 and 0.41 cm/s, a = 3.39 × 10⁻⁴ cm, 2.94 × 10⁴ drops, 4 × 10⁴ ions, capacity 38, 90 divisions, 9 per minute, electrodes 3.6 cm / 2 cm, e = 6.3 × 10⁻¹⁰ esu | **measured**, PAGE-READ (pp. 540-541) or TEXT-LAYER (p. 539), UNVERIFIED | archive.org page images n577, n578; p. 539 from the text layer (its page image did not download whole) |
+| the worked run: 16 °C, 1.36, −18.2 °C, 1.2 °C, 47.7 × 10⁻⁷ g, 0.14 and 0.41 cm/s, a = 3.39 × 10⁻⁴ cm, 2.94 × 10⁴ drops, 4 × 10⁴ ions, capacity 38, 90 divisions, 9 per minute, electrodes 3.6 cm / 2 cm, e = 6.3 × 10⁻¹⁰ esu | **measured**, page image (pp. 539-541, fact-check 2026-12-16) | Thomson, *Phil. Mag.* 46 (1898) pp. 539-541 |
 | corrections: × (1 + 1/5.2) → 7.4; six runs 7.4, 7.6, 7.2, 8.4, 7.4, 6.0, mean 7.3; walls × 8/9 → 6.5 × 10⁻¹⁰ | **measured**, CHECKED | pp. 542-543 |
 | water condensed, drop radius, fall speed | computed | Thomson's procedure (p. 539) with today's saturated vapour density (Buck 1981 formula, **modern**): reproduces his 47.7 × 10⁻⁷ g within 0.2 % |
 | e "his way" | computed | the current is taken proportional to the number of ions, so his reasoning gives his 6.3 × 10⁻¹⁰ for any number |

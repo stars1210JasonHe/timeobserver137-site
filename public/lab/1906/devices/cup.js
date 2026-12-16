@@ -14,6 +14,8 @@ const ROWS = {}; for (const [t, rs] of Object.entries(T1.tubes)) ROWS[t] = rs.ma
 const NOTE = {
   "1-7": { zh: "印的 W/Q 是 6×10¹²，算出的速度超过光速。6×10¹¹ 才和印的 m/e、v 对得上：多半是印错了指数", en: "the printed W/Q 6×10¹² gives a speed above light's; 6×10¹¹ fits the printed m/e and v: most likely a misprinted exponent" },
   "1-9": { zh: "m/e 对得上，印的速度 7.5×10⁹ 和算出的 6.5×10⁹ 对不上", en: "m/e agrees; the printed speed 7.5×10⁹ does not follow (6.5×10⁹ computed)" },
+  "2-1": { zh: "按这一行自己的数算，m/e 是 .432、v 是 4.51×10⁹，印的是 .47 和 4.1×10⁹，差约 9 % 和 10 %", en: "from the row's own numbers m/e is .432 and v 4.51×10⁹; printed .47 and 4.1×10⁹, about 9 % and 10 % off" },
+  "2-5": { zh: "按这一行自己的数算，v 是 2.70×10⁹，印的是 2.5×10⁹，差约 8 %", en: "from the row's own numbers v is 2.70×10⁹; printed 2.5×10⁹, about 8 % off" },
 };
 const rowOf = (s) => { const rs = ROWS[s.tube] || ROWS["1"]; return rs.find((r) => r.key === s.row) || rs[0]; };
 
