@@ -15,6 +15,16 @@ excerpt: "In December 1908, in Stockholm, Lippmann wet a color plate and all the
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/E-OtGmdJwCo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Colours That Vanish When Wet and Come Back: Lippmann and Colour Photography | Nobel Physics 1908"></iframe>
 
+**Try it yourself**: six devices below, each starts when you click it. Lippmann's colour plate, which you can tilt or wet; his capillary electrometer; standing waves on a rope; the standing wave Wiener photographed in 1890; the mercury holder that makes light stand still in the gelatin; and the Lumières' Autochrome for comparison.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=plate&lang=en" title="A Lippmann plate: tilt it and it turns blue, wet it and the colour goes" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=electrometer&lang=en" title="The capillary electrometer: a voltage changes mercury's surface tension, and the meniscus moves" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=rope&lang=en" title="A standing wave on a rope: the wave going out and the wave back from the wall add up" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=wiener&lang=en" title="Wiener, 1890: a film tilted on a mirror cuts through the standing wave and comes out striped" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=holder&lang=en" title="The mercury holder: light stands still in the layer, and once developed sends its colour back" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=autochrome&lang=en" title="The Lumières' autochrome: dyed starch grains that merge into one colour only from afar" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

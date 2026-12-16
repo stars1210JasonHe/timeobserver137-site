@@ -15,6 +15,16 @@ excerpt: "1908 年 12 月，斯德哥尔摩，李普曼把一张彩色底片打�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/E-OtGmdJwCo?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Colours That Vanish When Wet and Come Back: Lippmann and Colour Photography | Nobel Physics 1908"></iframe>
 
+**动手玩**：下面六个装置，点一下才开始。先看李普曼的彩色底片，可以斜着看、把它打湿，接着是李普曼的毛细管静电计、绳子上的驻波、维纳 1890 年拍下的驻波、让光在胶层里站住的水银片匣，最后和卢米埃尔的天然彩色片比一比。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=plate&lang=zh" title="李普曼的彩色底片：斜着看变蓝，打湿就没了颜色" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=electrometer&lang=zh" title="毛细管静电计：电压改变水银的表面张力，弯月面就移动" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=rope&lang=zh" title="绳子上的驻波：去的波和从墙上回来的波叠在一起" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=wiener&lang=zh" title="维纳 1890：斜放在镜子上的薄膜切过驻波，冲出一条条纹" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=holder&lang=zh" title="水银片匣：光在胶层里站住，冲洗后把原来的颜色送回" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1908/index.html?d=autochrome&lang=zh" title="卢米埃尔的天然彩色片：染色的淀粉粒，远看才合成一种颜色" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
