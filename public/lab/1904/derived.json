@@ -1,0 +1,9 @@
+{
+ "globe_L": 1.8376,
+ "factor_air": 1.0050361222343593,
+ "pred_air_g": 2.31058,
+ "measured_air_mean_g": 2.31017,
+ "gap_mg": 11.17,
+ "x_from_rayleigh_densities": 0.01144,
+ "residue_mL_std": 21.72
+}

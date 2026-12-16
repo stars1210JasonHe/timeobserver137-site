@@ -15,6 +15,11 @@ excerpt: "In 1892, a British lord was weighing nitrogen, and the nitrogen made b
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/qdrQHIBuW6c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1904: Lord Rayleigh and argon"></iframe>
 
+**Try it yourself**: the globe of nitrogen Rayleigh weighed. Change where the nitrogen comes from and how it was made, set the temperature and pressure, pass it over hot magnesium, and watch the readings. Click to start.
+
+<style>.lab-embed iframe{display:block;width:100%;height:760px;border:0;border-radius:6px;background:#101114}@media (max-width:700px){.lab-embed iframe{height:1500px}}</style>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=en" title="Rayleigh's two nitrogens: weighing a globe of gas" loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

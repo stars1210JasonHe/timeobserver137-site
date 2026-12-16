@@ -15,6 +15,11 @@ excerpt: "1892 年，一位英国勋爵称氮气，两种办法制出的氮差�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/qdrQHIBuW6c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1904: Lord Rayleigh and argon"></iframe>
 
+**动手玩**：瑞利称的就是这样一球氮。换氮的来源和制法，改温度和压强，再让它通过炽热的镁，看读数怎么变。点一下才开始。
+
+<style>.lab-embed iframe{display:block;width:100%;height:760px;border:0;border-radius:6px;background:#101114}@media (max-width:700px){.lab-embed iframe{height:1500px}}</style>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=zh" title="瑞利的两种氮：一球气体称出氩" loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

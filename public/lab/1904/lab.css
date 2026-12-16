@@ -1,0 +1,38 @@
+/* Nobel lab template - shared look (1904 lib.js: dark ground, chalk text, brass/gold accents). Phone portrait first. */
+:root { --bg: #101114; --chalk: #ede6d6; --dim: #8f897c; --gold: #c9a44c; --blue: #9db8e2; --panel: #17181d; --line: #2c2d33; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--chalk); font-family: Georgia, "Songti SC", "Noto Serif SC", serif; -webkit-text-size-adjust: 100%; }
+.lab { display: flex; flex-direction: column; width: 100%; min-height: 100vh; }
+.stage { position: relative; width: 100%; height: 62vh; min-height: 260px; overflow: hidden; background: var(--bg); }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+.poster { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; cursor: pointer;
+  touch-action: pan-y; background: var(--bg); border: 0; color: inherit; font: inherit; width: 100%; padding: 0; }
+.poster svg.art { width: min(78%, 420px); height: auto; opacity: 0.85; }
+.poster .play { display: flex; align-items: center; gap: 10px; padding: 10px 20px; border: 1px solid var(--gold); border-radius: 999px; color: var(--gold); font-size: 17px; }
+.poster .play::before { content: ""; border-left: 13px solid var(--gold); border-top: 8px solid transparent; border-bottom: 8px solid transparent; }
+.poster .note { color: var(--dim); font-size: 13px; }
+.hint { position: absolute; left: 10px; bottom: 8px; color: var(--dim); font-size: 12px; pointer-events: none; }
+.panel { padding: 12px 14px 18px; background: var(--panel); border-top: 1px solid var(--line); display: grid; gap: 12px; }
+.title { font-size: 16px; color: var(--chalk); margin: 0; }
+.ctl { display: grid; gap: 6px; }
+.ctl > label { font-size: 13px; color: var(--dim); }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg button, .btn { flex: 1 1 auto; min-height: 40px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: #1e1f25; color: var(--chalk);
+  font: inherit; font-size: 14px; cursor: pointer; }
+.seg button[aria-pressed="true"] { border-color: var(--gold); color: var(--gold); background: #24211a; }
+.btn.on { border-color: var(--gold); color: var(--gold); }
+select { min-height: 40px; width: 100%; background: #1e1f25; color: var(--chalk); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 14px; padding: 4px 8px; }
+.slider { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 10px; }
+.slider input { width: 100%; height: 32px; accent-color: var(--gold); }
+.slider output { font-variant-numeric: tabular-nums; min-width: 78px; text-align: right; font-size: 14px; }
+.reads { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; font-size: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+.reads .k { color: var(--dim); }
+.reads .v { text-align: right; font-variant-numeric: tabular-nums; }
+.reads .v.gold { color: var(--gold); }
+.foot { color: var(--dim); font-size: 12px; line-height: 1.45; }
+/* landscape / desktop: stage left, panel right */
+@media (min-aspect-ratio: 5/4) and (min-width: 700px) {
+  .lab { flex-direction: row; height: 100vh; min-height: 420px; }
+  .stage { height: 100%; flex: 1 1 auto; }
+  .panel { width: 340px; flex: 0 0 340px; overflow-y: auto; border-top: 0; border-left: 1px solid var(--line); align-content: start; }
+}
