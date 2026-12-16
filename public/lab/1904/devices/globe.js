@@ -4,7 +4,10 @@
 import { THREE, LANG } from "../lab.js";
 import P from "../physics.js";
 
-const G = P.globe_weights_g, M = P.molar_mass_g_per_mol, X = P.argon_in_atmospheric_nitrogen.x;
+const G = P.globe_weights_g, M = P.molar_mass_g_per_mol, X = P.argon_in_atmospheric_nitrogen.x, RD = P.reduction;
+const RHO_C = P.density_g_per_L.chemical;                                       // 1.2511 g/L at standard conditions
+const V_L = P.pressure_reduction_1893.factor * RD.ratio_weight_g / RD.ratio_density_g_per_L;   // the globe, 1.8365 L
+const rhoOf = (w) => (w + RD.shrinkage_g) * RD.ratio_density_g_per_L / RD.ratio_weight_g;    // Rayleigh's own rule, p.189
 const FACT = 1 + X * (M.Ar / M.N2 - 1);                        // atmospheric / chemical, same T and p
 const COL = { N2: 0x9db8e2, AR: 0xc9a44c, BRASS: 0xcfa64e, HOT: 0xff8a3a };
 const METHODS = {
@@ -17,16 +20,17 @@ const METHODS = {
     { v: "ammonia", label: { zh: "氨（和氧一起过炽热的铜）", en: "ammonia (with oxygen over hot copper)" }, g: null },
     { v: "nitric_oxide", label: { zh: "一氧化氮", en: "nitric oxide" }, g: G.chemical.nitric_oxide },
     { v: "nitrous_oxide", label: { zh: "一氧化二氮", en: "nitrous oxide" }, g: G.chemical.nitrous_oxide },
-    { v: "ammonium_nitrite", label: { zh: "亚硝酸铵", en: "ammonium nitrite" }, g: G.chemical.ammonium_nitrite },
+    { v: "ammonium_nitrite_red_heat", label: { zh: "亚硝酸铵（红热下提纯）", en: "ammonium nitrite (purified at a red heat)" }, g: G.chemical.ammonium_nitrite_red_heat },
     { v: "urea", label: { zh: "尿素", en: "urea" }, g: G.chemical.urea },
+    { v: "ammonium_nitrite_cold", label: { zh: "亚硝酸铵（冷时提纯）", en: "ammonium nitrite (purified in the cold)" }, g: G.chemical.ammonium_nitrite_cold },
   ],
 };
-const VOL_mL = 1000 * G.chemical.mean / P.density_g_per_L.chemical;   // the globe: 2.2990 g / 1.2511 g/L = 1837.6 mL
+const VOL_mL = 1000 * V_L;
 const TILT_PER_MG = 0.006;                                       // DRAWN: the pointer is exaggerated (see the foot note)
 
 function physics(s) {
   const Tk = s.T + 273.15, k = (s.p / 760) * (273.15 / Tk);
-  const mChem = G.chemical.mean * k, mFull = s.src === "air" ? mChem * FACT : mChem;
+  const mChem = RHO_C * V_L * k, mFull = s.src === "air" ? mChem * FACT : mChem;
   const mAr = s.src === "air" ? mChem * X * (M.Ar / M.N2) : 0;
   return { Tk, k, mChem, mFull, mAr, m: s.mg ? mAr : mFull };
 }
@@ -35,7 +39,7 @@ const f4 = (x) => x.toFixed(4), sign = (x) => (x >= 0 ? "+" : "−") + Math.abs(
 export default {
   id: "1904-globe",
   title: { zh: "瑞利的两种氮：一球气体称出氩", en: "Rayleigh's two nitrogens: weighing a globe of gas" },
-  view: { pos: [0.6, 1.6, 10.5], target: [0, 0.4, 0], fov: 32, min: 4.5, max: 18, half: [4.1, 3.0] },
+  view: { pos: [0.6, 1.6, 10.5], target: [0, 0.4, 0], fov: 32, min: 4.5, max: 18, half: [4.1, 3.25] },
   poster: `<svg class="art" viewBox="0 0 400 240" fill="none" stroke="#cfa64e" stroke-width="2">
     <line x1="200" y1="40" x2="200" y2="205"/><rect x="150" y="205" width="100" height="10" fill="#2c2d33" stroke="none"/>
     <line x1="85" y1="44" x2="315" y2="36"/><line x1="85" y1="44" x2="85" y2="70"/><line x1="315" y1="36" x2="315" y2="80"/>
@@ -56,7 +60,7 @@ export default {
     { id: "gas", label: { zh: "球里气体的质量（模型）", en: "Gas in the globe (model)" }, cls: "gold" },
     { id: "diff", label: { zh: "比同温同压的化合物氮重", en: "Heavier than compound nitrogen at this T, p" } },
     { id: "ar", label: { zh: "其中的氩（按体积）", en: "Argon in it (by volume)" } },
-    { id: "meas", label: { zh: "瑞利实测，标准状况", en: "Rayleigh measured, standard conditions" } },
+    { id: "meas", label: { zh: "每升克数，标准状况：瑞利 · 模型", en: "Grams per litre at standard: Rayleigh · model" } },
     { id: "res", label: { zh: "镁吸掉氮以后剩下", en: "Left after magnesium takes the nitrogen" } },
   ],
   read(s) {
@@ -66,13 +70,14 @@ export default {
       gas: f4(ph.m) + " g",
       diff: s.mg ? "–" : sign((ph.mFull - ph.mChem) * 1000) + " mg",
       ar: s.src === "air" ? (100 * X).toFixed(2) + " %" : "0 %",
-      meas: meth.g != null ? meth.g.toFixed(4) + " g" : zh("约轻 0.5 %（未给克数）", "about 0.5 % lighter (no weight printed)"),
+      meas: meth.g != null ? `${rhoOf(meth.g).toFixed(4)} · ${(s.src === "air" ? RHO_C * FACT : RHO_C).toFixed(4)}`
+        : zh("比空气来的氮轻约 0.5 %（未给克数）", "about 0.5 % below nitrogen from air (no weight printed)"),
       res: !s.mg ? "–" : s.src === "air" ? zh(`${(X * VOL_mL).toFixed(1)} mL，是氩`, `${(X * VOL_mL).toFixed(1)} mL of argon`) : zh("什么也不剩", "nothing"),
     };
   },
   foot: {
-    zh: "实测数：Rayleigh &amp; Ramsay, <i>Phil. Trans.</i> A 186 (1895) 第 187、189 页；氨那一行：Rayleigh, <i>Proc. R. Soc.</i> 55 (1894) 第 340 页。模型：同一只 1.838 升的球，气体按理想气体随温度、压强变；空气来的氮里有 1.18 % 的氩（今天的空气成分）。天平指针的偏转放大了很多倍；球里的小球只是示意，一个代表约 10<sup>20</sup> 个分子。",
-    en: "Measured weights: Rayleigh &amp; Ramsay, <i>Phil. Trans.</i> A 186 (1895) pp. 187, 189; the ammonia row: Rayleigh, <i>Proc. R. Soc.</i> 55 (1894) p. 340. Model: one globe of 1.838 L, ideal-gas change with temperature and pressure; nitrogen from air holds 1.18 % argon (today's air). The balance pointer is greatly exaggerated; the balls in the globe are a sketch, each standing for about 10<sup>20</sup> molecules.",
+    zh: "实测：Rayleigh &amp; Ramsay, <i>Phil. Trans.</i> A 186 (1895) 第 187、189 页的球重，按原文的办法（加 0.0006 g，再乘 1.2572/2.3108）换成每升克数；氨那一行：Rayleigh, <i>Proc. R. Soc.</i> 55 (1894) 第 340 页。标准状况：0 °C，0 °C 汞柱 760 mm，巴黎的重力。模型：一只 1.836 升的球，气体按理想气体随温度、压强变；空气来的氮里有 1.18 % 的氩（今天的空气成分）。天平指针的偏转放大了很多倍；球里的小球只是示意，一个代表约 10<sup>20</sup> 个分子。",
+    en: "Measured: the globe weights of Rayleigh &amp; Ramsay, <i>Phil. Trans.</i> A 186 (1895) pp. 187, 189, turned into grams per litre by the paper's own rule (add 0.0006 g, multiply by 1.2572/2.3108); the ammonia row: Rayleigh, <i>Proc. R. Soc.</i> 55 (1894) p. 340. Standard: 0 °C, 760 mm of mercury at 0 °C, Paris gravity. Model: one globe of 1.836 L, ideal-gas change with temperature and pressure; nitrogen from air holds 1.18 % argon (today's air). The balance pointer is greatly exaggerated; the balls in the globe are a sketch, each standing for about 10<sup>20</sup> molecules.",
   },
 
   create(ctx) {

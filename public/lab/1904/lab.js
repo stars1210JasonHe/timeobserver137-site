@@ -12,6 +12,7 @@ import { OrbitControls } from "./vendor/OrbitControls.js";
 export { THREE };
 
 const Q = new URLSearchParams(location.search);
+const FULL = Q.get("full") === "1";   // the page opened by the full-screen button where the Fullscreen API is missing (iPhone Safari)
 export const LANG = (Q.get("lang") || "").toLowerCase() === "en" ? "en" : (Q.get("lang") || "").toLowerCase() === "zh" ? "zh"
   : ((navigator.language || "").toLowerCase().startsWith("zh") ? "zh" : "en");
 export const tr = (s) => (s == null ? "" : typeof s === "string" ? s : (s[LANG] ?? s.en ?? ""));
@@ -22,6 +23,8 @@ const COMMON = {
   note: { zh: "三维画面在点击后才加载", en: "The 3D view loads only after you tap" },
   stopped: { zh: "另一个实验开始了，这个已暂停", en: "Paused: another experiment started" },
   hint: { zh: "拖动旋转 · 双指或滚轮缩放", en: "Drag to turn · pinch or scroll to zoom" },
+  max: { zh: "全屏", en: "Full screen" },
+  unmax: { zh: "退出全屏", en: "Exit full screen" },
   nogl: { zh: "这台设备不能显示三维画面，下面的读数仍然有效。", en: "This device cannot show the 3D view; the readings below still work." },
 };
 
@@ -38,6 +41,8 @@ const PIXEL_RATIO = [1, 1.5, 2];
 export function startLab(dev) {
   const state = {};
   for (const c of dev.controls) if ("value" in c) state[c.id] = c.value;
+  // settings carried over from the embedded lab into the full-screen page (?s=<json>); only known ids, only the same type
+  try { const s0 = JSON.parse(Q.get("s") || "{}"); for (const c of dev.controls) if (c.id in s0 && typeof s0[c.id] === typeof state[c.id]) state[c.id] = s0[c.id]; } catch (e) { /* ignore */ }
   document.title = tr(dev.title);
   const root = document.createElement("div"); root.className = "lab"; document.body.appendChild(root);
   const stage = document.createElement("div"); stage.className = "stage"; root.appendChild(stage);
@@ -50,6 +55,24 @@ export function startLab(dev) {
   poster.querySelector(".play").textContent = tr(COMMON.play); poster.querySelector(".note").textContent = tr(COMMON.note);
   stage.appendChild(poster);
   const hint = document.createElement("div"); hint.className = "hint"; hint.textContent = tr(COMMON.hint); hint.style.display = "none"; stage.appendChild(hint);
+  if (FULL) root.classList.add("full");
+
+  // ---- full screen: the Fullscreen API where it works (desktop, Android; an iframe needs allow="fullscreen"),
+  //      otherwise (iPhone Safari: only video can go full screen) the same lab in a new page, with the current settings ----
+  const maxBtn = document.createElement("button"); maxBtn.type = "button"; maxBtn.className = "max";
+  const fsOK = () => !!(document.fullscreenEnabled && document.documentElement.requestFullscreen);
+  const setMaxLabel = () => { const on = !!document.fullscreenElement; maxBtn.textContent = on ? "✕" : "⤢"; maxBtn.title = tr(on ? COMMON.unmax : COMMON.max); maxBtn.setAttribute("aria-label", maxBtn.title); };
+  maxBtn.onclick = () => {
+    if (document.fullscreenElement) { document.exitFullscreen(); return; }
+    if (fsOK()) { document.documentElement.requestFullscreen().then(() => start()).catch(() => openFull()); return; }
+    openFull();
+  };
+  function openFull() {
+    const u = new URL(location.href); u.searchParams.set("full", "1"); u.searchParams.set("lang", LANG); u.searchParams.set("s", JSON.stringify(state));
+    if (!window.open(u.href, "_blank")) location.href = u.href;   // a blocked pop-up: open it in this frame instead
+  }
+  document.addEventListener("fullscreenchange", setMaxLabel); setMaxLabel();
+  if (!FULL) stage.appendChild(maxBtn);
 
   // ---- controls ----
   const ui = {};
@@ -157,5 +180,6 @@ export function startLab(dev) {
     poster.querySelector(".note").textContent = tr(byOther ? COMMON.stopped : COMMON.note);
   }
   poster.addEventListener("click", start);
-  window.__lab = { start, stop, state, set(id, v) { state[id] = v; changed(); }, get tier() { return tier; }, get running() { return !!run; }, get fps() { return run?.fps; }, cam: () => (run ? run.cam.position.toArray().map((v) => +v.toFixed(3)) : null), read: () => dev.read(state) };
+  if (FULL) start();                   // the reader already tapped (the full-screen button) to get here
+  window.__lab = { start, stop, state, set(id, v) { state[id] = v; changed(); }, get tier() { return tier; }, get running() { return !!run; }, get fps() { return run?.fps; }, full: FULL, cam: () => (run ? run.cam.position.toArray().map((v) => +v.toFixed(3)) : null), read: () => dev.read(state) };
 }

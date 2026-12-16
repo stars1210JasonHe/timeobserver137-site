@@ -17,8 +17,8 @@ excerpt: "In 1892, a British lord was weighing nitrogen, and the nitrogen made b
 
 **Try it yourself**: the globe of nitrogen Rayleigh weighed. Change where the nitrogen comes from and how it was made, set the temperature and pressure, pass it over hot magnesium, and watch the readings. Click to start.
 
-<style>.lab-embed iframe{display:block;width:100%;height:760px;border:0;border-radius:6px;background:#101114}@media (max-width:700px){.lab-embed iframe{height:1500px}}</style>
-<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=en" title="Rayleigh's two nitrogens: weighing a globe of gas" loading="lazy"></iframe></div>
+<style>.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}</style>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=en" title="Rayleigh's two nitrogens: weighing a globe of gas" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
 
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >

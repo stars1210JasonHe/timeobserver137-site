@@ -17,8 +17,8 @@ excerpt: "1892 年，一位英国勋爵称氮气，两种办法制出的氮差�
 
 **动手玩**：瑞利称的就是这样一球氮。换氮的来源和制法，改温度和压强，再让它通过炽热的镁，看读数怎么变。点一下才开始。
 
-<style>.lab-embed iframe{display:block;width:100%;height:760px;border:0;border-radius:6px;background:#101114}@media (max-width:700px){.lab-embed iframe{height:1500px}}</style>
-<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=zh" title="瑞利的两种氮：一球气体称出氩" loading="lazy"></iframe></div>
+<style>.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}</style>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=zh" title="瑞利的两种氮：一球气体称出氩" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
 
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
