@@ -33,10 +33,13 @@ negative, can reverse the battery, and sets the pressure on the column.
 |---|---|---|
 | history: Heidelberg, doctorate 24 July 1875; Waller's heartbeat 1887 | **source** | *Les Prix Nobel en 1908*; the Academy's eulogy, *Comptes rendus* 173, p. 113; Waller, *J. Physiol.* 8 (1887) p. 229 |
 | Lippmann's equation dγ/dE = −σ | **source (physics)** | the model; with V = −E, σ = C (V_max − V) |
-| γ_max 0.425 N/m, V_max 0.9 V, C 0.2 F/m², contact angle 140°, mercury 13 546 kg/m³ | **UNVERIFIED** | typical modern values, not checked against a paper; g = 9.80665 m/s² is a defined value |
+| γ_max 0.425 N/m | **measured**, page image | Gouy, *Comptes rendus* 146 (1908) p. 1375: 43.30 mg/mm in the one-sixth acid Lippmann used |
+| V_max 0.9 Daniell ≈ 0.972 V; greatest tension 1.47 × the tension with no voltage | **measured**, page image | Lippmann's thesis (1875) p. 16. The Daniell cell taken as 1.08 V: textbook range 1.07–1.10 V, UNVERIFIED |
+| C 0.2877 F/m² (28.8 µF/cm²) | computed | from Lippmann's 1.47: C = 2γ_max(1 − 1/1.47)/V_max². Grahame 1947: about 18 µF/cm² cathodic, 32–34 anodic (text layer only) |
+| contact angle 140°; mercury 13 546 kg/m³ | **source**, page image | NIST SP 960-17 p. 50 ("140° is often assumed", a porosimetry convention, not measured on glass); JPCRD 23 (1994) p. 809; g = 9.80665 m/s² defined |
 | capillary: 20 µm radius at the mark, widening 1 µm per mm | **CHOSEN** | Lippmann's real tube dimensions are not used |
-| "Meniscus from the mark" | computed | r = 2γ|cos θ| / p at fixed pressure; 0.9 V raises it 4.71 mm, 1 mV 10.5 µm |
-| "Pressure that brings it back" | computed | 2γ|cos θ| / r_mark; 198.4 mm of mercury with no voltage |
+| "Meniscus from the mark" | computed | r = 2γ|cos θ| / p at fixed pressure; the maximum raises it 9.40 mm, 1 mV 19.3 µm |
+| "Pressure that brings it back" | computed | 2γ|cos θ| / r_mark; 166.7 mm of mercury with no voltage |
 | microscope view, wires, battery, pressure column | **drawn** | |
 
 ## Device `rope`: a standing wave on a rope (`index.html?d=rope`)
@@ -63,7 +66,7 @@ wedge in sodium light.
 | sodium D 588.995 / 589.592 nm | **MODERN** | NIST Atomic Spectra Database (air); the mean 589.29 nm is used |
 | "Stripes on the film, apart" | computed | λ / (2 sin α): ½–2 mm in sodium light needs 2.03′ to 0.51′ |
 | "First stripe from the contact line" | computed | (λ/4) / sin α; the contact line itself stays clear (a dark plane lies on the silver) |
-| the sodium fringes give the stripe spacing directly | **INFERRED** | same rule λ / (2 sin α); the paper says only that the tilt was set by them |
+| the sodium fringes give the stripe spacing directly | **source**, page image | same, p. 211: "Innerhalb einer solchen Strecke ändert sich … um eine halbe Wellenlänge des Natriumlichtes" |
 | the exposing light | **reader's choice** | not taken from the paper |
 | tilt and plane spacing in the 3D view | **drawn** | hugely exaggerated; the strip below is at true size in mm |
 
@@ -104,9 +107,10 @@ Left out: absorption in the silver, multiple reflections, the reflection at the 
 
 ## UNVERIFIED
 
-- the electrometer's constants: γ_max, V_max, C, contact angle, mercury density (typical modern values);
+- the Daniell cell's volts (1.08 V, textbook range), used to put Lippmann's 0.9 Daniell into volts;
 - the eye's limit of 1′ used by `autochrome`;
-- PNAS's 50.4 % for mercury looks like 0.71 squared twice (INFERRED in the episode's check); the lab uses Inagaki's constants instead.
+- PNAS prints ρ² = 50.4 % with 148°. Inagaki's R at 550 nm is 69.6 %, squared 48.5 %, so "squared twice" holds only with R = 0.71: another
+  wavelength or index, INFERRED. The lab uses Inagaki's constants.
 
 ## Checks
 

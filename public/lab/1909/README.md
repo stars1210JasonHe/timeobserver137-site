@@ -61,10 +61,10 @@ x = 1 and marks those readings "rough".
 | on the page | kind | value and source |
 |---|---|---|
 | 186 miles; stations under 100 m; more than 1,600 m needed at each end | **measured** | Marconi lecture p.207, checked |
-| 299.34 km; 1,757.8 m exact (1.76 km approximate); 1,319 m with 4R/3; 71.4 / 82.4 km line of sight | **film** | recomputed in `verify_lab.py` |
+| 299.34 km; 1,758.4 m with 299.34 km along the sea, the page's value (the film's exact 1,757.8 m takes the half-distance as a straight tangent; 1.76 km approximate); 1,319 m with 4R/3; 71.4 / 82.4 km line of sight | **film** | recomputed in `verify_lab.py` |
 | ground-wave dB at 299 km and 3,425 km for 100 / 300 / 1,000 / 3,658 m | **film** | the film's ground-wave check, recomputed to 0.06 dB |
 | t₁ = 1.0187929716 (first zero of Ai′(−t)) | **modern value** | DLMF 9.9; recomputed here from the power series |
-| 12,000 ft wavelength of the 1905 transatlantic aerial | TEXT | Marconi lecture p.214, PDF text layer only (UNVERIFIED) |
+| 12,000 ft wavelength of the 1905 transatlantic aerial | **measured**, page image | Marconi lecture p.214, under Fig. 17: "gave a wavelength of 12,000 feet" |
 | Earth's radius 6,371 km; mile; foot; 4R/3 | **modern value** | IUGG mean radius; 1959 mile and foot; textbook refraction |
 | bulge height, mast height, length along the sea, fronts | **drawn** | the bulge and the masts share one vertical scale (ratio true), far larger than the horizontal one; front brightness a sketch |
 
@@ -135,8 +135,7 @@ Model: **computed**, steady state. I₂ = −jωM·EMF / (Z₁Z₂ + (ωM)²), r
 
 ## UNVERIFIED
 
-- 12,000 ft (3,658 m), the wavelength of Marconi's 1905 transatlantic aerial: read in the PDF text layer of his lecture (p.214) only;
-  the page image was not read. Used only as one of the `curve` device's wave choices.
+None. The 12,000 ft wavelength was read on the page image (p.214) in the fact-check 2026-12-16.
 
 ## Not made
 

@@ -21,7 +21,7 @@ function fock(lam, dkm) {                                        // first-mode d
 }
 function physics(s) {
   const D = clamp(+s.D || 0, 1, 20000), h = clamp(+s.h || 0, 0, 20000), Re = s.refr ? R * RF : R;
-  const need = (Math.sqrt(Re * Re + (D / 2) ** 2) - Re) * 1000;
+  const need = Re * (1 / Math.cos(D / (2 * Re)) - 1) * 1000;   // D along the sea (an arc)
   const sees = 2 * Math.sqrt(2 * Re * h / 1000);
   const clear = ((Re + h / 1000) * Math.cos(D / (2 * Re)) - Re) * 1000;
   const w = WAVES[s.wave] || WAVES.w1000, g = fock(w.lam, D), g3 = fock(w.lam, 300);

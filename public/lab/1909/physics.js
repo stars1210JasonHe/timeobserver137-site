@@ -61,6 +61,8 @@ export default {
   "refraction_status": "MODERN",
   "film": {
    "h_exact_m": 1757.8,
+   "h_arc_m": 1758.4,
+   "h_note": "the film's exact 1,757.8 m is sqrt(R^2 + (D/2)^2) - R, the half-distance taken as a straight tangent; with 299.34 km along the sea (an arc) the height is R (sec(D/2R) - 1) = 1,758.4 m, which the page uses. 0.6 m apart (fact-check 2026-12-16)",
    "h_approx_km": 1.76,
    "h_spoken_m": 1750,
    "h_refraction_m": 1319,
@@ -72,7 +74,7 @@ export default {
   },
   "wavelength_1905_ft": 12000,
   "wavelength_1905_source": "Marconi lecture p.214: the natural period of the 1905 transatlantic aerial 'gave a wavelength of 12,000 feet' (with it, 'signals, although very weak, could be received across the Atlantic by day as well as by night', p.215).",
-  "wavelength_1905_status": "TEXT-LAYER (the blog check read it in the PDF text layer)",
+  "wavelength_1905_status": "checked (page image p.214, under Fig. 17, fact-check 2026-12-16)",
   "fock": {
    "t1": 1.0187929716,
    "t1_source": "first zero of Ai'(-t), t'1 = 1.01879297 (DLMF 9.9; the film's ground-wave check took it from scipy.special.ai_zeros); recomputed here from the power series of Ai'",
@@ -95,7 +97,7 @@ export default {
   "light_m": 5e-07,
   "light_source": "visible light about 0.5 micrometre (the blog's figure for light)",
   "light_status": "FILM",
-  "model": "Geometry: the line between two mast tops of height h, D apart along the surface, passes the midpoint at (R + h) cos(D / 2R) - R above the sea. Height each end needs: h = sqrt(R^2 + (D/2)^2) - R (approximately (D/2)^2 / 2R); two masts of h see each other up to 2 sqrt(2 R h). With refraction R -> 4R/3. Ground wave over the sea: the first-mode factor W above (field, in dB); 'compared with 300 km' adds the 1 / d spreading: (300 / D) x W(D) / W(300). Everything is drawn with the Earth's curve exaggerated: the bulge and the masts keep their true ratio, the length along the surface does not. Below x = 1 the first-mode formula fails (it falls towards zero instead of rising to the flat-earth value); the lab joins 0 dB at x = 0 to the formula's -2.85 dB at x = 1 by a straight line and marks those readings rough."
+  "model": "Geometry: the line between two mast tops of height h, D apart along the surface, passes the midpoint at (R + h) cos(D / 2R) - R above the sea. Height each end needs, D along the sea: h = R (sec(D/2R) - 1) (the film's sqrt(R^2 + (D/2)^2) - R takes D/2 as a straight tangent) - R (approximately (D/2)^2 / 2R); two masts of h see each other up to 2 sqrt(2 R h). With refraction R -> 4R/3. Ground wave over the sea: the first-mode factor W above (field, in dB); 'compared with 300 km' adds the 1 / d spreading: (300 / D) x W(D) / W(300). Everything is drawn with the Earth's curve exaggerated: the bulge and the masts keep their true ratio, the length along the surface does not. Below x = 1 the first-mode formula fails (it falls towards zero instead of rising to the flat-earth value); the lab joins 0 dB at x = 0 to the formula's -2.85 dB at x = 1 by a straight line and marks those readings rough."
  },
  "spark": {
   "bjerknes": {
