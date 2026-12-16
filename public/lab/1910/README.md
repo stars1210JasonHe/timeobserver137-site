@@ -42,7 +42,7 @@ liquid and gas coexist, the critical point and the state.
 
 | on the page | kind | value and source |
 |---|---|---|
-| 13.1 °C: a surface at 48.89 atm, all liquid at 49.15 atm | **measured** | T. Andrews, *Phil. Trans.* 159 (1869), pp. 581-582 (red ticks on the gauge and the chart's pressure axis) |
+| 13.1 °C: a surface at 48.89 atm, two thirds condensed at 49.15 atm, all liquid at 50.4 atm; the rise put down to about 1/500 of air | **measured** | T. Andrews, *Phil. Trans.* 159 (1869), pp. 581-582 (red ticks on the gauge and the chart's pressure axis) |
 | critical temperature 30.92 °C | **measured** | same, p. 583, three trials (gold mark on the thermometer) |
 | above it no liquefaction at 300-400 atm; the capillaries in a brass case with flowing water | **measured** | same, p. 576 and p. 578 (footnote only) |
 | model pressure, state, liquid share | computed | the equation for CO₂ (T<sub>c</sub> 304.2 K, p<sub>c</sub> 73.8 bar); flat line at 13.1 °C: 56.85 atm, liquid 85.5 and vapour 235.5 cm³/mol |
@@ -51,7 +51,9 @@ liquid and gas coexist, the critical point and the state.
 
 **Model and measurement differ.** At 13.1 °C the equation's flat line is at 56.85 atm, 16.3 % above Andrews' 48.89 atm (the blog
 gives "more than thirty percent too high" for CO₂ at 0.9 T<sub>c</sub>, where the gap is larger). The equation's line is flat
-by construction; Andrews' pressure rose by 0.26 atm (0.53 %) during the condensation.
+by construction; Andrews' pressure rose by 1.51 atm (3.1 %) from the first surface to all liquid, which he put down to about 1/500 of air
+in the gas. Van der Waals himself gives the reason the equation misses: b falls to about half under compression (lecture p. 255),
+and the critical volume is 2.125 b_g, not 3b (p. 258).
 
 ## Device `throttle`: through a small hole (film C18, C21; the cooling-first clip C20)
 
@@ -61,7 +63,7 @@ helium), the inlet temperature (15-400 K) and the inlet pressure (5-200 atm), or
 | on the page | kind | value and source |
 |---|---|---|
 | outlet temperature, ΔT, "per atm of drop" | computed | low-density van der Waals enthalpy H = C<sub>p</sub>T + (b − 2a/RT)p, kept across the hole and solved for T<sub>out</sub>; μ = (2a/RT − b)/C<sub>p</sub>. N₂ at 20 °C, 100 atm → 267.8 K (cools 25.3 K); H₂ at 20 °C warms by 2.2 K |
-| inversion temperature 27/4 T<sub>c</sub> | computed | 2a/Rb: N₂ 852 K, H₂ 224 K (−49 °C), He 35 K; 27/4 is also van der Waals' own figure (lecture pp. 263-264) |
+| inversion temperature 27/4 T<sub>c</sub> | computed | 2a/Rb: N₂ 852 K, H₂ 224 K (−49 °C), He 35 K; 27/4 is also van der Waals' own figure (lecture p. 264) |
 | boiling point at 1 atm (model) | computed | equal-area pressure = 1 atm: H₂ 19.5 K, N₂ 63.8 K, He 4.3 K |
 | C<sub>p</sub> | model | equipartition: 7/2 R for N₂ and H₂, 5/2 R for He |
 | Dewar, 10 May 1898: hydrogen at −205 °C, 180 atm, from the nozzle of a coil; liquid dripped into a vacuum vessel; 20 c.c. in about 5 minutes | **measured** | J. Dewar, *Proc. R. Soc.* 63 (1898) p. 256 |
@@ -76,8 +78,9 @@ when the outlet reaches the boiling point the page stops there.
 
 - PAGE (read on the page image of the primary source): Andrews 1869 pp. 576, 578, 581-583; Dewar 1898 p. 256; Young's 1/3.77 in
   the lecture p. 258.
-- TEXT (read in a text layer or quoted passage, page image not read): the rest of the Nobel lecture (b fourfold p. 255, 27/8 and 27/4
-  pp. 263-264); Dewar's 21 K (*Proc. R. Inst.* 16); Maxwell's equal areas in 1875 (as stated in the published 1910 blog post).
+- PAGE (fact-check 2026-12-16): the Nobel lecture p. 255 (b fourfold, falls to about half), p. 258 (2.125 b_g), p. 264 ((27/4) T_k); Andrews p. 582
+  (49.15 two thirds, 50.4 all liquid, 1/500 air).
+- TEXT (read in a text layer or quoted passage, page image not read): Dewar's 21 K (*Proc. R. Inst.* 16); Maxwell's equal areas in 1875 (as stated in the published 1910 blog post).
 - MODERN: the WebBook constants; CODATA 2018 R and N<sub>A</sub>.
 - UNVERIFIED: none. No number on the pages lacks a checked source. Measured inversion temperatures of real gases are not used
   (not in a checked document for this lab); neither are the temperatures of Andrews' other isotherms.

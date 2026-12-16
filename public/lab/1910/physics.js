@@ -167,14 +167,17 @@ export default {
    27,
    4
   ],
-  "boyle_inversion_pages": "pp.263-264, at the end of the lecture"
+  "boyle_inversion_pages": "pp.263-264; the (27/4) T_k sentence is on p.264 (checked, page image, fact-check 2026-12-16)",
+  "b_half_and_vc": "p.255: under compression b falls to about half; p.258: the critical volume is 2.125 b_g. Both say why the equation with constant b misses Andrews by 16 % (checked, page images, fact-check 2026-12-16)"
  },
  "andrews_1869": {
   "source": "T. Andrews, 'The Bakerian Lecture. On the Continuity of the Gaseous and Liquid States of Matter', Phil. Trans. R. Soc. 159 (1869) pp.575-590.",
   "T_C": 13.1,
   "p_surface_atm": 48.89,
-  "p_all_liquid_atm": 49.15,
-  "p_source": "p.581: at 13°·1 the surface appears at 48·89 atmospheres; p.582: the pressure rose 'from 48·89 to 49·15 atmospheres) during the condensation'.",
+  "p_two_thirds_atm": 49.15,
+  "p_all_liquid_atm": 50.4,
+  "air_fraction": "about 1/500",
+  "p_source": "p.581: at 13°·1 the surface appears at 48·89 atmospheres; p.582: the pressure rose 'from 48·89 to 49·15 atmospheres) during the condensation of the first and second thirds of the carbonic acid'; 'on raising the pressure to 50·4 atmospheres it was entirely absorbed'. Andrews puts the rise down to about 1/500 of air in the gas (p.582; 1/500 to 1/1000 on p.576): pure, the line 'would doubtless have been straight throughout its entire course' (checked, page image p.582, fact-check 2026-12-16)",
   "Tc_C": 30.92,
   "Tc_trials": 3,
   "Tc_source": "p.583: 'It was found in three trials to be 30°·92 C.'; Andrews names it 'this critical point' (p.583).",

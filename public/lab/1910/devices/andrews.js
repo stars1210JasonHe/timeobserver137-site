@@ -1,7 +1,7 @@
 // 1910 lab, device "andrews": Andrews' compression tube (the film's C04): carbon dioxide shut in a glass capillary standing in a water
 // bath; mercury pushed up from below squeezes it.  The reader sets the bath's temperature and how far the mercury is pushed; the tube,
 // the gauge and the p-V chart beside it follow the van der Waals equation for CO2, with the equal-area line below the critical
-// temperature (C12a-c).  Andrews' own numbers (13.1 C: surface at 48.89 atm, all liquid at 49.15; critical point 30.92 C) are shown next
+// temperature (C12a-c).  Andrews' own numbers (13.1 C: surface at 48.89 atm, two thirds condensed at 49.15, all liquid at 50.4; critical point 30.92 C) are shown next
 // to the model's, not mixed into it.  Numbers: ../physics.js (from ../physics.json, checked by ../verify_lab.py).
 import { THREE, LANG } from "../lab.js";
 import P from "../physics.js";
@@ -62,13 +62,13 @@ export default {
       star: ph.ideal ? zh("理想气体没有", "an ideal gas has none") : c
         ? zh(`${atm2(c.p * G.pc)}。液体 ${fx(c.vl * G.Vc * 1e6, 1)}、气体 ${fx(c.vg * G.Vc * 1e6, 1)} cm³/mol`, `${atm2(c.p * G.pc)}; liquid ${fx(c.vl * G.Vc * 1e6, 1)}, gas ${fx(c.vg * G.Vc * 1e6, 1)} cm³/mol`)
         : zh(`没有：${fx(TcC, 2)} °C 以上没有平段`, `none: no flat stretch above ${fx(TcC, 2)} °C`),
-      and: zh(`${A.T_C} °C：${A.p_surface_atm} atm 出现液面，到 ${A.p_all_liquid_atm} atm 全成液体`, `${A.T_C} °C: a surface at ${A.p_surface_atm} atm, all liquid at ${A.p_all_liquid_atm} atm`),
+      and: zh(`${A.T_C} °C：${A.p_surface_atm} atm 出现液面，${A.p_two_thirds_atm} atm 凝结三分之二，${A.p_all_liquid_atm} atm 全成液体`, `${A.T_C} °C: surface at ${A.p_surface_atm} atm, two thirds liquid at ${A.p_two_thirds_atm}, all liquid at ${A.p_all_liquid_atm}`),
       tc: `${A.Tc_C} °C · ${fx(TcC, 2)} °C`,
     };
   },
   foot: {
-    zh: `实测：T. Andrews, <i>Phil. Trans.</i> 159 (1869)：第 581–582 页，13.1 °C 时 48.89 atm 出现液面，凝结时压强从 48.89 涨到 49.15 atm。第 583 页，三次测定，临界温度 30.92 °C。第 576 页，高于这个温度，压到三四百个大气压也不液化。第 578 页，每根毛细管外面套一个通水的黄铜水套。模型：范德瓦耳斯方程，二氧化碳的 a 和 b 由今天的 T<sub>c</sub> = 304.2 K 和 p<sub>c</sub> = 73.8 bar 定（NIST Chemistry WebBook），所以模型的临界温度是今天的 31.05 °C。临界温度以下，液体和气体共存在等面积的水平线上（麦克斯韦 1875）。13.1 °C 时方程的水平线在 56.85 atm，比安德鲁斯量的高 16 %：方程的数不准，这正是片子讲的。液体的份额按质量，液柱的高度按体积。画出来的：管子的长短（体积 60 到 600 cm³ 对应管里 0.4 到 4 个单位），分子小球和压力表也是。安德鲁斯量的不是一摩尔，他记的是管里气体的体积。`,
-    en: `Measured: T. Andrews, <i>Phil. Trans.</i> 159 (1869): pp. 581-582, at 13.1 °C a surface appears at 48.89 atm and during the condensation the pressure rises from 48.89 to 49.15 atm; p. 583, three trials fix the critical temperature at 30.92 °C; p. 576, above it no liquefaction even at 300 or 400 atmospheres; p. 578, each capillary sits in a brass case with a stream of water. Model: the van der Waals equation, with CO₂'s a and b from today's T<sub>c</sub> = 304.2 K and p<sub>c</sub> = 73.8 bar (NIST Chemistry WebBook), so the model's critical temperature is today's 31.05 °C; below it liquid and gas coexist on the equal-area line (Maxwell 1875). At 13.1 °C the equation's flat line is at 56.85 atm, 16 % above Andrews' reading: the equation's numbers are off, which is the film's point. The liquid's share is by mass, the height of the liquid by volume. Drawn: the tube's length (60 to 600 cm³ map to 0.4 to 4 units of column), the molecules, the gauge; Andrews did not fill one mole, he recorded the volume of the gas in his tube.`,
+    zh: `实测：T. Andrews, <i>Phil. Trans.</i> 159 (1869)：第 581–582 页，13.1 °C 时 48.89 atm 出现液面，凝结三分之二时压强涨到 49.15 atm，到 50.4 atm 全部变成液体。安德鲁斯认为压强上升是气体里混了约五百分之一的空气，气体纯的话这一段是平的。第 583 页，三次测定，临界温度 30.92 °C。第 576 页，高于这个温度，压到三四百个大气压也不液化。第 578 页，每根毛细管外面套一个通水的黄铜水套。模型：范德瓦耳斯方程，二氧化碳的 a 和 b 由今天的 T<sub>c</sub> = 304.2 K 和 p<sub>c</sub> = 73.8 bar 定（NIST Chemistry WebBook），所以模型的临界温度是今天的 31.05 °C。临界温度以下，液体和气体共存在等面积的水平线上（麦克斯韦 1875）。13.1 °C 时方程的水平线在 56.85 atm，比安德鲁斯量的高 16 %：方程的数不准，这正是片子讲的。液体的份额按质量，液柱的高度按体积。画出来的：管子的长短（体积 60 到 600 cm³ 对应管里 0.4 到 4 个单位），分子小球和压力表也是。安德鲁斯量的不是一摩尔，他记的是管里气体的体积。`,
+    en: `Measured: T. Andrews, <i>Phil. Trans.</i> 159 (1869): pp. 581-582, at 13.1 °C a surface appears at 48.89 atm and the pressure rises to 49.15 atm with two thirds condensed and to 50.4 atm when all is liquid; Andrews puts the rise down to about 1/500 of air in the gas, and says that pure gas would give a straight line; p. 583, three trials fix the critical temperature at 30.92 °C; p. 576, above it no liquefaction even at 300 or 400 atmospheres; p. 578, each capillary sits in a brass case with a stream of water. Model: the van der Waals equation, with CO₂'s a and b from today's T<sub>c</sub> = 304.2 K and p<sub>c</sub> = 73.8 bar (NIST Chemistry WebBook), so the model's critical temperature is today's 31.05 °C; below it liquid and gas coexist on the equal-area line (Maxwell 1875). At 13.1 °C the equation's flat line is at 56.85 atm, 16 % above Andrews' reading: the equation's numbers are off, which is the film's point. The liquid's share is by mass, the height of the liquid by volume. Drawn: the tube's length (60 to 600 cm³ map to 0.4 to 4 units of column), the molecules, the gauge; Andrews did not fill one mole, he recorded the volume of the gas in his tube.`,
   },
 
   create(ctx) {
@@ -148,8 +148,8 @@ export default {
         g.strokeStyle = ph.ideal ? "rgba(237,230,214,0.35)" : "#ede6d6"; g.lineWidth = 3.5; g.stroke();
         // the critical point
         g.fillStyle = "#ede6d6"; g.beginPath(); g.arc(X(G.Vc * 1e6), Y(G.pc / ATM), 6, 0, 2 * Math.PI); g.fill();
-        // Andrews: the surface at 48.89 atm and the end of the condensation at 49.15 atm (13.1 C), as marks on the pressure axis
-        g.strokeStyle = css(COL.RED); g.lineWidth = 3; [A.p_surface_atm, A.p_all_liquid_atm].forEach((p) => { g.beginPath(); g.moveTo(ml, Y(p)); g.lineTo(ml + 26, Y(p)); g.stroke(); });
+        // Andrews at 13.1 C: surface 48.89, two thirds 49.15, all liquid 50.4 atm, as marks on the pressure axis
+        g.strokeStyle = css(COL.RED); g.lineWidth = 3; [A.p_surface_atm, A.p_two_thirds_atm, A.p_all_liquid_atm].forEach((p) => { g.beginPath(); g.moveTo(ml, Y(p)); g.lineTo(ml + 26, Y(p)); g.stroke(); });
         // the state
         const pS = ph.st.p / ATM;
         g.fillStyle = css(COL.GOLD2); g.beginPath(); g.arc(X(clamp(ph.V, XV[0], XV[1])), Y(clamp(pS, YP[0], YP[1])), 11, 0, 2 * Math.PI); g.fill();

@@ -15,6 +15,15 @@ excerpt: "In September 1912, in a gas-cylinder test outside Stockholm, the Swedi
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/5aC5KHnLucc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="“Though I Am Blind”: Gustaf Dalén and the Lights at Sea | Nobel Physics 1912"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. Dalén's sun valve, where a black rod and bright rods race to expand; acetylene dissolved in acetone and packed into a cylinder; the flasher that splits a litre of gas into thousands of flashes; two rods in the sun; and how much a rail grows when it warms.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1912/index.html?d=valve&lang=en" title="Dalén's sun valve: a black rod against bright ones" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1912/index.html?d=cylinder&lang=en" title="The acetylene cylinder: dissolved in acetone, held in a porous mass" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1912/index.html?d=flasher&lang=en" title="Dalén's flasher: one litre of gas, thousands of flashes" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1912/index.html?d=rods&lang=en" title="Two rods in the sun: what goes in equals what goes out" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1912/index.html?d=rail&lang=en" title="A rail grows in the heat: extension = coefficient × length × rise" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

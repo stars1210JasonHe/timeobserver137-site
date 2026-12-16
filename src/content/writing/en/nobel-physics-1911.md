@@ -15,6 +15,15 @@ excerpt: "In February 1893, the Prussian Academy of Sciences in Berlin received 
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/iLqZ0UTExec?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Four Lines That Tell the Sun's Temperature: Wilhelm Wien and Heat Radiation | Nobel Physics 1911"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. Heat a cavity and watch the light from its small hole change; squeeze Wien's box of mirrors and watch the light grow hotter; run a mirror into the light; take the Sun's temperature with the displacement law; and see how far Wien's formula misses on the long waves of Rubens and Kurlbaum.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=cavity&lang=en" title="A small hole in a hot cavity: how black-body light changes with temperature" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=box&lang=en" title="Wien's mirror box: squeeze the light and it gets hotter" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=mirror&lang=en" title="A moving mirror: a mirror coming toward the light shortens its waves" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=sun&lang=en" title="Taking the sun's temperature with the displacement law" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=reststrahlen&lang=en" title="Rubens and Kurlbaum's long waves: where Wien's formula is five times off" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

@@ -15,6 +15,15 @@ excerpt: "1893 年 2 月，柏林的普鲁士科学院收到一篇论文，第 6
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/iLqZ0UTExec?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Four Lines That Tell the Sun's Temperature: Wilhelm Wien and Heat Radiation | Nobel Physics 1911"></iframe>
 
+**动手玩**：下面五个装置，点一下才开始。先给空腔加温，看从小孔出来的光怎么变，再把维恩的镜子盒子压小，看光怎么变热，接着让镜子迎着光跑，然后用位移定律量太阳的温度，最后看鲁本斯和库尔班的长波上维恩公式差了多少。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=cavity&lang=zh" title="空腔上的小孔：黑体的光随温度怎么变" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=box&lang=zh" title="维恩的镜子盒子：把光压小，它就变热" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=mirror&lang=zh" title="运动的镜子：迎面而来的镜子把光的波长压短" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=sun&lang=zh" title="用位移定律量太阳的温度" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1911/index.html?d=reststrahlen&lang=zh" title="鲁本斯和库尔班的长波：维恩公式在这里差了五倍" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
