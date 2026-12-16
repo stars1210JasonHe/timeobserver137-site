@@ -37,8 +37,8 @@ the push reaches the setting; L and α cancel in that test, so the verdict does 
 
 | on the page | kind | value and source |
 |---|---|---|
-| the air's own expansion "is as large and rapid" on both cylinders, "the valve 7 is not influenced thereby" | **checked** | Dalén, US patent 939,986 (1909), p. 1 col. 2 ll. 79–97 |
-| plate hung on edges 8, pressed "near its point of suspension", spring 19 | **checked** | same patent, p. 2 col. 1 ll. 50–57 |
+| the air's own expansion "is as large and rapid" on both cylinders, "the valve 7 is not influenced thereby" | **checked** | Dalén, US patent 939,986 (1909), p. 2 col. 1 ll. 50–57 |
+| plate hung on edges 8, pressed "near its point of suspension", spring 19 | **checked** | same patent, p. 1 col. 2 ll. 91–97; spring 19 p. 2 col. 1 l. 18 |
 | plate's far end moves about 20 × the push | **INFERRED, UNVERIFIED** | arm ratio read off Fig. 1 of the patent in the film's physics check; no scale, not in the text |
 | black rod lowest of four | **checked (web text)** | the 1912 presentation speech; the patent drawing puts it in the middle (the lab follows the speech, as the film does) |
 | α = 12 × 10⁻⁶ /K (steel) | **checked** | EN 1993-1-1:2005, §3.2.6, p. 28. The patent and the speech do not name the rods' metal |

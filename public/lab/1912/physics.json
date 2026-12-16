@@ -106,7 +106,7 @@
 
   "valve_patent": {
     "source": "N. G. Dalén, US patent 939,986, 'Automatically Opening and Closing Valves', filed 20 July 1907, granted 16 November 1909.",
-    "status": "checked (page images p. 1 col. 2 ll. 79-97 and p. 2 col. 1 ll. 50-57, in the post's physics check)",
+    "status": "checked (page images: the air-cancellation quote p. 2 col. 1 ll. 50-57; the plate on edges 8, pressed near its point of suspension, p. 1 col. 2 ll. 91-97; spring 19 p. 2 col. 1 l. 18; line numbers corrected in the fact-check 2026-12-16)",
     "cancel_quote": "'Variations of the temperature of the air surrounding the apparatus will effect an expansion or contraction of the cylinder 1, which is as large and rapid as the expansion or contraction of the cylinder 2 ... The plate 4 will be lifted or lowered by these movements, but the valve 7 is not influenced thereby.'",
     "lever_quote": "the valve plate 7 'is suspended on one or more points or edges 8'; the black cylinder's point 10 presses on it 'conveniently at a place near its point of suspension'; the spring 19 opens it.",
     "lever_ratio_drawing": 20,

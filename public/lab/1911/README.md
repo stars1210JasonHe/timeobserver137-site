@@ -32,7 +32,7 @@ Model: **computed**, Planck's law with today's exact constants; the bolometer co
 | 3000 K: peak 0.966 μm, 10.9 % visible (0.38–0.75), 8.1 % with 0.40–0.70 | computed | the band is a **convention**, not a measurement |
 | doubling T: area × 16, peak height × 32 per wavelength, × 8 per frequency | computed | the film's section 4g |
 | Wien ÷ Planck: 0.993 at the peak, 0.632 at λT = c₂, 0.393 at λT = 2c₂ | computed | 1 − e⁻ˣ |
-| Lummer and Pringsheim 1899, p. 36 Table II: λ 1.21 / 1.96 / 2.20 / 3.68 / 4.96 μm; c 13510 / 13810 / 14240 / 14800 / 16510; C·10⁻¹¹ 1067 / 1219 / 1449 / 1771 / 2261 | **measured** | *Verh. d. Deutsch. Phys. Ges.* 1 (1899), pp. 23–41. Columns 1.21 and 4.96: checked. The middle three columns: read on the page image by the lab's author only, UNVERIFIED |
+| Lummer and Pringsheim 1899, p. 36 Table II: λ 1.21 / 1.96 / 2.20 / 3.68 / 4.96 μm; c 13510 / 13810 / 14240 / 14800 / 16510; C·10⁻¹¹ 1067 / 1219 / 1449 / 1771 / 2261 | **measured** | *Verh. d. Deutsch. Phys. Ges.* 1 (1899), pp. 23–41. All five columns checked on the page image (fact-check 2026-12-16) |
 | c = 5A = 14395 from the displacement law | **measured** | same, p. 35, checked |
 | model c at the bolometer, c₂ / (1 − e⁻ˣ) | computed | the c that makes Wien's formula match Planck's local slope at that λ, T |
 | sphere, coil, prism, strip, dots inside, colours | **drawn** | colours are a fit to black-body colours; the strip's infrared part drawn dull red so it can be seen; dot count by device speed |
@@ -122,7 +122,7 @@ the match row; E by Wien e^(−c₂/λT) or by Planck 1/(e^(c₂/λT) − 1), to
 |---|---|---|
 | λ = 51.2 μ (rock salt), zero at +20°, all columns 132 at +1000° | **measured** | Rubens and Kurlbaum, *Sitzungsber. Preuss. Akad. Wiss. Berlin* 1900, pp. 929–941, p. 941 Table II, checked |
 | rows −188 (−20.6 / −107.5 / −21.9), +20, +1000, +1500 (196.8 / 147.5 / 200) | **measured** | same, checked |
-| rows −273, −80, +250, +500, +750, +1250; Wien 194 at infinite temperature; "1474°, 194 mm" | **measured** | same page, read on the page image by the lab's author only: UNVERIFIED |
+| rows −273, −80, +250, +500, +750, +1250; Wien 194 at infinite temperature; "1474°, 194 mm" | **measured** | same page, checked cell by cell (fact-check 2026-12-16) |
 | "only about a fifth of the calculated" at liquid-air temperature | **measured** | same, p. 941, checked |
 | apparatus K, D₁ water-cooled, D₂, shutter, plates, M, thermopile | description | same, pp. 933–934 |
 | −188 °C: Wien ÷ Planck 4.863; +1500 °C: 0.740; matched at 500 °C instead: 3.16 | computed | the film's section on the liquid-air row |
@@ -161,10 +161,16 @@ observations; Wien's and Planck's columns swapped; λ = 24 μm instead of 51.2; 
 No list in this year's sources prints a mean or a count, so there is no deletion control.
 Last line: `RESULT ALL PASS (0 failures)`.
 
+## Checked on page images (fact-check 2026-12-16)
+
+- Lummer and Pringsheim 1899, p. 36 Table II: all five columns, including 1.96, 2.20, 3.68 μm.
+- Rubens and Kurlbaum 1900, p. 941 Table II: every row used, Wien's 194 at infinite temperature, and "bei 1474° beobachtete Ausschlag
+  von 194mm". The 500 °C match option uses the +500 row's measured 64.5.
+
 ## Still UNVERIFIED
 
-- Lummer and Pringsheim 1899 Table II, columns 1.96, 2.20, 3.68 μm (author's own reading of the page image).
-- Rubens and Kurlbaum 1900 Table II, rows −273, −80, +250, +500, +750, +1250, Wien's 194 at infinite temperature, and the 1474° remark
-  (author's own reading of the page image). The 500 °C match option uses the +500 row's measured 64.5.
+- Wien's Nobel lecture: no page image found (the official PDF link is broken; the printed volumes were not reachable); the web text
+  is self-consistent (5530 × 0.532 = 2942, 6790 × 0.433 = 2940).
+
 - Wien's Nobel lecture figures 0.532, 0.433, 5530, 6790 (web text, not a page image).
 - The sun's effective temperature 5772 K (IAU 2015, recalled).

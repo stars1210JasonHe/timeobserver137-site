@@ -75,7 +75,7 @@ export default {
    1771,
    2261
   ],
-  "status": "1.21, 4.96, 13510, 16510, 1067 and 2261: checked (page image, blog fact check 2026-12-07). The middle three columns (1.96, 2.20, 3.68; 13810, 14240, 14800; 1219, 1449, 1771) were read on the same page image by the lab's author only: UNVERIFIED.",
+  "status": "1.21, 4.96, 13510, 16510, 1067 and 2261: checked (page image, blog fact check 2026-12-07). The middle three columns (1.96, 2.20, 3.68; 13810, 14240, 14800; 1219, 1449, 1771) checked cell by cell (page image p.36, fact-check 2026-12-16).",
   "c_from_displacement": 14395,
   "c_from_displacement_source": "p.35: lambda_m T = A, alpha = 5, 'c = 5A = 14395', in micrometre kelvins (checked, page image, 2026-12-07).",
   "row_label_note": "the third row is printed as 'C.10^-11': 1067 means C = 1067 x 10^11."
@@ -223,7 +223,7 @@ export default {
    1000,
    1500
   ],
-  "status": "rows -188, +20, +1000, +1500 and the heading 51.2 mu: checked (page image, fact check 2026-10-24 and 2026-12-07). Rows -273, -80, +250, +500, +750, +1250 and the Wien value 194 at infinite temperature: read on the same page image by the lab's author only, UNVERIFIED. The table also has columns for the formulas of Thiesen, Rayleigh and Lummer-Jahnke; not used here.",
+  "status": "rows -188, +20, +1000, +1500 and the heading 51.2 mu: checked (page image, fact check 2026-10-24 and 2026-12-07). Rows -273, -80, +250, +500, +750, +1250 and the Wien value 194 at infinite temperature: checked cell by cell (page image p.941, fact-check 2026-12-16); Wien's limit recomputes to 194.45. The table also has columns for the formulas of Thiesen, Rayleigh and Lummer-Jahnke; not used here.",
   "coincidence": {
    "zero_at_C": 20,
    "match_at_C": 1000,
@@ -231,7 +231,7 @@ export default {
   },
   "coincidence_source": "p.941: every formula column is 0 at +20 deg and +132 at +1000 deg, 'unter Annahme der hier gewaehlten Coincidenzpunkte' (checked, page image, 2026-12-07).",
   "fifth_quote": "p.941: 'Bei der Temperatur der fluessigen Luft betraegt der beobachtete Ausschlag nur etwa ein Fuenftel des berechneten.' (checked, page image)",
-  "text_1474": "p.941: the deflection observed at 1474 deg, 194 mm, already reaches the limit Wien's formula gives for infinitely high temperature with these coincidence points. Read by the lab's author on the page image: UNVERIFIED.",
+  "text_1474": "p.941: the deflection observed at 1474 deg, 194 mm, already reaches the limit Wien's formula gives for infinitely high temperature with these coincidence points. Checked (page image p.941, fact-check 2026-12-16): 'bei 1474° beobachtete Ausschlag von 194mm'.",
   "apparatus": "pp.933-934: the black body K faces a water-cooled double diaphragm D1; a second diaphragm D2; a shutter S; reflecting fluorite or rock-salt surfaces P; a front-silvered concave mirror M; the thermopile T, read with a galvanometer. Four reflecting surfaces were enough for fluorite, not for rock salt (the number used for rock salt is on p.935, not read). Checked, page image (2026-11-14).",
   "blog_ratios": {
    "minus188_wien_over_planck": 4.863,
