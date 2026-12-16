@@ -15,6 +15,13 @@ excerpt: "In November 1895, in the Physical Institute of the University of Würz
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/kxwWR0UKF64?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1901: Röntgen and X-rays"></iframe>
 
+**Try it yourself**: three devices below, each starts when you click it. Put the paper, book, board, aluminium and lead Röntgen tried in front of the rays; change the tube's voltage and watch the shortest wavelength; compare bone and flesh of the same thickness.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=screen&lang=en" title="Röntgen's screen: what stops the new rays" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=tube&lang=en" title="The tube's voltage and the shortest X-ray wavelength" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=slabs&lang=en" title="Why bone shows: two slabs of the same thickness" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

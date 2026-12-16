@@ -15,6 +15,13 @@ excerpt: "1895 年 11 月，维尔茨堡大学物理所里，一张纸屏在黑�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/kxwWR0UKF64?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1901: Röntgen and X-rays"></iframe>
 
+**动手玩**：下面三个装置，点一下才开始。把伦琴试过的纸、书、木板、铝和铅挡在射线前面，调管子的电压看最短波长怎么变，再比一比同样厚的骨头和肉。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=screen&lang=zh" title="伦琴的荧光屏：什么挡得住这种射线" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=tube&lang=zh" title="管子的电压和 X 射线的最短波长" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1901/index.html?d=slabs&lang=zh" title="骨头为什么比肉暗：同样厚的两块" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
