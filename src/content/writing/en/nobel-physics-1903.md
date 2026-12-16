@@ -670,9 +670,9 @@ The abundance ratio measured in natural uranium is $0.0054\% / 99.2742\% = 5.4\t
 
 | | Uranium-238 | Uranium-234 | Uranium-235 | Total |
 |---|---|---|---|---|
-| α / second | 12346 | 12346 | 576 | 25268 |
+| α / second | 12346 | 12346 | 569 | 25263 |
 
-Uranium-238 and uranium-234 have equal activities; this is the equilibrium. Uranium-235 makes up 0.72% by weight and has a much shorter half-life, and contributes 4.7%. Hence
+Uranium-238 and uranium-234 have equal activities; this is the equilibrium. Uranium-235 makes up 0.72% of the atoms (0.71% by weight) and has a much shorter half-life; its activity is 4.6% of uranium-238's. Hence
 
 $$
 \frac{3.658\times10^{10}}{2.527\times10^{4}} = 1.448\times10^{6}. \tag{A4.3}

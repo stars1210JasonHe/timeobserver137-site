@@ -7,8 +7,9 @@ import P from "../physics.js";
 import { COL, zh, sci, fix, mats, mesh, box, glow, points, segments, rng } from "./kit.js";
 
 const N = P.nuclides, C = P.constants, PL = P.plate, LN2 = Math.LN2;
-// alphas per second from 1 g of natural uranium, U-238 alone (abundance taken by mass, as in appendix A.4)
-const A238 = (LN2 / N.U238.T_s) * C.N_A * (N.U238.abundance_pct / 100) / N.U238.mass_u;
+// alphas per second from 1 g of natural uranium, U-238 alone (abundances are atom fractions)
+const M_NAT = ["U238", "U234", "U235"].reduce((m, k) => m + N[k].abundance_pct / 100 * N[k].mass_u, 0);
+const A238 = (LN2 / N.U238.T_s) * C.N_A * (N.U238.abundance_pct / 100) / M_NAT;
 const grown = (days) => 1 - Math.pow(2, -(days * C.day_s) / N.Th234.T_s);            // Th-234 (and Pa-234m with it) back after purification
 const E_A = N.U238.Qa_MeV * N.Th234.mass_u / (N.Th234.mass_u + N.He4.mass_u);          // 4.198 MeV
 const E_B = N.Pa234m.Qb_ground_MeV + N.Pa234m.isomer_MeV;                              // 2.268 MeV

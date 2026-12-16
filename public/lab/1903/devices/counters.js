@@ -8,8 +8,10 @@ import { COL, zh, sci, fix, mats, mesh, box, cyl, glow, points, polyline, rng } 
 const N = P.nuclides, C = P.constants, SAID = P.counters.said, Y = C.year_s, LN2 = Math.LN2;
 const spec = (n) => (LN2 / n.T_s) * C.N_A / n.mass_u;                                  // decays per second per gram of the pure nuclide
 const A_RA = spec(N.Ra226), A_PO = spec(N.Po210);
-const A_U8 = spec(N.U238) * N.U238.abundance_pct / 100;                               // per gram of natural uranium (abundance by mass, appendix A.4)
-const A_U = 2 * A_U8 + spec(N.U235) * N.U235.abundance_pct / 100;                     // U-238 + U-234 (in equilibrium) + U-235
+// per gram of natural uranium: abundances are atom fractions, mean atomic mass from them
+const M_NAT = ["U238", "U234", "U235"].reduce((m, k) => m + N[k].abundance_pct / 100 * N[k].mass_u, 0);
+const actA = (k) => Math.LN2 / N[k].T_s * C.N_A * N[k].abundance_pct / 100 / M_NAT;
+const A_U = 2 * actA("U238") + actA("U235");                                           // U-238 + U-234 (in equilibrium) + U-235
 const lPb = LN2 / N.Pb210.T_s, lPo = LN2 / N.Po210.T_s;
 // alphas per second per gram of radium sealed at t = 0 (freshly purified): radium, radon and its two alpha daughters, then Po-210 via Pb-210
 function radiumAlphas(ty) {

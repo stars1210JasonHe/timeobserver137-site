@@ -32,14 +32,19 @@ radium alone (24.6) and the full sealed chain (123.1); the age of their sample i
 against their 14. Counters: the three men measured ionisation currents, not α counts, so 1, 2 and 5 million compare only in order of
 magnitude with the computed 1.45 million (fresh radium) and 5.8 million (sealed two months).
 
-## UNVERIFIED (not traced to a page-checked document)
+## Checked on page images (fact-check 2026-12-16)
 
-- Thesis table rows other than metallic uranium 2.3 and uranium oxide 2.7 / 3.0: read in two transcriptions of the thesis (English
-  and French), which agree; not checked on a page image.
-- Thesis text ratios ("four times", "twice", "as active as", "two and a half times"): same two transcriptions.
-- Battery about 100 V ("the limiting current is reached at a tension of 100 volts"): transcription.
-- The thesis remark that strong bodies are not saturated and their numbers are rough: transcription. So the 400× and 900× rows as
-  currents (factor × 2.3 × 10⁻¹¹ A) are INFERRED.
+- Thesis, first edition (Gallica btv1b8626316v): p.13 plates 8 cm across, 3 cm apart; p.14 uranium compounds (2.3 / 2.6 / 0.7,
+  2.7 at 0.5 mm, 3.0 at 3 mm); p.15 thorium oxide 2.2, 5.5 at 6 mm (3.7 to 7.3); p.19 minerals; p.20 the text ratios; p.47 the
+  limiting current at 100 V and polonium proportional between 100 and 500 V.
+- Curie and Laborde, *C. R.* 136 pp. 673–675: every figure the `heat` device uses.
+- Natural uranium: the abundances are atom percents. The episode's appendix used them as mass fractions and printed U-235 576
+  and a total of 25 268 alphas per second per gram; by atoms it is 569 and 25 263 (0.02 %). The lab uses 25 263;
+  `verify_lab.py` reproduces both.
+
+## Still UNVERIFIED or INFERRED
+
+- The 400× and 900× rows as currents (factor × 2.3 × 10⁻¹¹ A) are INFERRED: the thesis says strong bodies are not saturated.
 - Quartz d₁₁ = 2.3 pC/N: modern handbook value. The strip's size (10 cm long, 1 mm thick) is ASSUMED; with it 100 g balances
   uranium's current in 9.8 s, matching the script check's "about 10 s".
 - Aluminium density 2.70 g/cm³ and the heat of fusion of ice 333.55 J/g: handbook values.

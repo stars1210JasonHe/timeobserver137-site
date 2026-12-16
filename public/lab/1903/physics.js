@@ -121,6 +121,13 @@ export default {
    "U235": 576
   },
   "nat_U_alpha_total_printed": 25268,
+  "nat_U_appendix_note": "The appendix (A.4) took the IAEA abundances as mass fractions; they are atom fractions. Per gram of natural uranium (mean atomic mass 238.0289) the lab uses atoms: U-238 12347, U-234 12347 (in equilibrium), U-235 569, total 25263 per second (fact-check 2026-12-16 found 576 -> 569). The total moves by 0.02 %; the printed appendix values are kept here because verify_lab.py reproduces them as a record.",
+  "nat_U_alpha_lab": {
+   "U238": 12347,
+   "U234": 12347,
+   "U235": 569,
+   "total": 25263
+  },
   "cal_per_MeV_per_g_h_printed": 5.042,
   "Ra_activity_per_g_printed": 36580000000.0,
   "Ra_over_natU_printed": 1448000.0,
@@ -135,7 +142,7 @@ export default {
   "paper_source": "ordinary 80 g/m2 paper = 8 mg/cm2 (1903 physics items 2.6); black wrapping paper is thicker, so this is a lower bound.",
   "aluminium_mm": 2.0,
   "aluminium_density_g_cm3": 2.7,
-  "aluminium_source": "2 mm: Becquerel's lecture (above). Density of aluminium 2.70 g/cm3: handbook value, status UNVERIFIED (not in a checked document as a source, used there: 0.54 g/cm2).",
+  "aluminium_source": "2 mm: Becquerel's lecture p.54. Density of aluminium 2.70 g/cm3: handbook value, status UNVERIFIED (not in a checked document as a source, used there: 0.54 g/cm2).",
   "alpha_U238_MeV_printed": 4.2,
   "alpha_range_paper_mg_cm2_printed": 2.9,
   "alpha_range_rule": {
@@ -160,12 +167,12 @@ export default {
    "source": "M. Curie, Recherches sur les substances radioactives (thesis, Paris 1903), ch. I: 'plates have a diameter of 8 c.m., and are at a distance of 3 c.m.' (text checked in the 1903 physics items, section E)"
   },
   "battery_V": 100,
-  "battery_source": "thesis 1903: 'With uranium ... the limiting current is reached at a tension of 100 volts' (read in the transcription, status UNVERIFIED: not checked on a page image)",
+  "battery_source": "thesis 1903: 'With uranium ... the limiting current is reached at a tension of 100 volts' (p.47, first edition of the thesis (Gallica btv1b8626316v), page image checked by the fact-checker 2026-12-16)",
   "quartz_method_source": "thesis 1903 p.9 (page image checked by the fact-check, blocks 4-7): a quartz under a known tension from weights in a pan gives off a known charge; the current is measured 'in absolute units', 'independent of the sensitiveness of the electrometer'.",
   "unit_A": 1e-11,
   "ion_pairs_per_s_printed": 144000000.0,
   "ion_pairs_source": "1903 physics items, section E: '2.3e-11 A = 1.44e+08 electron charges per second'",
-  "tables_source": "thesis 1903, ch. I, the tables of i x 10^11 A (uranium compounds; layer thickness; thorium oxide; minerals). Metallic uranium 2.3 and uranium oxide 2.7 / 3.0 are checked in the 1903 physics items (section E); the other rows were read in two transcriptions (French text, Project Gutenberg 43233; Chemical News English translation, Gutenberg 60564), which agree, but not on a page image: status UNVERIFIED for those rows.",
+  "tables_source": "thesis 1903, ch. I, the tables of i x 10^11 A (uranium compounds; layer thickness; thorium oxide; minerals). Metallic uranium 2.3 and uranium oxide 2.7 / 3.0 are checked in the 1903 physics items (section E); the other rows were read in two transcriptions (French text, Project Gutenberg 43233; Chemical News English translation, Gutenberg 60564), which agree. Rows used here checked on the first edition of the thesis (Gallica btv1b8626316v), page image checked by the fact-checker 2026-12-16: p.13 plates 8 cm across, 3 cm apart; p.14 uranium compounds; p.15 thorium oxide; p.19 minerals.",
   "groups": {
    "compounds": {
     "metallic_uranium": {
@@ -231,13 +238,13 @@ export default {
    }
   },
   "text_ratios": {
-   "source": "thesis 1903 ch. I, right after the mineral table (transcription, UNVERIFIED): pitchblendes 'four times as active as metallic uranium'; chalcolite 'twice as active'; autunite 'as active as uranium'; artificial chalcolite 'two and a-half times less active than uranium'.",
+   "source": "thesis 1903 ch. I, p.20 (first edition of the thesis (Gallica btv1b8626316v), page image checked by the fact-checker 2026-12-16): pitchblendes 'four times as active as metallic uranium'; chalcolite 'twice as active'; autunite 'as active as uranium'; artificial chalcolite 'two and a-half times less active than uranium'.",
    "pitchblende_x": 4,
    "chalcolite_x": 2,
    "autunite_x": 1,
    "artificial_chalcolite_less": 2.5
   },
-  "strong_sample_note": "thesis 1903 (transcription, UNVERIFIED): with very active polonium the current stays proportional to the tension between 100 and 500 V; for strongly active bodies the numbers 'merely point to a rough approximation'. So the 400x and 900x rows are uranium's current times the printed factor (INFERRED), not readings at saturation.",
+  "strong_sample_note": "thesis 1903 p.47 (first edition of the thesis (Gallica btv1b8626316v), page image checked by the fact-checker 2026-12-16): with very active polonium the current stays proportional to the tension between 100 and 500 V; for strongly active bodies the numbers 'merely point to a rough approximation'. So the 400x and 900x rows are uranium's current times the printed factor (INFERRED), not readings at saturation.",
   "quartz": {
    "d11_pC_per_N": 2.3,
    "d11_status": "UNVERIFIED: modern handbook value for quartz, as used in the 1903 script check item 2",
@@ -248,7 +255,7 @@ export default {
   }
  },
  "heat": {
-  "curie_laborde": "P. Curie and A. Laborde, C. R. 136 (1903) pp.673-675 (sentence '1 g de radium ... de l'ordre de 100 petites calories par heure' on p.675, page image checked by the fact-check, blocks 4-7). The other figures below were read in the reprint, Oeuvres de Pierre Curie (1908) pp.448-451 (transcription), and checked as quoted text in the 1903 physics items, section C.",
+  "curie_laborde": "P. Curie and A. Laborde, C. R. 136 (1903) pp.673-675 ; every figure below (1/6, 1.5 deg, 1/100 deg, 2.5 cm per hour, 14 cal, 0.08 g, 100 cal, 225 g and 22 500 cal) checked on the page images of pp.673-675 by the fact-checker 2026-12-16.",
   "salt_g": 1.0,
   "salt_cal_per_h": 14,
   "RaCl2_fraction": 0.16666666666666666,
