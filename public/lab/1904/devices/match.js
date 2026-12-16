@@ -8,9 +8,10 @@ import { COL, zh, mesh, std, glassMat, brassMat, darkMat, glow, instanced } from
 
 const C = P.colour_match_1881, CI = C.circle, SV = C.survey;
 const DPD = 360 / CI.divisions;                                                   // 3.6 degrees a division
-const OBS = { ray: { rg: C.rg_rayleigh, name: { zh: "瑞利", en: "Rayleigh" } }, bal: { rg: C.rg_FM_Balfour, name: { zh: "F. M. 鲍尔弗", en: "F. M. Balfour" } } };
+const OBS = { ray: { rg: C.rg_rayleigh, name: { zh: "瑞利", en: "Rayleigh" } }, bal: { rg: C.rg_FM_Balfour, name: { zh: "F. M. 鲍尔弗", en: "F. M. Balfour" } },
+  hart: { rg: C.rg_Hart_to_rayleigh * C.rg_rayleigh, name: { zh: "哈特", en: "Hart" } } };
 const matchAt = (rg) => Math.atan(1 / Math.sqrt(rg)) / (DPD * Math.PI / 180);   // the reading where r/g = rg
-const N_R = matchAt(OBS.ray.rg), N_B = matchAt(OBS.bal.rg);
+const N_R = matchAt(OBS.ray.rg), N_B = matchAt(OBS.bal.rg), N_H = matchAt(OBS.hart.rg);
 const rOf = (n) => Math.cos(n * DPD * Math.PI / 180) ** 2, gOf = (n) => Math.sin(n * DPD * Math.PI / 180) ** 2;
 function sees(n, nObs) {
   if (Math.abs(n - nObs) <= CI.reading_spread) return zh("配上了", "a match");
@@ -33,13 +34,14 @@ export default {
   controls: [
     { type: "slider", id: "n", label: { zh: "检偏镜的读数（一圈 100 格）", en: "Nicol reading (100 divisions to a turn)" }, min: 0, max: 25, step: 0.1, value: 8.2, fmt: (v) => (+v).toFixed(1) },
     { type: "seg", id: "eye", label: { zh: "画面按谁的眼睛画", en: "Whose eye the field is drawn for" }, value: "ray",
-      options: [{ v: "ray", label: OBS.ray.name }, { v: "bal", label: OBS.bal.name }] },
+      options: [{ v: "ray", label: OBS.ray.name }, { v: "bal", label: OBS.bal.name }, { v: "hart", label: OBS.hart.name }] },
   ],
   readouts: [
     { id: "th", label: { zh: "从「绿光全挡住」转过", en: "Turned from 'green shut out'" } },
     { id: "rg", label: { zh: "到眼睛的红 ÷ 绿（以 R ÷ G 为单位）", en: "Red ÷ green at the eye (in units of R ÷ G)" } },
     { id: "ray", label: { zh: "瑞利看到", en: "Rayleigh sees" }, cls: "gold" },
     { id: "bal", label: { zh: "F. M. 鲍尔弗看到", en: "F. M. Balfour sees" }, cls: "gold" },
+    { id: "hart", label: { zh: "哈特看到", en: "Hart sees" }, cls: "gold" },
     { id: "sv", label: { zh: "瑞利测的 23 位男性", en: "The 23 men Rayleigh tested" } },
   ],
   read(s) {
@@ -49,12 +51,13 @@ export default {
       rg: fmtRg(n),
       ray: sees(n, N_R) + zh(`（他在 ${N_R.toFixed(2)} 格配上）`, ` (his match: ${N_R.toFixed(2)})`),
       bal: sees(n, N_B) + zh(`（他在 ${N_B.toFixed(2)} 格配上）`, ` (his match: ${N_B.toFixed(2)})`),
+      hart: sees(n, N_H) + zh(`（他在 ${N_H.toFixed(2)} 格配上）`, ` (his match: ${N_H.toFixed(2)})`),
       sv: zh(`${SV.men_agree} 位同瑞利，${SV.differ_like_balfour} 位同鲍尔弗，${SV.differ_opposite} 位偏另一边`, `${SV.men_agree} like Rayleigh, ${SV.differ_like_balfour} like Balfour, ${SV.differ_opposite} the other way`),
     };
   },
   foot: {
-    zh: "实测：瑞利《颜色实验》（1881），<i>Scientific Papers</i> 第 1 卷第 77 篇第 542–547 页。第 547 页：配同一个黄，F. M. 鲍尔弗要 r/g = 1.50 (R/G)，瑞利要 3.13 (R/G)，「只要我一半的红」。23 位男性里 16 位同瑞利，7 位不同，其中 5 位（三位内弟，还有 J. J. Thomson 和 Threlfall）同鲍尔弗，2 位偏另一边。7 位女性都同瑞利。第 546 页：检偏镜的刻度一圈 100 格，0 和 50 挡住绿，25 和 75 挡住红。熟练的观察者读数也会差两三个十分之一格。计算：两束偏振方向相反的光过检偏镜，按马吕斯定律 r = R cos²θ，g = G sin²θ，θ = 3.6° × 读数（原文只说「按双折射的定律算」，没写公式，这一步是推断）。读数差 0.3 格以内算配上。画出来的：颜色是示意，屏幕显示不出钠的 D 线。混合光的亮度保持和黄光一样。某人看到的颜色，按 r/g × 3.13 ÷ 他的数来画。盒子画成敞开的，各部件的位置只是大致。",
-    en: "Measured: Rayleigh, 'Experiments on Colour' (1881), <i>Scientific Papers</i> vol. 1, art. 77, pp. 542–547. p. 547: to match the same yellow F. M. Balfour needs r/g = 1.50 (R/G), Rayleigh 3.13 (R/G), 'only half as much red as myself'; of 23 men 16 agree with Rayleigh, 7 differ, 5 of them (his three brothers-in-law, J. J. Thomson, Threlfall) like Balfour and 2 the other way; all 7 women agree with him. p. 546: the Nicol's circle has 100 divisions, green shut out at 0 and 50, red at 25 and 75; practised observers vary by two or three tenths. Computed: the two oppositely polarised beams pass the Nicol by Malus's law, r = R cos²θ, g = G sin²θ, θ = 3.6° × the reading (the paper says only 'calculated from the laws of double refraction'; the formula is inferred); within 0.3 division counts as a match. Drawn: the colours are a sketch, a screen cannot show the sodium D line; the mixture is held at the brightness of the yellow; an observer's view is drawn at r/g × 3.13 ÷ his number; the box is drawn open and its parts only roughly in place.",
+    zh: "实测：瑞利《颜色实验》（1881），<i>Scientific Papers</i> 第 1 卷第 77 篇第 542–547 页。第 547 页：配同一个黄，F. M. 鲍尔弗要 r/g = 1.50 (R/G)，瑞利要 3.13 (R/G)，「只要我一半的红」。23 位男性里 16 位同瑞利，7 位不同，其中 5 位（三位内弟，还有 J. J. Thomson 和 Threlfall）同鲍尔弗，2 位偏另一边。7 位女性都同瑞利。偏另一边的两位里有哈特先生，他「要的红比我多得多，比例约 2.6 : 1」。这里把它读成哈特要的红是瑞利的 2.6 倍，r/g = 2.6 × 3.13 = 8.1 (R/G)，这一步是推断。第 546 页：检偏镜的刻度一圈 100 格，0 和 50 挡住绿，25 和 75 挡住红。熟练的观察者读数也会差两三个十分之一格。计算：两束偏振方向相反的光过检偏镜，按马吕斯定律 r = R cos²θ，g = G sin²θ，θ = 3.6° × 读数（原文只说「按双折射的定律算」，没写公式，这一步是推断）。读数差 0.3 格以内算配上。画出来的：颜色是示意，屏幕显示不出钠的 D 线。混合光的亮度保持和黄光一样。某人看到的颜色，按 r/g × 3.13 ÷ 他的数来画。盒子画成敞开的，各部件的位置只是大致。",
+    en: "Measured: Rayleigh, 'Experiments on Colour' (1881), <i>Scientific Papers</i> vol. 1, art. 77, pp. 542–547. p. 547: to match the same yellow F. M. Balfour needs r/g = 1.50 (R/G), Rayleigh 3.13 (R/G), 'only half as much red as myself'; of 23 men 16 agree with Rayleigh, 7 differ, 5 of them (his three brothers-in-law, J. J. Thomson, Threlfall) like Balfour and 2 the other way; all 7 women agree with him. One of the two who differ the other way is Mr Hart, who 'requires much more red than I do ... in the ratio of about 2.6 : 1'; read here as Hart's red against Rayleigh's, r/g = 2.6 × 3.13 = 8.1 (R/G) (inferred). p. 546: the Nicol's circle has 100 divisions, green shut out at 0 and 50, red at 25 and 75; practised observers vary by two or three tenths. Computed: the two oppositely polarised beams pass the Nicol by Malus's law, r = R cos²θ, g = G sin²θ, θ = 3.6° × the reading (the paper says only 'calculated from the laws of double refraction'; the formula is inferred); within 0.3 division counts as a match. Drawn: the colours are a sketch, a screen cannot show the sodium D line; the mixture is held at the brightness of the yellow; an observer's view is drawn at r/g × 3.13 ÷ his number; the box is drawn open and its parts only roughly in place.",
   },
 
   create(ctx) {

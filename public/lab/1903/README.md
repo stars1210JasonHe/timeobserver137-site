@@ -38,9 +38,9 @@ magnitude with the computed 1.45 million (fresh radium) and 5.8 million (sealed 
   2.7 at 0.5 mm, 3.0 at 3 mm); p.15 thorium oxide 2.2, 5.5 at 6 mm (3.7 to 7.3); p.19 minerals; p.20 the text ratios; p.47 the
   limiting current at 100 V and polonium proportional between 100 and 500 V.
 - Curie and Laborde, *C. R.* 136 pp. 673–675: every figure the `heat` device uses.
-- Natural uranium: the abundances are atom percents. The episode's appendix used them as mass fractions and printed U-235 576
-  and a total of 25 268 alphas per second per gram; by atoms it is 569 and 25 263 (0.02 %). The lab uses 25 263;
-  `verify_lab.py` reproduces both.
+- Natural uranium: the abundances are atom percents, so per gram U-238 12 347, U-235 569, total 25 263 alphas per second.
+  The appendix's first printing took them as mass fractions (576, 25 268); it was corrected on 2026-12-16.
+  `verify_lab.py` checks the corrected values and fails the mass-fraction reading as a control.
 
 ## Still UNVERIFIED or INFERRED
 

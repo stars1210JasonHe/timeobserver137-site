@@ -67,17 +67,17 @@ export default {
    "count_printed": 4,
    "mean_printed": 1.408,
    "source": "p.229: 'air, of which the ratio is 1.408, according to the mean of observations by Roentgen (1.4053), Wuellner (1.4053), Kayser (1.4106), and Jamin and Richard (1.41)'.",
-   "status": "1.408: checked (script-check of the film, pp.230-231 page image); the four values: TEXT-LAYER, UNVERIFIED"
+   "status": "1.408 and the four values: checked on the page image by the fact-checker 2026-12-16 (p.229)"
   },
   "density_air_O16": {
    "value": 14.476,
    "source": "p.205: 'Density, that of air compared with O = 16, being 14.476'. Densities in section 14 are on the same scale (O = 16, so argon 19.9 means a molecular weight of 39.9, p.240).",
-   "status": "TEXT-LAYER, UNVERIFIED. The paper does not print which air density it used in section 14; with 14.476 the proportion gives back 1.644, 1.61 and 1.659 within 0.001 (verify_lab.py)."
+   "status": "14.476: checked on the page image by the fact-checker 2026-12-16 (p.205). The paper does not print which air density it used in section 14; with 14.476 the proportion gives back 1.644, 1.61 and 1.659 within 0.001 (verify_lab.py)."
   },
   "air_g_per_L": {
    "value": 1.29327,
    "source": "p.205: weight of one litre of air at 0 deg and 760 mm, 'one of us found 1.29327'.",
-   "status": "TEXT-LAYER, UNVERIFIED"
+   "status": "checked on the page image by the fact-checker 2026-12-16"
   },
   "pressure_Pa": {
    "value": 101325,
@@ -87,7 +87,8 @@ export default {
    "date": "1894-12-06",
    "bore_mm": 2,
    "T_C": 17.5,
-   "air_half_wave_mm": 19.59,
+   "air_half_wave_mm": 19.6,
+   "air_half_wave_series_II_mm": 19.59,
    "argon_half_waves_mm": [
     18.16,
     18.14,
@@ -103,8 +104,8 @@ export default {
    ],
    "argon_density_printed": 19.86,
    "gamma_printed": 1.644,
-   "source": "p.229: tube of 2 mm bore, a glass rod sealed into one end as the vibrator, lycopodium powder at the nodes, temperature 'varied little from 17.5 deg'; air half-wave 19.59 (3 observations; 19.60 in a second series of 2). p.230: 'Five series of measurements ... with the sample of gas of density 19.82 ... a previous determination with the same gas gave as its density 19.90. The mean of these two numbers was therefore taken as correct, viz., 19.86'; the five half-waves and their mean 18.08 mm; 'the number 1.644 is obtained'. Date Dec. 6 from the Addendum table p.239.",
-   "status": "1.644 and the date: checked (p.239 page image). The half-waves 19.59, 18.16 ... 18.03, 18.08 and the densities 19.82 / 19.90 / 19.86: TEXT-LAYER, UNVERIFIED"
+   "source": "p.229: tube of 2 mm bore, a glass rod sealed into one end as the vibrator, lycopodium powder at the nodes, temperature 'varied little from 17.5 deg'; air half-wave 19.60 in series I (3 observations) and 19.59 in series II (2 observations); the lab uses series I, which with argon 18.08 and density 19.86 gives back the printed 1.644 (19.59 would give 1.645). p.230: 'Five series of measurements ... with the sample of gas of density 19.82 ... a previous determination with the same gas gave as its density 19.90. The mean of these two numbers was therefore taken as correct, viz., 19.86'; the five half-waves and their mean 18.08 mm; 'the number 1.644 is obtained'. Date Dec. 6 from the Addendum table p.239.",
+   "status": "all values checked on the page image by the fact-checker 2026-12-16 (pp.229-230, 239). The paper is not consistent with itself here: the Addendum table on p.239 prints for 6 Dec the air half-wave 19.59 with density 19.92, which gives 1.650, while p.230 gives density 19.86 and the ratio 1.644."
   },
   "wide_tube": {
    "bore_mm": 8,
@@ -116,7 +117,7 @@ export default {
    "argon_density": 19.82,
    "gamma_printed": 1.61,
    "source": "pp.230-231: 'a tube of 8 millims. internal diameter. The mean of eleven readings with air, at 18 deg, gave a half-wave-length of 34.62 millims. With argon in the same tube, and at the same temperature, the half-wave-length was, as a mean of six concordant readings, 31.64 millims. The density of this sample of argon ... was 19.82; and there is some reason to suspect the presence of a trace of air'; p.231 'In the wide tube, Cp : Cv :: 1.61 : 1. Hence the conclusion must be accepted that the ratio of specific heats is practically 1.66 : 1.'",
-   "status": "34.62, 31.64, 19.82, 1.61, 1.66: checked (script-check of the film, page images pp.230-231). 8 mm, 18 deg, 11 and 6 readings: TEXT-LAYER"
+   "status": "all values checked on the page image by the fact-checker 2026-12-16 (pp.230-231)"
   },
   "wide_tube_1895_03_19": {
    "air_readings_mm": [
@@ -158,7 +159,7 @@ export default {
    "argon_density": 19.94,
    "gamma_printed": 1.659,
    "source": "Addendum pp.239-240 (Ramsay): further determinations in the wider tube; the row of 19 March: density 19.94, half-waves 34.23 (air) and 31.68 (argon), temperatures 11.20 and 11.49 deg, ratio 1.659; 'In the last experiment every precaution was taken. The half-wave-length in air is the mean of 11 readings, the highest of which was 34.67 and the lowest 34.00'; argon 'the mean is also that of 11 readings, of which the highest is 31.83, and the lowest 31.5'.",
-   "status": "1.659: checked (p.239 page image). Everything else in this row and both lists of readings: TEXT-LAYER, UNVERIFIED. Their means, highest and lowest agree with the printed ones (verify_lab.py)."
+   "status": "all values checked on the page image by the fact-checker 2026-12-16 (pp.239-240). The paper's own slip: its 11 air temperatures on p.240 average 11.10 deg, the table prints 11.20 (reading one 10.0 as 11.0 would give 11.195); the lab keeps the printed 11.20"
   },
   "addendum_ratios": {
    "values": {
@@ -242,7 +243,10 @@ export default {
   "rg_rayleigh": 3.13,
   "rg_FM_Balfour": 1.5,
   "rg_source": "p.547: 'I have calculated from the laws of double refraction the relative quantities of red and green light required by Mr F. M. Balfour and myself to match the same yellow light. If we call R and G the maximum brightnesses of the red and green light (as they would reach the eye if the Nicol were removed), and r, g the actual brightnesses (as modified by the analyser) necessary for the match, then for Mr Balfour r/g = 1.50 (R/G), while for myself r/g = 3.13 (R/G). In other words, Mr Balfour requires only half as much red as myself.'",
-  "rg_status": "3.13, 1.50, 'half as much red': checked (two-men page check, p.547 page image). The definition of r, g, R, G: TEXT-LAYER",
+  "rg_status": "3.13, 1.50, 'half as much red' and the definition of r, g, R, G: checked on the page image by the fact-checker 2026-12-16 (p.547)",
+  "rg_Hart_to_rayleigh": 2.6,
+  "hart_source": "p.547: Mr Hart 'requires much more red than I do ... in the ratio of about 2.6 : 1' (one of the two observers who differ the other way from Balfour).",
+  "hart_status": "the quote: checked on the page image by the fact-checker 2026-12-16. INFERRED: '2.6 : 1' is read as Hart's red against Rayleigh's, so Hart's r/g = 2.6 x 3.13 = 8.1 (R/G); read as Hart's own r/g it would be less red than Rayleigh, against 'more red'.",
   "circle": {
    "divisions": 100,
    "green_excluded": [
@@ -255,7 +259,7 @@ export default {
    ],
    "reading_spread": 0.3,
    "source": "p.546 (the double-refraction instrument): a rotating Nicol behind the eye-slit, 'whose position is read by a pointer on a divided circle ... The circle is divided into 100 parts, green being excluded at 0 and 50, and red at 25 and 75. Tenths of a division could be estimated pretty correctly ... the observations of even practised observers would vary two or three tenths.'",
-   "status": "TEXT-LAYER, UNVERIFIED"
+   "status": "checked on the page image by the fact-checker 2026-12-16 (p.546)"
   },
   "yellow": "p.545 (the first instrument): 'homogeneous yellow (about the line D)' against 'a mixture of full red and full green'. In the second instrument the comparison light comes through a lateral slit and a mirror covering the lower half of the field (p.546).",
   "survey": {
@@ -267,7 +271,7 @@ export default {
    "women": 7,
    "women_differ": 0,
    "source": "p.547: 'twenty-three male observers, principally students in the laboratory. Of these sixteen agree with myself ... The remaining seven include my three brothers-in-law, and two others, Mr J. J. Thomson and Mr Threlfall, whose vision in this respect agrees very nearly with theirs. The vision of the other two observers differs from mine in the opposite direction ... Among seven female observers ... there is not one whose vision differs sensibly from my own.'",
-   "status": "23, 16, 7, 7 women: checked (two-men page check). The split 5 + 2: TEXT-LAYER"
+   "status": "23, 16, 7, the split 5 + 2, 7 women: checked on the page image by the fact-checker 2026-12-16 (p.547)"
   },
   "model": "INFERRED, the paper prints no formula: the two oppositely polarised beams pass the Nicol as Malus's law gives, r = R cos^2(theta), g = G sin^2(theta), theta = 3.6 deg x the reading (100 divisions to a turn, green out at 0), so r/g = (R/G) cot^2(theta). Each observer sees a match where r/g equals his own number; within 0.3 division counts as a match (the spread of practised observers). The colours on the screen are DRAWN: a screen cannot show the line D, the mixture is held at the brightness of the yellow, and an observer's view is drawn by scaling r/g by 3.13 / (his number)."
  },

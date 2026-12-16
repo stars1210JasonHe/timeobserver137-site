@@ -85,8 +85,9 @@ of view is drawn for.
 |---|---|---|
 | Rayleigh 3.13, F. M. Balfour 1.50 (r/g in units of R/G) | **measured** (page image) | Rayleigh, "Experiments on Colour", *Nature* (1881); *Scientific Papers* vol. 1, art. 77, p. 547 |
 | 23 men: 16 agree, 7 differ; 7 women all agree | **measured** (page image) | same, pp. 545 and 547 |
-| of the 7: 5 like Balfour, 2 the other way | **measured**, TEXT-LAYER | same, p. 547 |
-| circle of 100 divisions; green out at 0 and 50, red at 25 and 75; observers differ by 2 or 3 tenths | **measured**, TEXT-LAYER | same, p. 546 |
+| of the 7: 5 like Balfour, 2 the other way | **measured**, page image | same, p. 547 |
+| Hart "requires much more red ... in the ratio of about 2.6 : 1" | **measured**, page image; read as Hart's red against Rayleigh's (r/g = 8.1) is **inferred** | same, p. 547 |
+| circle of 100 divisions; green out at 0 and 50, red at 25 and 75; observers differ by 2 or 3 tenths | **measured**, page image | same, p. 546 |
 | "Red ÷ green at the eye", match readings 8.19 and 10.90 | computed, **INFERRED** | Malus's law r = R cos²θ, g = G sin²θ, θ = 3.6° × reading; the paper says only "calculated from the laws of double refraction" |
 | "a match" | computed | within 0.3 division of the observer's reading |
 | colours in the field, the box | **drawn** | a screen cannot show the sodium line; the mixture is held at the yellow's brightness; an observer's view is r/g × 3.13 / his number |
@@ -98,17 +99,19 @@ whether argon is one atom (f = 3) or two (f = 5), and the temperature.
 
 | on the page | kind | value and source |
 |---|---|---|
-| half-waves: narrow tube (2 mm, 6 Dec 1894) air 19.59, argon 18.16 / 18.14 / 18.02 / 18.04 / 18.03, mean 18.08; wide tube (8 mm) air 34.62, argon 31.64 | **measured**, TEXT-LAYER | Rayleigh and Ramsay, *Phil. Trans.* A 186 (1895) pp. 229-231 |
-| 19 March 1895: 11 air readings (mean 34.23), 11 argon readings (mean 31.68), 11.20 and 11.49 °C, density 19.94, ratio 1.659 | **measured**; 1.659 page image, the rest TEXT-LAYER | same, Addendum pp. 239-240 |
+| half-waves: narrow tube (2 mm, 6 Dec 1894) air 19.60 (series I, 3 observations; series II, 2 observations: 19.59), argon 18.16 / 18.14 / 18.02 / 18.04 / 18.03, mean 18.08; wide tube (8 mm) air 34.62, argon 31.64 | **measured**, page image | Rayleigh and Ramsay, *Phil. Trans.* A 186 (1895) pp. 229-231 |
+| 19 March 1895: 11 air readings (mean 34.23), 11 argon readings (mean 31.68), 11.20 and 11.49 °C, density 19.94, ratio 1.659 | **measured**, page image | same, Addendum pp. 239-240 |
 | ratios 1.644 / 1.641 / 1.629 / 1.659, mean 1.643, 1.648 without the third | **measured** (page image) | same, p. 239 |
 | air's ratio 1.408 (mean of 1.4053, 1.4053, 1.4106, 1.41) | **source** | same, the values they quote |
-| air density 14.476 on the scale O = 16; 1.29327 g/L | **source**, TEXT-LAYER; that 14.476 is the value they used is **inferred** (it reproduces their ratios) | same, p. 205 |
+| air density 14.476 on the scale O = 16; 1.29327 g/L | **source**, page image; that 14.476 is the value they used is **inferred** (it reproduces their ratios) | same, p. 205 |
 | "Argon's ratio: from the measurement" | computed | their proportion: 1.408 × (λ_Ar / λ_air)² × d_Ar / d_air × (273 + t_air) / (273 + t_Ar) |
 | "model" ratio, speeds, half-waves, pitch | computed | ratio = 1 + 2/f; c² = ratio × p / ρ; the air reading fixes the pitch |
 | tubes, dust heaps, molecules | **drawn** | air and argon were measured one after the other in one tube; the bore is exaggerated; heaps at the model half-waves, gold marks at the measured argon ones |
 
-**Model and measurement differ a little.** Recomputed with these numbers the narrow tube gives 1.6454 against the printed 1.644 (the
-OCR'd air value 19.59 may be 19.60, which would give 1.6437); the wide tube 1.6102 against 1.61; 19 March 1.6596 against 1.659.
+**Model and measurement differ a little.** Recomputed with these numbers the narrow tube gives 1.6437 against the printed 1.644 (series I
+air 19.60; series II's 19.59 would give 1.6454); the wide tube 1.6102 against 1.61; 19 March 1.6596 against 1.659.
+The paper does not agree with itself in two places: the p.239 table prints 6 Dec with air 19.59 and density 19.92 (giving 1.650)
+against p.230's 19.86 and 1.644; and its 11 air temperatures on p.240 average 11.10 °C, not the printed 11.20. The lab keeps the printed values.
 
 ## Not made
 

@@ -116,18 +116,12 @@ export default {
   },
   "four_alpha_cal_total_printed": 123.1,
   "nat_U_alpha_per_s_per_g": {
-   "U238": 12346,
-   "U234": 12346,
-   "U235": 576
-  },
-  "nat_U_alpha_total_printed": 25268,
-  "nat_U_appendix_note": "The appendix (A.4) took the IAEA abundances as mass fractions; they are atom fractions. Per gram of natural uranium (mean atomic mass 238.0289) the lab uses atoms: U-238 12347, U-234 12347 (in equilibrium), U-235 569, total 25263 per second (fact-check 2026-12-16 found 576 -> 569). The total moves by 0.02 %; the printed appendix values are kept here because verify_lab.py reproduces them as a record.",
-  "nat_U_alpha_lab": {
    "U238": 12347,
    "U234": 12347,
-   "U235": 569,
-   "total": 25263
+   "U235": 569
   },
+  "nat_U_alpha_total_printed": 25263,
+  "nat_U_appendix_note": "Appendix A.4 as corrected on 2026-12-16: the IAEA abundances are atom fractions, so per gram of natural uranium (mean atomic mass 238.0289) U-238 12347, U-234 12347 (in equilibrium), U-235 569, total 25263 per second. The first printing took them as mass fractions (12346, 12346, 576, 25268); verify_lab.py keeps that as a control that must fail.",
   "cal_per_MeV_per_g_h_printed": 5.042,
   "Ra_activity_per_g_printed": 36580000000.0,
   "Ra_over_natU_printed": 1448000.0,
