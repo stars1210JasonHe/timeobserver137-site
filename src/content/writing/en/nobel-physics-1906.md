@@ -15,6 +15,14 @@ excerpt: "On the evening of April 30, 1897, in London, Thomson said there was so
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/tD1F5holZNQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Smaller Than an Atom: How J. J. Thomson Found the Electron | Nobel Physics 1906"></iframe>
 
+**Try it yourself**: four devices below, each starts when you click it. Thomson's tube with electric and magnetic fields together; how X-rays make a gas conduct; counting drops in a cloud to weigh the charge of one ion; and his first method of 1897, getting m/e from a cup of charge and a little heat.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cross&lang=en" title="Thomson's tube: an electric and a magnetic push" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=conduct&lang=en" title="X-rays make a gas conduct: the current saturates" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cloud&lang=en" title="Counting the drops in a cloud: the charge of one ion" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cup&lang=en" title="A cup of charge, a little heat, one arc: m/e" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

@@ -15,6 +15,14 @@ excerpt: "1897 年 4 月 30 日晚上，伦敦，汤姆孙说有一种东西比�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/tD1F5holZNQ?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Smaller Than an Atom: How J. J. Thomson Found the Electron | Nobel Physics 1906"></iframe>
 
+**动手玩**：下面四个装置，点一下才开始。在汤姆孙的管子里同时加电场和磁场，看 X 射线怎么让气体导电，在云室里数水滴量出一个离子的电荷，最后用他 1897 年的第一种办法，从一杯电和一点热算出 m/e。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cross&lang=zh" title="汤姆孙的管子：电场和磁场一起推" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=conduct&lang=zh" title="X 射线让气体导电：电流会饱和" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cloud&lang=zh" title="数云里的水滴：量一个离子的电荷" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1906/index.html?d=cup&lang=zh" title="一杯电，一点热，一段弧：算出 m/e" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
