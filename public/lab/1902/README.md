@@ -39,7 +39,7 @@ Not made: portraits, maps, document pages and the clip borrowed from 1917 - noth
 | "Zeeman cooling" and the slower's sketch | **principle only**, no number used | Phillips, Nobel lecture 1997, pp. 204-205, Fig. 4 |
 | e/m, μ<sub>B</sub>, μ<sub>B</sub>/h = 13.996 GHz/T, gₛ = 2.00232, h, c | **modern value** | CODATA 2022 |
 | wavelengths, level energies, transition rates of Na D1, D2 and the Cd lines | **modern value** | NIST Atomic Spectra Database |
-| sodium atomic weight 22.98976928, u = 1.66053906892e-27 kg | **modern value, UNVERIFIED** | typed from the IUPAC / CODATA tables, not from a checked document of this episode |
+| sodium atomic weight 22.98976928, u = 1.66053906892e-27 kg | **modern value, checked** | CIAAW atomic weight and CODATA 2022 u; checked against both by the fact-checker on 2026-12-16 |
 | one normal step eB/4πm: 0.0162 nm at D2 and 1 T; 1/37 of the D spacing | computed | (μ<sub>B</sub>/h) B, Δλ = λ²Δν/c; agrees with the episode's printed values |
 | components and their strengths in each direction (Na D2 6, D1 4, Cd 480 6, Cd 643.8 3) | computed, **today's theory** | Landé g, Δm = 0, ±1, strengths = Wigner 3j²; from the side the circles count half |
 | "lines this spectroscope shows", "line width, on ÷ off" | computed, **model** | each component a Gaussian of full width λ/R; maxima of the sum counted (a dip of 5 % separates two) |

@@ -15,10 +15,14 @@ excerpt: "In 1892, a British lord was weighing nitrogen, and the nitrogen made b
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/qdrQHIBuW6c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1904: Lord Rayleigh and argon"></iframe>
 
-**Try it yourself**: the globe of nitrogen Rayleigh weighed. Change where the nitrogen comes from and how it was made, set the temperature and pressure, pass it over hot magnesium, and watch the readings. Click to start.
+**Try it yourself**: five devices below, each starts when you click it. Weigh a globe of nitrogen; see why nitrogen made from ammonia is lighter; why the sky is blue; how Rayleigh matched yellow with red and green in 1881; and the same note in air and in argon.
 
-<style>.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
 <div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=en" title="Rayleigh's two nitrogens: weighing a globe of gas" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=furnace&lang=en" title="The ammonia method: one part in a thousand made five" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=sky&lang=en" title="Why the sky is blue and the setting sun red" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=match&lang=en" title="Rayleigh's colour match: red plus green against yellow" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=kundt&lang=en" title="The same note in air and in argon" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
 
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >

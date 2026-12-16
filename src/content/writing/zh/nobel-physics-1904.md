@@ -15,10 +15,14 @@ excerpt: "1892 年，一位英国勋爵称氮气，两种办法制出的氮差�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/qdrQHIBuW6c?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1904: Lord Rayleigh and argon"></iframe>
 
-**动手玩**：瑞利称的就是这样一球氮。换氮的来源和制法，改温度和压强，再让它通过炽热的镁，看读数怎么变。点一下才开始。
+**动手玩**：下面五个装置，点一下才开始。先称一球氮，再看用氨做的氮为什么更轻，接着是天为什么是蓝的、瑞利 1881 年怎么用红和绿配出黄，最后听同一个音在空气和氩里有什么不同。
 
-<style>.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
 <div class="lab-embed"><iframe src="/lab/1904/index.html?d=globe&lang=zh" title="瑞利的两种氮：一球气体称出氩" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=furnace&lang=zh" title="氨法：把千分之一放大成千分之五" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=sky&lang=zh" title="天为什么是蓝的，落日为什么是红的" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=match&lang=zh" title="瑞利的配色：红加绿，配一个黄" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1904/index.html?d=kundt&lang=zh" title="同一个音，在空气和氩里" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
 
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >

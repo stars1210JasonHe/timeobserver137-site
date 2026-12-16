@@ -15,7 +15,7 @@ export default {
   "atomic_weight": 22.98976928,
   "u_kg": 1.66053906892e-27,
   "source": "IUPAC standard atomic weight of sodium (a single isotope, so it is the mass of 23Na); atomic mass constant u, CODATA 2022.",
-  "status": "UNVERIFIED",
+  "status": "checked (fact-check 2026-12-16): 22.98976928 against CIAAW, u against CODATA 2022",
   "status_note": "modern constants typed from the standard tables, not taken from a checked document of this episode"
  },
  "lines": {
