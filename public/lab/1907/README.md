@@ -25,8 +25,8 @@ Model: **computed** from **measured** wavelengths. Bands passed = 2 × travel ÷
 |---|---|---|
 | one metre = 1,553,163.5 red waves; 1,966,249.7 green; 2,083,372.1 blue (air, 15 °C, 760 mm) | **measured** | *Comptes rendus de la 2e Conférence générale des poids et mesures* (1895), p. 27, Michelson and Benoît at Breteuil 1892–93. Red: checked. Green and blue: checked (same page) |
 | three determinations differed by at most 1.6 wavelengths, "about 1 micron on the metre" | **measured** | same, p. 27, checked |
-| wavelengths 643.847 / 508.582 / 479.991 nm | computed | reciprocals of the counts; the printed 0,64384722 / 0,50858240 / 0,47999107 µ (TEXT, PDF text layer) agree to the last digit |
-| yellow 550 nm | computed | Michelson and Morley, *Am. J. Sci.* (3) 34 (1887), p. 341: "about eleven meters, or 2×10⁷ wave-lengths of yellow light" (TEXT; the 0.4 fringe on the same page checked) |
+| wavelengths 643.847 / 508.582 / 479.991 nm | computed | reciprocals of the counts; the printed 0,64384722 / 0,50858240 / 0,47999107 µ (checked, page image p. 27) agree to the last digit |
+| yellow 550 nm | computed | Michelson and Morley, *Am. J. Sci.* (3) 34 (1887), p. 341: "about eleven meters, or 2×10⁷ wave-lengths of yellow light" (checked) |
 | bands passed, bands per mm (3,106.3 for red) | computed | 2 × travel × count per metre |
 | mirror travel, tilt of the bands, colours, white-light fringes | **drawn** | 1 µm drawn as about a ninth of the arm; one mirror drawn slightly tilted so the bands are straight; the central white-light band drawn bright (in a real instrument it can be dark) |
 
@@ -60,8 +60,8 @@ Model: **computed** with today's speed of light; his table rows shown beside it 
 
 | on the page | kind | value and source |
 |---|---|---|
-| mirrors 1986.23 ft apart (mean of five tapings 1985.082 ft, + 0.70 + 0.33 + 0.12 ft) | **measured** | Michelson, "Experimental Determination of the Velocity of Light", *Astronomical Papers of the American Ephemeris* 1 (1880), pp. 109–145. TEXT (Project Gutenberg #11753) |
-| table rows (date, n, r, displacement d × T × sec α) | **measured** | same, table of the 100 observations, five rows used. TEXT. One more row (July 2, n = 96.48) is flagged and not used: image 50.16 − slit 0.400 = 49.76, printed 47.96 |
+| mirrors 1986.23 ft apart (mean of five tapings 1985.082 ft, + 0.70 + 0.33 + 0.12 ft) | **measured** | Michelson, "Experimental Determination of the Velocity of Light", *Astronomical Papers of the American Ephemeris* 1 (1880), pp. 109–145. Checked (page images p. 128, pp. 132–133) |
+| table rows (date, n, r, displacement d × T × sec α) | **measured** | same, table of the 100 observations, six rows used, checked (pp. 137–138). The July 2 rows take log sec α = .00005 (p. 133: tan α = 0.015 in the last twelve observations). Row July 2, n = 96.48: the book prints d = 47.96, a misprint; image 50.16 − slit 0.400 = 49.76, and only 49.76 gives back his V 299,810 (47.96 gives 311,037), so the page uses 49.76 |
 | 299,944 ± 51 km/s in vacuum; final 299,940 km/s | **measured** | same, p. 141, checked |
 | "deflection exceeded 133 millimeters, about 200 times Foucault's" | **measured** | Michelson, *Am. J. Sci.* (3) 18 (1879), p. 392, checked |
 | round trip 4.039 µs, mirror turns 0.3742°, light turned 0.7485°, displacement 132.8 mm (257.39 turns/s, 33.345 ft) | computed | t = 2 × 605.4 m ÷ c (today's c, air 0.03 % slower left out); θ = 360° n t; d′ = r tan 2θ. His row: 132.7 mm |
@@ -73,19 +73,20 @@ The 1887 interferometer on its stone slab, floating on mercury. The reader turns
 the 1881 arm, the noon or evening readings, and can shrink the arm along the wind.
 
 Controls: ether-wind speed 0–30 km/s; turn 0–360°; arm 1887 (11 m) or 1881 (a tenth); noon or evening readings; FitzGerald–Lorentz shrink.
-Readouts: expected shift at this angle; their reading here; maximum at a quarter turn (0.401 band = 20 × their upper limit of
+Readouts: expected shift at this angle; their reading here; maximum at a quarter turn (0.395 band at the Earth's 29.78 km/s, about 20 × their upper limit of
 0.02 band); difference of the two round-trip times; their conclusion (under 0.02 band, so the wind is under 6.7 km/s).
 
 Model: **computed** (ether at rest, exact round-trip times) against **measured** readings.
 
 | on the page | kind | value and source |
 |---|---|---|
-| arm about 11 m = 2×10⁷ yellow waves; v²/c² = 10⁻⁸; 0.4 fringe expected | **measured** | Michelson and Morley, *Am. J. Sci.* (3) 34 (1887), p. 341. 0.4: checked; 11 m and 2×10⁷: TEXT |
+| arm about 11 m = 2×10⁷ yellow waves; v²/c² = 10⁻⁸; 0.4 fringe expected | **measured** | Michelson and Morley, *Am. J. Sci.* (3) 34 (1887), p. 341, checked |
 | "certainly less than the twentieth part … probably less than the fortieth"; velocity "less than one sixth … certainly less than one-fourth" | **measured** | same, p. 341, checked |
-| stone 1.5 m square, 0.3 m thick; path ten times that of 1881 | **measured** | same, p. 337, checked. Float sizes, sixteen marks, one turn in six minutes: TEXT |
-| noon and evening tables; one division = 0.02 wavelength | **measured** | same, pp. 339–340, TEXT (Wikisource). The printed means and "Final mean" rows agree with the day rows (verify_lab.py) |
+| stone 1.5 m square, 0.3 m thick; path ten times that of 1881 | **measured** | same, pp. 337 and 339, checked (float sizes, sixteen marks, one turn in six minutes too) |
+| noon and evening tables; one division = 0.02 wavelength | **measured** | same, pp. 339–340, checked cell by cell. The printed means and "Final mean" rows agree with the day rows (verify_lab.py) |
 | their reading at this angle | computed from measured | each "Final mean" minus the straight line through its first and last value (half a turn apart); peak to peak 0.030 band (noon), 0.019 (evening) |
-| expected shift, time difference | computed | exact round trip t = 2√(x²v² + (c² − v²)L²)/(c² − v²); 0.4006 band at a quarter turn, 3.67×10⁻¹⁶ s |
+| expected shift, time difference | computed | exact round trip t = 2√(x²v² + (c² − v²)L²)/(c² − v²); with the Earth's 29.78 km/s (the default wind) 0.395 band at a quarter turn and 3.62×10⁻¹⁶ s; at 30 km/s 0.4006 and 3.67×10⁻¹⁶ s; the paper rounds to 0.4 |
+| Fig. 6: the dotted curve is one-eighth of the theoretical displacement | **measured** | same, p. 341, checked. The page draws the expected curve at full size |
 | Earth's orbital speed 29.78 km/s | **modern value** | 2π AU ÷ sidereal year |
 | shrink | computed | arm along the wind × √(1 − v²/c²): every round trip then equal, nothing moves |
 | 1881 arm | computed | a tenth of 11 m, from "about ten times" (p. 337) |
@@ -100,18 +101,18 @@ Controls: separation 0–240 in; angular width 0.01–0.10″; test star (0.005�
 Readouts: band contrast; separation where this star's bands vanish; the 1920 result; distance at which a 2.5 cm coin looks this wide;
 the star's diameter at the paper's distance.
 
-Model: **computed** (uniform disc) with one UNVERIFIED wavelength; the result is **measured**.
+Model: **computed** (uniform disc) with the paper's own wavelength and factor; the result is **measured**.
 
 | on the page | kind | value and source |
 |---|---|---|
-| 13 Dec 1920, no fringes at 121 in; 0.047″ within 10 %; 240×10⁶ miles; "slightly less than the orbit of Mars" | **measured** | Michelson and Pease, *Astrophys. J.* 53 (1921), pp. 249 and 259. TEXT (ADS text layer) |
+| 13 Dec 1920, no fringes at 121 in; 0.047″ within 10 %; 240×10⁶ miles; "slightly less than the orbit of Mars" | **measured** | Michelson and Pease, *Astrophys. J.* 53 (1921), pp. 249 and 259, checked |
 | contrast \|2J₁(x)/x\|, x = πBθ/λ, first zero 3.8317 | computed | uniform disc; vanishing separation B = 1.2197 λ/θ; 0.0471″ at 121 in with λ = 575 nm |
-| λ = 575 nm | **UNVERIFIED** | recalled, not read in a checked document |
-| distance about 55 pc | computed | from the paper's own two numbers: 240×10⁶ miles ÷ 0.047″ |
+| λ = 575 nm; α = 1.22 λ/b | **measured** | same, p. 259: "effective wave-length … λ 5750", checked |
+| distance 55.6 pc | **measured** | the paper's parallax 0.018″, checked; its own 240×10⁶ miles ÷ 0.047″ gives 54.9 pc |
 | Mars' orbit 283 million miles across | **modern value**, UNVERIFIED | 2 × 1.5237 AU |
 | coin 110 km | computed | 2.5 cm ÷ 0.047″ in radians |
-| beam 20 ft | **UNVERIFIED** | sets the slider's end and the drawing only |
-| beam, mirrors, telescope, star, band spacing, shimmer | **drawn** | the band spacing in the eyepiece is a sketch; limb darkening left out |
+| beam 20 ft; outer mirrors no closer than 45 in | **measured** | same, p. 259, checked: the slider runs from 45 in to 240 in |
+| beam, mirrors, telescope, star, band spacing, shimmer | **drawn** | the band spacing in the eyepiece is a sketch; limb darkening left out (p. 259: allowing for it, the diameter about 17 % larger) |
 
 ## Not made
 
@@ -137,11 +138,19 @@ wavelength of travel; the flagged table row; a light path not doubled; a one-way
 inches; the Earth's orbit for Mars'; d L/λ for λL/d.
 Last line: `RESULT ALL PASS (0 failures)`.
 
-## UNVERIFIED (for the fact-checker)
+## Checked on page images (fact-check 2026-12-16)
 
-- λ = 575 nm for Betelgeuse and the paper's use of the uniform-disc factor 1.22 (recalled).
-- The 20-ft beam; Mars' mean distance 1.5237 AU.
-- TEXT level only: the 1887 tables (pp. 339–340), one division = 0.02 wavelength, "about eleven meters", 2×10⁷, float sizes, sixteen
-  marks, six minutes; every 1880 number except p. 141 (tape list, 1986.23 ft, the table rows, the formulas); the printed cadmium
-  wavelengths; the ApJ 53 numbers (0.047″, 121 in, 240×10⁶ miles, Mars).
-- One 1880 table row (July 2, 96.48 turns/s) does not add up as transcribed; not used.
+- 1887: p. 337 the stone; p. 339 floats, sixteen marks, six minutes; pp. 339–340 both tables cell by cell, 0.02, 40–60, 50;
+  p. 341 eleven meters, 2×10⁷, 10⁻⁸, Fig. 6 one-eighth.
+- 1880: p. 128 the five tapings, 1985.082, + .70 + .33 + .12, 1986.23; pp. 132–133 formulas (1) (2), D = 3972.46, .00008, and
+  tan α = 0.015 for the last twelve; p. 137 the June 20 rows; p. 138 the July 2 rows; p. 141.
+- CGPM 1895 p. 27: the three counts and the three printed wavelengths.
+- ApJ 53 (1921): p. 249 121 in, 0″.047, 240×10⁶ miles; p. 259 λ 5750, α = 1.22 λ/b, the 20-foot beam, 45 in, 17 %; the parallax 0″.018.
+
+## Print error in a source
+
+- 1880, p. 138, July 2, n = 96.48: d printed 47.96 for 49.76 (image 50.16 − slit 0.400). His V 299,810 follows from 49.76.
+
+## Still UNVERIFIED
+
+- Mars' mean distance 1.5237 AU (a modern value, used only for "slightly less than the orbit of Mars").

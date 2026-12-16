@@ -38,7 +38,7 @@ export default {
     <g stroke="#cfd8e2" stroke-width="2" opacity="0.6"><line x1="20" y1="40" x2="80" y2="40"/><line x1="40" y1="60" x2="110" y2="60"/><line x1="10" y1="80" x2="60" y2="80"/></g>
     <rect x="250" y="20" width="120" height="50" fill="#0c0d10" stroke="#c9a44c"/><g stroke="#ffd27a" stroke-width="6" opacity="0.8"><line x1="275" y1="24" x2="275" y2="66"/><line x1="300" y1="24" x2="300" y2="66"/><line x1="325" y1="24" x2="325" y2="66"/><line x1="350" y1="24" x2="350" y2="66"/></g></svg>`,
   controls: [
-    { type: "slider", id: "v", label: { zh: "以太风的速度", en: "Speed of the ether wind" }, min: 0, max: 30, step: 0.5, value: 30,
+    { type: "slider", id: "v", label: { zh: "以太风的速度", en: "Speed of the ether wind" }, min: 0, max: 30, step: 0.01, value: +(V_ORB / 1000).toFixed(2),
       fmt: (v) => v.toFixed(1) + zh(" 千米/秒", " km/s") },
     { type: "slider", id: "turn", label: { zh: "石板转过的角度", en: "How far the slab has turned" }, min: 0, max: 360, step: 1, value: 0, fmt: (v) => v + "°" },
     { type: "seg", id: "arm", label: { zh: "臂长", en: "Arm length" }, value: "1887",

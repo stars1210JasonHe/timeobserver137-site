@@ -15,6 +15,15 @@ excerpt: "1901 年 12 月，纽芬兰，马可尼在耳机里听到三个短点�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/Ejed7wKKdYM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Three Dots Across the Atlantic? Marconi, Braun and Wireless Telegraphy | Nobel Physics 1909"></iframe>
 
+**动手玩**：下面五个装置，点一下才开始。先看马可尼的杆子越高能传多远，再算地球的弯要两头的天线多高，接着看火花怎么吃掉电波、布劳恩把火花移出天线的闭合电路，最后是 1902 年斯特拉斯堡那台线圈拉开反而更响的接收机。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=pole&lang=zh" title="马可尼的杆子：越高越远" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=curve&lang=zh" title="地球的弯：怀特岛到利泽德的 299 公里" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=spark&lang=zh" title="火花吃掉了波：打一下火，响几下" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=braun&lang=zh" title="布劳恩的闭合电路：火花不在天线上" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=receiver&lang=zh" title="斯特拉斯堡 1902：线圈拉开，反而更响" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

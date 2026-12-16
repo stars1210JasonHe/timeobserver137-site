@@ -8,7 +8,7 @@ import { COL, zh, mesh, std, brassMat, darkMat, silverMat, beamMat, glow, rod, p
 
 const B = P.betelgeuse_1921, K = P.constants;
 const LAM = B.lambda_eff_nm * 1e-9, X0 = B.uniform_disc_first_zero_x, IN = K.inch_m, ASR = K.arcsec_per_rad;
-const DIST = B.diameter_miles * K.mile_m / (B.theta_arcsec / ASR);   // the distance the paper's own two numbers imply (55 pc)
+const DIST = K.au_m / Math.tan(B.parallax_arcsec / ASR);   // the paper's parallax 0.018'' = 55.6 pc
 const MARS = 2 * B.mars_orbit_semimajor_au * K.au_m;
 const TEST = 0.005;                                                   // a small test star, arc seconds (chosen)
 function J1(x) { let s = 0, term = x / 2; for (let k = 0; Math.abs(term) > 1e-17 && k < 200;) { s += term; k++; term *= -((x / 2) ** 2) / (k * (k + 1)); } return s; }
@@ -25,7 +25,7 @@ export default {
     <g stroke="#ffd27a" stroke-width="2"><line x1="90" y1="40" x2="90" y2="94"/><line x1="310" y1="40" x2="310" y2="94"/><line x1="90" y1="94" x2="186" y2="94"/><line x1="310" y1="94" x2="214" y2="94"/><line x1="186" y1="94" x2="186" y2="150"/><line x1="214" y1="94" x2="214" y2="150"/></g>
     <rect x="84" y="86" width="12" height="12" fill="#dfe6ec" stroke="none"/><rect x="304" y="86" width="12" height="12" fill="#dfe6ec" stroke="none"/></svg>`,
   controls: [
-    { type: "slider", id: "sep", label: { zh: "两面外侧镜子的间距（英寸）", en: "Separation of the two outer mirrors (inches)" }, min: 0, max: 12 * B.beam_ft, step: 1, value: 80,
+    { type: "slider", id: "sep", label: { zh: "两面外侧镜子的间距（英寸）", en: "Separation of the two outer mirrors (inches)" }, min: B.min_separation_in, max: 12 * B.beam_ft, step: 1, value: 80,
       fmt: (v) => v + zh(" 英寸（", " in (") + (v * IN).toFixed(2) + zh(" 米）", " m)") },
     { type: "slider", id: "ang", label: { zh: "星在天上看起来的宽度（角秒）", en: "How wide the star looks (arc seconds)" }, min: 0.01, max: 0.1, step: 0.001, value: B.theta_arcsec,
       fmt: (v) => v.toFixed(3) + "″" },
@@ -37,7 +37,7 @@ export default {
     { id: "zero", label: { zh: "这颗星的条纹在这个间距消失", en: "This star's bands vanish at a separation of" } },
     { id: "meas", label: { zh: "1920 年 12 月 13 日，参宿四", en: "13 December 1920, Betelgeuse" } },
     { id: "coin", label: { zh: "一枚 2.5 厘米的硬币要放多远才这么宽", en: "A 2.5 cm coin looks this wide from" } },
-    { id: "size", label: { zh: "按 1921 年的距离（约 55 秒差距），它的直径", en: "Its diameter at the 1921 distance (about 55 parsecs)" } },
+    { id: "size", label: { zh: "按论文的视差 0.018″（55.6 秒差距），它的直径", en: "Its diameter at the paper's parallax 0.018″ (55.6 parsecs)" } },
   ],
   read(s) {
     const a = angle(s), th = a / ASR, Bz = X0 / Math.PI * LAM / th / IN;
@@ -50,8 +50,8 @@ export default {
     };
   },
   foot: {
-    zh: "实测：迈克尔逊和皮斯，《天体物理杂志》第 53 卷（1921）第 249–259 页：1920 年 12 月 13 日，视宁度很好，两束光相距 121 英寸时找不到条纹，在别的星上检查过，装置没有问题。由此角直径 0.047″，误差 10 % 以内。直径约 2.4 亿英里，比火星轨道略小。计算：均匀亮的圆盘，条纹对比 = |2J₁(x)/x|，x = π × 间距 × 角宽 ÷ 波长，第一次为零在 x = 3.8317。波长取 575 纳米（未核）。距离不另取，用论文自己的两个数 2.4 亿英里 ÷ 0.047″ 反推，约 55 秒差距。火星轨道直径 2 × 1.5237 天文单位（今天的值）。没有计入星面边缘较暗。画出来的：梁和镜子，望远镜和星。目镜里条纹的间距由内侧镜子决定，是示意，条纹的轻微抖动表示大气。",
-    en: "Measured: Michelson and Pease, Astrophysical Journal 53 (1921) pp. 249–259: on 13 December 1920, with very good seeing, no fringes could be found with the beams 121 inches apart, although tests on other stars showed the instrument in perfect adjustment; hence an angular diameter of 0.047″ within 10 %; a diameter of about 240 million miles, slightly less than the orbit of Mars. Computed: a uniformly bright disc gives band contrast |2J₁(x)/x|, x = π × separation × angular width ÷ wavelength, first zero at x = 3.8317; wavelength 575 nm (unverified); the distance is not taken from elsewhere but from the paper's own two numbers, 240 million miles ÷ 0.047″ ≈ 55 parsecs; Mars' orbit 2 × 1.5237 AU across (today's value). A star's darker edge is left out. Drawn: the beam, mirrors, telescope and star; the band spacing in the eyepiece is set by the inner mirrors and is a sketch; the slight shimmer of the bands stands for the air.",
+    zh: "实测：迈克尔逊和皮斯，《天体物理杂志》第 53 卷（1921）第 249–259 页：1920 年 12 月 13 日，视宁度很好，两束光相距 121 英寸时找不到条纹，在别的星上检查过，装置没有问题。由此角直径 0.047″，误差 10 % 以内。直径约 2.4 亿英里，比火星轨道略小。计算：均匀亮的圆盘，条纹对比 = |2J₁(x)/x|，x = π × 间距 × 角宽 ÷ 波长，第一次为零在 x = 3.8317。波长 575 纳米和系数 1.22（α = 1.22 λ/b）都是论文第 259 页的原文。距离用论文给的视差 0.018″，即 55.6 秒差距。外侧镜子最近只能相距 45 英寸（第 259 页）。火星轨道直径 2 × 1.5237 天文单位（今天的值）。没有计入星面边缘较暗，论文第 259 页说，算上它直径还要大约 17 %。画出来的：梁和镜子，望远镜和星。目镜里条纹的间距由内侧镜子决定，是示意，条纹的轻微抖动表示大气。",
+    en: "Measured: Michelson and Pease, Astrophysical Journal 53 (1921) pp. 249–259: on 13 December 1920, with very good seeing, no fringes could be found with the beams 121 inches apart, although tests on other stars showed the instrument in perfect adjustment; hence an angular diameter of 0.047″ within 10 %; a diameter of about 240 million miles, slightly less than the orbit of Mars. Computed: a uniformly bright disc gives band contrast |2J₁(x)/x|, x = π × separation × angular width ÷ wavelength, first zero at x = 3.8317; the wavelength 575 nm and the factor 1.22 (α = 1.22 λ/b) are the paper's own, p. 259; the distance is the paper's parallax 0.018″, 55.6 parsecs; the outer mirrors could come no closer than 45 inches (p. 259); Mars' orbit 2 × 1.5237 AU across (today's value). A star's darker edge is left out; p. 259 says allowing for it makes the diameter about 17 % larger. Drawn: the beam, mirrors, telescope and star; the band spacing in the eyepiece is set by the inner mirrors and is a sketch; the slight shimmer of the bands stands for the air.",
   },
 
   create(ctx) {

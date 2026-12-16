@@ -15,6 +15,13 @@ excerpt: "1873 年 6 月的一个星期六下午，莱顿，一个曾经不能�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/GoMS4swV4jI?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Not Exact, Yet Right: Van der Waals and the Equation of State | Nobel Physics 1910"></iframe>
 
+**动手玩**：下面三个装置，点一下才开始。先在一箱分子里分别打开范德瓦耳斯的两处修正，再看安德鲁斯的管子里二氧化碳怎么从气体变成液体，最后让气体穿过小孔，看节流怎么降温，一直到杜瓦造出液氢。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1910/index.html?d=box&lang=zh" title="一箱飞着的分子：理想气体和范德瓦耳斯的两处修正" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1910/index.html?d=andrews&lang=zh" title="安德鲁斯的压缩管：二氧化碳从气体到液体" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1910/index.html?d=throttle&lang=zh" title="穿过小孔：节流、反转温度和杜瓦的液氢" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

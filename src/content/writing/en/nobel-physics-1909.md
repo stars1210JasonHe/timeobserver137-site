@@ -15,6 +15,15 @@ excerpt: "In December 1901, in Newfoundland, Marconi heard three short dots in h
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/Ejed7wKKdYM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Three Dots Across the Atlantic? Marconi, Braun and Wireless Telegraphy | Nobel Physics 1909"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. How far Marconi's pole reaches as it gets taller; how high the masts must be to see over the curve of the Earth; how a spark eats the wave; Braun's closed circuit that moves the spark off the antenna; and the Strasbourg receiver of 1902, louder when its coils are pulled apart.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=pole&lang=en" title="Marconi's poles: the higher, the farther" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=curve&lang=en" title="The Earth's curve: 299 km from the Isle of Wight to the Lizard" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=spark&lang=en" title="The spark eats the wave: one spark, a few swings" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=braun&lang=en" title="Braun's closed circuit: the spark leaves the antenna" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1909/index.html?d=receiver&lang=en" title="Strasbourg 1902: pull the coils apart, and it reads more" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

@@ -23,7 +23,8 @@ export default {
   "beta2": 1e-08,
   "expected_fringe": 0.4,
   "arm_source": "p.341: 'this displacement should be 2D v^2/V^2 = 2D x 10^-8. The distance D was about eleven meters, or 2x10^7 wave-lengths of yellow light; hence the displacement to be expected was 0.4 fringe.' So the paper's yellow light is 11 m / 2x10^7 = 550 nm.",
-  "arm_status": "0.4 fringe: checked (page image p.341). 'about eleven meters', 2x10^7, 10^-8: TEXT (Wikisource transcription, proofread), the same as the film and the published post, which were fact-checked",
+  "arm_status": "checked (page image p.341, fact-check 2026-12-16): 0.4 fringe, 'about eleven meters', 2x10^7, 10^-8",
+  "fig6_note": "p.341 Fig. 6: the dotted curve is one-eighth of the theoretical displacement (checked, page image, fact-check 2026-12-16). The lab draws the expected curve at full size.",
   "limit_fraction_certain": 20,
   "limit_fraction_probable": 40,
   "velocity_fraction_certain": 4,
@@ -42,15 +43,15 @@ export default {
    "turn_minutes": 6,
    "marks": 16,
    "source": "p.337: 'The stone a is about 1.5 meter square and 0.3 meter thick. It rests on an annular wooden float bb, 1.5 meter outside diameter, 0.7 meter inside diameter, and 0.25 meter thick. The float rests on mercury contained in the cast-iron trough cc'. p.339: 'Around the cast-iron trough were sixteen equidistant marks. The apparatus was revolved very slowly (one turn in six minutes)'.",
-   "status": "1.5 m and 0.3 m: checked (page image p.337). Float sizes, sixteen marks, six minutes: TEXT (Wikisource)"
+   "status": "checked (page images p.337 and p.339, fact-check 2026-12-16): 1.5 m, 0.3 m, float sizes, sixteen marks, six minutes"
   },
   "division_wavelength": 0.02,
   "fringe_width_divisions": 50,
   "division_source": "pp.339-340: 'The readings are divisions of the screw-heads. The width of the fringes varied from 40 to 60 divisions, the mean value being near 50, so that one division means 0.02 wave-length.'",
-  "division_status": "TEXT (Wikisource). 0.02 also in the film and the published post (fact-checked)",
+  "division_status": "checked (page images pp.339-340, fact-check 2026-12-16): 0.02, 40-60 and 50",
   "readings": {
    "source": "pp.339-340, the two tables 'Noon Observations' and 'P. M. Observations': screw-head divisions at the sixteen marks (columns 16, 1, 2, ..., 16), each 'the mean of the six readings' of one day; the row 'Mean' (of the three days), 'Mean in w. l.' (x 0.02) and 'Final mean' (the first half of the turn averaged with the second half, nine values for marks 16, 1, ..., 8).",
-   "status": "TEXT (Wikisource transcription, proofread twice). The printed means agree with the day rows (verify_lab.py); page images not read for this lab: UNVERIFIED",
+   "status": "checked cell by cell against the page image p.340 (fact-check 2026-12-16). The printed means agree with the day rows (verify_lab.py)",
    "columns": [
     "16",
     "1",
@@ -314,7 +315,7 @@ export default {
   "T_C": 15.0,
   "p_mmHg": 760,
   "footnote": "p.27 note (1): 15.0 deg on the hard-glass mercury thermometer is 14.93 deg on the normal (hydrogen) scale; reducing to 15.0 deg normal would change the numbers by 0.2 to 0.3 wave-length.",
-  "status": "red 1553163,5, the 1.6 wave-lengths and 'about 1 micron': checked (page image p.27). Green and blue counts: checked (read on the same page in the film's source check). The three printed wavelengths: TEXT (the PDF's text layer), and each is the reciprocal of its count to the last printed digit (verify_lab.py)",
+  "status": "red 1553163,5, the 1.6 wave-lengths and 'about 1 micron': checked (page image p.27). Green and blue counts: checked (read on the same page in the film's source check). The three printed wavelengths 0,64384722 / 0,50858240 / 0,47999107: checked (page image, fact-check 2026-12-16), and each is the reciprocal of its count to the last printed digit (verify_lab.py)",
   "simple_source": "A. A. Michelson, Comptes rendus 116 (1893) p.791: the red line of cadmium '(lambda = 0,6439) est presque ideallement simple'.",
   "simple_status": "checked (page image p.791)"
  },
@@ -342,13 +343,15 @@ export default {
   "distance_printed_ft": 1986.23,
   "twice_distance_printed_ft": 3972.46,
   "distance_source": "section 'Measurement of the Distance between the Mirrors': five measurements between the caps of the piers, 'Mean = 1985.082 feet', +.70 cap of pier to revolving mirror, +.33 stretch of tape, +.12 length of tape, '1986.23. True distance between mirrors'. Section 'The Formulae': 'D = twice the distance between the mirrors', 'D = 3972.46 feet'.",
-  "distance_status": "TEXT (Project Gutenberg transcription #11753); 1986.23 ft = 605.4 m is also in the published post (fact-checked)",
+  "distance_status": "checked (page image p.128, fact-check 2026-12-16)",
   "formula": "(1) tan phi = d'/r; (2) V = 2592000'' x D x n / phi''; d' = d x T x sec(alpha), log sec(alpha) = .00008 (tan alpha = 0.02). phi = angle of deflection, d' = corrected displacement, r = radius of measurement, D = twice the distance between the mirrors, n = turns per second, T = value of one turn of the screw.",
-  "formula_status": "TEXT (Gutenberg). 2592000'' = two whole turns in seconds of arc: the reflected light turns through twice the mirror's angle (pp.249-262 of the report's text: 'through twice the angular distance described by the mirror')",
+  "formula_status": "checked (page images pp.132-133, fact-check 2026-12-16). 2592000'' = two whole turns in seconds of arc: the reflected light turns through twice the mirror's angle (pp.249-262 of the report's text: 'through twice the angular distance described by the mirror')",
   "log_sec_alpha": 8e-05,
+  "log_sec_alpha_last12": 5e-05,
+  "alpha_source": "p.133: 'tan alpha = 0.02 in all but the last twelve observations, in which it was 0.015'. The last twelve are June 30, July 1 and July 2, four each, so the July 2 rows take log sec alpha = .00005 (checked, page image, fact-check 2026-12-16)",
   "rows": {
    "source": "the table of the 100 observations (columns: date, distinctness, temperature F, position of deflected image, position of slit, displacement d in turns of the screw, difference between greatest and least, B, Cor., n, r in feet, T in mm per turn, V in km/s).",
-   "status": "TEXT (Gutenberg), UNVERIFIED. One row is flagged: its image minus slit does not give its printed d (verify_lab.py)",
+   "status": "checked cell by cell (page images p.137 for June 20, p.138 for July 2, fact-check 2026-12-16). One row carries a misprint of the book itself (see misprint)",
    "list": [
     {
      "id": "jun20am",
@@ -384,7 +387,8 @@ export default {
      "n": 192.95,
      "r_ft": 33.205,
      "T": 0.99606,
-     "V": 299950
+     "V": 299950,
+     "log_sec_alpha": 5e-05
     },
     {
      "id": "jul02_129",
@@ -396,7 +400,8 @@ export default {
      "n": 128.63,
      "r_ft": 33.205,
      "T": 0.99586,
-     "V": 299800
+     "V": 299800,
+     "log_sec_alpha": 5e-05
     },
     {
      "id": "jul02_96",
@@ -409,7 +414,9 @@ export default {
      "r_ft": 33.205,
      "T": 0.9958,
      "V": 299810,
-     "flag": "image 50.16 - slit 0.400 = 49.76, not the printed 47.96: a transcription error in one of the two numbers; this row is not shown on the page"
+     "log_sec_alpha": 5e-05,
+     "d_used": 49.76,
+     "misprint": "the page image p.138 prints 50.16, 0.400 and 47.96: a misprint in the book. Formula (2) with 49.76 gives V 299786, with 47.96 V 311037; the printed V is 299810, so Michelson computed from 49.76 and the lab uses it (fact-check 2026-12-16)"
     },
     {
      "id": "jul02_64",
@@ -421,7 +428,8 @@ export default {
      "n": 64.32,
      "r_ft": 33.205,
      "T": 0.99574,
-     "V": 299870
+     "V": 299870,
+     "log_sec_alpha": 5e-05
     }
    ]
   },
@@ -445,20 +453,26 @@ export default {
   "theta_within_percent": 10,
   "diameter_miles": 240000000.0,
   "abstract": "p.249: 'On December 13, 1920, with very good seeing, no fringes could be found when the separation of the pencils was 121 inches, although tests on other stars showed the instrument to be in perfect adjustment. This separation for minimum visibility gives the angular diameter as 0''.047 within 10 per cent ... the linear diameter comes out 240x10^6 miles.' p.259: 'or slightly less than that of the orbit of Mars'.",
-  "status": "TEXT (the ADS scan's text layer, read in the film's source check, not the page image); the same numbers are in the film and the published post (fact-checked at that level)",
+  "status": "checked (page images pp.249 and 259, fact-check 2026-12-16)",
+  "parallax_arcsec": 0.018,
+  "parallax_source": "the paper's own parallax 0''.018, i.e. 55.6 pc (checked, page image, fact-check 2026-12-16)",
+  "min_separation_in": 45,
+  "min_separation_source": "p.259: the outer mirrors cannot be brought closer than 45 inches (checked, page image, fact-check 2026-12-16)",
+  "limb_darkening_percent": 17,
+  "limb_darkening_source": "p.259: allowing for darkening toward the limb, the diameter would be about 17 per cent larger (checked, page image, fact-check 2026-12-16); the lab leaves limb darkening out",
   "beam_ft": 20,
   "beam_source": "the interferometer's 20-foot beam across the top of the 100-inch telescope (plate IV of the paper, described in the film's source check)",
-  "beam_status": "UNVERIFIED (used only to set the slider's end and the drawing)",
+  "beam_status": "checked (page image p.259, '20-foot beam', fact-check 2026-12-16)",
   "lambda_eff_nm": 575,
-  "lambda_status": "UNVERIFIED: the effective wavelength the paper is taken to use; recalled, not read in a checked document. With it, a uniform disc gives 0.0471'' at 121 in (verify_lab.py)",
+  "lambda_status": "checked (page image p.259: 'effective wave-length ... lambda 5750', fact-check 2026-12-16). With it, a uniform disc gives 0.0471'' at 121 in (verify_lab.py)",
   "uniform_disc_first_zero_x": 3.8317,
-  "disc_source": "a uniform disc of angular diameter theta seen by two mirrors B apart gives fringe visibility |2 J1(x) / x|, x = pi B theta / lambda; the first zero of J1 is x = 3.8317, so the fringes vanish at B = 1.2197 lambda / theta. That the paper used this uniform-disc factor (1.22) is UNVERIFIED (recalled); limb darkening is left out",
+  "disc_source": "a uniform disc of angular diameter theta seen by two mirrors B apart gives fringe visibility |2 J1(x) / x|, x = pi B theta / lambda; the first zero of J1 is x = 3.8317, so the fringes vanish at B = 1.2197 lambda / theta. p.259 prints alpha = 1.22 lambda / b (checked, page image, fact-check 2026-12-16); limb darkening is left out",
   "mars_orbit_semimajor_au": 1.5237,
   "mars_source": "Mars' mean distance from the Sun 1.5237 AU, modern value",
   "mars_status": "modern value, UNVERIFIED (from memory of the NASA Mars fact sheet)",
   "coin_m": 0.025,
   "coin_source": "a coin 2.5 cm across: a chosen example, as in the film",
-  "model": "Visibility V = |2 J1(x) / x|, x = pi B theta / lambda, lambda = 575 nm (UNVERIFIED). The distance is not taken from a parallax: it is what the paper's own two numbers imply, 240x10^6 miles / 0.047'' = 55 pc; a star of angle theta at that distance is theta x 55 pc across. The beam, mirrors, telescope and star are drawn; the fringe spacing in the eyepiece is set by the inner mirrors and is drawn."
+  "model": "Visibility V = |2 J1(x) / x|, x = pi B theta / lambda, lambda = 575 nm (p.259). The distance is the paper's parallax 0''.018 (55.6 pc); a star of angle theta at that distance is theta x 55.6 pc across. The beam, mirrors, telescope and star are drawn; the fringe spacing in the eyepiece is set by the inner mirrors and is drawn."
  },
  "young": {
   "source": "Thomas Young, A Course of Lectures on Natural Philosophy and the Mechanical Arts (1807): light through two very small holes or two narrow slits gives bright and dark bands. No number of Young's is used here.",

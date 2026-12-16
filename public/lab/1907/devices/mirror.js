@@ -9,7 +9,7 @@ import { COL, zh, mesh, std, brassMat, darkMat, silverMat, glassMat, beamMat, gl
 const L = P.light_1879, K = P.constants, C = K.c_m_per_s, FT = K.foot_m;
 const D1 = L.distance_printed_ft * FT;                              // 605.4 m, mirror to mirror
 const SEC = 10 ** L.log_sec_alpha;
-const ROWS = L.rows.list.filter((r) => !r.flag);
+const ROWS = L.rows.list;   // the July 2 96.48 row uses d_used: the book misprints its d
 const RADII = [{ v: "28.172", ft: 28.172 }, { v: "33.345", ft: 33.345 }];
 const physics = (n, rft) => { const t = 2 * D1 / C, th = 2 * Math.PI * n * t; return { t, th, d: rft * FT * Math.tan(2 * th) * 1000 }; };
 const nearest = (n, rft) => { const pool = ROWS.filter((r) => Math.abs(r.r_ft - rft) < 1); return pool.reduce((a, b) => (Math.abs(b.n - n) < Math.abs(a.n - n) ? b : a), pool[0]); };
@@ -43,7 +43,7 @@ export default {
   ],
   read(s) {
     const rft = +s.r, ph = physics(s.n, rft), row = nearest(s.n, rft);
-    const dl = row.d * row.T * SEC;
+    const dl = (row.d_used ?? row.d) * row.T * 10 ** (row.log_sec_alpha ?? L.log_sec_alpha);
     return {
       defl: fmt(ph.d, 1) + zh(" 毫米", " mm"),
       his: zh(`${row.date === "June 20" ? "6 月 20 日" : "7 月 2 日"}，每秒 ${fmt(row.n, 2)} 圈，${row.r_ft} 英尺：${fmt(dl, 1)} 毫米`,
