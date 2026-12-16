@@ -15,6 +15,14 @@ excerpt: "1892 年，波恩，一根放电管上开了一扇铝箔小窗，阴�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/fxH6Vb24AnM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1905: Lenard and cathode rays"></iframe>
 
+**动手玩**：下面四个装置，点一下才开始。从勒纳德的窗口管开始，看阴极射线穿过铝箔跑进空气，再用电场和磁场让它拐弯，比一比铝、银、金三种箔挡住多少，最后是光照在金属上打出电子的光电效应。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=window&lang=zh" title="勒纳德的窗：射线穿过铝箔，走进空气和真空" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=deflect&lang=zh" title="磁铁和带电板：射线往哪边弯，弯多少" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=absorb&lang=zh" title="挡住射线的，是每平方厘米上的质量" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=photo&lang=zh" title="光打出电子：快慢看频率，多少看亮度" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

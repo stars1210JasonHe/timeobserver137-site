@@ -15,6 +15,14 @@ excerpt: "In 1892, in Bonn, a small window of aluminum foil was opened in a disc
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/fxH6Vb24AnM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Century of Nobel Physics · 1905: Lenard and cathode rays"></iframe>
 
+**Try it yourself**: four devices below, each starts when you click it. Lenard's window tube, where cathode rays pass through aluminium foil into the air; bending the rays with electric and magnetic fields; how much aluminium, silver and gold foils stop; and the photoelectric effect, light knocking electrons out of a metal.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=window&lang=en" title="Lenard's window: rays through aluminium foil, into air and vacuum" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=deflect&lang=en" title="Magnet and charged plates: which way the rays bend, and how much" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=absorb&lang=en" title="What stops the rays is the mass on each square centimetre" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1905/index.html?d=photo&lang=en" title="Light knocks out electrons: speed from the frequency, number from the brightness" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.
