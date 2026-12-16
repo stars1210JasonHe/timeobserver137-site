@@ -40,14 +40,21 @@ Four devices from the film, in the order the blog first shows them (`index.html?
 | even spread of photoelectron energies from 0 to K_max | **assumed** | as the film draws it; real spectra are not even |
 | tube, dot speeds, dot counts, air molecules, scatter of the rays sideways, screen brightness curves, foil thickness in `absorb` | **drawn** | each device's foot says which; the dots that stop are sampled from the computed share |
 
-### UNVERIFIED (for the fact-checker)
+### Checked on page images (fact-check 2026-12-16)
 
-- 1894 p. 227: foil 0.000715 g/cm², 0.00265 mm, 7.7 ×, bore 1.7 mm, cathode 12 mm (page image read for this lab).
-- 1894 p. 247: residual gas 0.000009 mm of mercury (text layer only).
-- 1903 Table XXXVI (p. 732), the ratio 3200 (p. 730), the radium measurement 13.5 and 5.0 (p. 733), Strutt's mean 5.30 (p. 732), and
-  the "2 % slower, about 10 % more" (p. 714, text layer).
-- 1902 (*Ann. d. Phys.* 8): Table VII 1.06 / 1.04 / 1.06 / 1.05 V (p. 160) and "3 Volt (= 8·10⁷ cm/sec)" (p. 170), text layer.
-- NIST densities; gas densities at 0 °C (CRC, used only in `verify_lab.py`); work functions of Al, C, Na, Cs.
+- 1894 p. 227: cathode an aluminium disc of 12 mm, hole 1.7 mm, foil 0.000715 g/cm², 0.00265 mm, 7.7 ×, "meterlangen Strecken".
+- 1894 p. 247: residual gas 0.000009 mm of mercury; the next sentence says the mercury vapour from the pump is about 100 times more
+  (0.001 mm). The `window` notes say so.
+- 1903 pp. 714, 730, 732, 733: "2 % slower, about 10 % more", 3200, Table XXXVI with Strutt's mean 5.30 of 14 ratios, 13.5 and 5.0.
+  The CO₂ value 0.0067 comes from *Wied. Ann.* 56 Tab. IV p. 263.
+- 1902 p. 160, Table VII (carbon-arc light): 1.06, 1.0, 1.0, 1.05 V at 5, 10, 25, 40 mm (at 25 mm, 1.06 with the magnet on). The
+  plate material is not given on that page.
+- 1902 p. 170: "3 Volt (= 8·10⁷ cm/sec)" is Lenard's conversion with his own e/μ = 10⁷; with today's e/m it is 1.03 × 10⁸ cm/s.
+- NIST densities (Al, Ag, Au, Pt) and the work functions Zn, Al, C, Na, Cs (Tran 2019 pp. 22-23).
+
+### Still UNVERIFIED
+
+- Gas densities at 0 °C (CRC standard values, used only in `verify_lab.py`).
 
 ## Not made
 
@@ -81,5 +88,4 @@ trajectory in `devices/kit.js` was compared with the Python one: they agree with
 - Lenard's speed column for slow rays is about 1.3 × below today's √(2eV/m): he used e/m ≈ 1.0-1.1 × 10¹¹ C/kg (also in 1902). The lab
   computes speeds with today's e/m.
 - (E/B)/(rB) is e/(γm), about 6 % below e/m at 30 kV; the page shows this value as measured that way.
-- The work function depends on the surface; Lenard's 1.06 V with carbon would need light of 5.71 eV (217 nm) with today's W(C) before the
-  contact potential between the plates, which is not modelled.
+- The work function depends on the surface, and the contact potential between the plates is not modelled.

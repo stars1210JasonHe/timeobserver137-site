@@ -33,13 +33,14 @@ export default {
   "bore_mm": 1.7,
   "cathode_mm": 12,
   "foil_text": "p.227 footnote 2: '1 cm2 dieses Blattes wiegt 0.000715 gr, es ist daher 0.00265 mm dick (7.7 mal so dick als gewöhnliches Blattaluminium)'; p.227: the bore under the foil is 1.7 mm wide; the cathode an aluminium disc of 12 mm",
-  "foil_status": "PAGE-IMAGE (p.227, read for this lab 2026-12-16; archive.org sim_annalen-der-physik_1894_51_2, leaf n2). Not in a checked document: UNVERIFIED for the fact-checker",
+  "foil_status": "CHECKED (page image, fact-check 2026-12-16): p.227 cathode an aluminium disc of 12 mm, hole 1.7 mm, 0.000715 g, 0.00265 mm, 7.7 times, 'meterlangen Strecken'",
   "air_reach_text": "p.226: 'auf Strecken von fast Decimeterlänge' (in air, nearly a decimetre); the foil 'nur achtmal so dick als gewöhnliches Aluminiumblatt'",
   "air_reach_status": "CHECKED (fact-check, 2026-10-24-nobel-physics-1905-lenard-sources section 5.5)",
   "vacuum_text": "p.227: 'Sie durchziehen ihn mit grosser Intensität auf meterlangen Strecken' (through the evacuated space, over lengths of metres)",
   "residual_mmHg": 9e-06,
   "residual_text": "p.247: the gas left in the observation chamber 'berechnet sich hiernach zu 0,000009 mm Quecksilber'",
-  "residual_status": "TEXT-LAYER, UNVERIFIED"
+  "residual_status": "CHECKED (page image, fact-check 2026-12-16)",
+  "residual_note": "p.247 goes on: 'Vielmal grösser, 0,001 mm': the mercury vapour from the pump makes the real pressure about a hundred times larger"
  },
  "absorption_1903": {
   "source": "P. Lenard, 'Über die Absorption von Kathodenstrahlen verschiedener Geschwindigkeit', Ann. d. Phys. (4) 12 (1903) pp.714-744.",
@@ -109,7 +110,7 @@ export default {
     "argon": 1e-05,
     "co2": 1e-05
    },
-   "notes": "The 30000 V row (hydrogen, air, CO2) is from Wied. Ann. 56 (1895) p.258 Tab. I and II, measured at the aluminium window (footnotes p.730, p.732). The radium row is computed from the ratio 5.0 below."
+   "notes": "The 30000 V row is from Wied. Ann. 56 (1895): hydrogen and air p.258 Tab. I and II, CO2 (0,0067) Tab. IV p.263, measured at the aluminium window (footnotes p.730, p.732). The radium row is computed from the ratio 5.0 below."
   },
   "ratio_30kV_cm2_per_g": 3200,
   "ratio_text": "p.730 footnote 2: 'Der Quotient Absorptionsvermögen/Dichte = 3200 gesetzt; vgl. P. Lenard, Wied. Ann. 56. p. 274. 1895.' (for rays of about 1/3 the speed of light; absorbing power over density, cm^-1 per g/cm^3)",
@@ -130,7 +131,7 @@ export default {
    "text": "p.714: for rays of about 1/3 the speed of light, 'eine Abnahme der Geschwindigkeit um 2 Proz. ihres Wertes erhöhte die Größe der Absorption um etwa 10 Proz.'"
   },
   "air_like_aluminium_text": "p.714 footnote 3: Wied. Ann. 56 p.268 shows 'daß die Absorption in Luft und Aluminium angenähert in derselben Weise mit der Geschwindigkeit sich ändert'",
-  "status": "PAGE-IMAGE: pp.730 (footnote), 732 (Table XXXVI), 733 (radium measurement) read on the scanned pages for this lab 2026-12-16 (archive.org sim_annalen-der-physik_1903_12_4, leaves n61, n63, n64); p.714 TEXT-LAYER. The paper is cited in the blog (ref. 20) for the platinum sentence (p.739, CHECKED in the fact-check); these numbers are not in a checked document: UNVERIFIED for the fact-checker"
+  "status": "CHECKED (page image, fact-check 2026-12-16): p.714 (2 % slower, about 10 % more), p.730 (3200), p.732 (Table XXXVI, mean 5.30 of 14 ratios), p.733 (9.1, 6.7, 0.04 cm, 13.5, 5.0; natural log)"
  },
  "density_g_per_cm3": {
   "Al": 2.699,
@@ -138,7 +139,7 @@ export default {
   "Au": 19.32,
   "Pt": 21.45,
   "source": "NIST X-ray Mass Attenuation Coefficients, Table 1 (Hubbell and Seltzer), read 2026-12-16",
-  "status": "MODERN, UNVERIFIED (Al 2.699 is also in the 1901 lab)"
+  "status": "MODERN, checked against the NIST table by the fact-checker 2026-12-16 (Al, Ag, Au, Pt)"
  },
  "gas_density_0C_g_per_L": {
   "hydrogen": 0.08988,
@@ -178,7 +179,7 @@ export default {
    "Cs": 1.95
   },
   "work_function_source": "Tran et al., arXiv 1902.07811 (2019), Supplementary Table 1 p.22-23, column 'Phi expt poly' (polycrystalline): Zn 4.33 and Na 2.75 from Michaelson, J. Appl. Phys. 48 (1977) 4729 (their ref. 16); Al 4.25 and C 4.65 from Kawano, Prog. Surf. Sci. 83 (2008) 1 (ref. 5); Cs 1.95 from the CRC Handbook, 97th ed. (ref. 38)",
-  "work_function_status": "Zn 4.33: CHECKED (the episode's physics check v0.1, verify_1905.py). Al, C, Na, Cs: read in the same table for this lab, UNVERIFIED",
+  "work_function_status": "Zn 4.33, Al 4.25, C 4.65, Na 2.75, Cs 1.95: checked against Tran 2019 pp.22-23 by the fact-checker 2026-12-16",
   "Zn_narrated_eV": 4.3,
   "film_254nm": {
    "lambda_nm": 254,
@@ -191,16 +192,16 @@ export default {
   "lenard_1902": {
    "stop_V": [
     1.06,
-    1.04,
-    1.06,
+    1.0,
+    1.0,
     1.05
    ],
-   "stop_V_text": "Ann. d. Phys. (4) 8 (1902) p.160, Tab. VII (carbon arc light, carbon plates): -X(E=0) = 1.06, 1.04, 1.06, 1.05 V at plate distances 5, 10, 25, 40 mm (-X(U=0) = 1.10 at 5 mm)",
+   "stop_V_text": "Ann. d. Phys. (4) 8 (1902) p.160, Tab. VII (light from a carbon arc, 'Kohlebogenlicht'; the plate material is not on this page): -X(E=0) = 1,06 V at 5 mm, 1,0 at 10 mm (its footnote 1: 'Aus Tab. V'), 1,0 at 25 mm (1,06 with the magnetic force on), 1,05 at 40 mm. -X(U=0) = 1.10 at 5 mm",
    "times_70_text": "p.168: at 70 times the light, the number of electrons faster than 1.06 V rose by less than 5 %",
    "speed_3V_cm_s": 80000000.0,
-   "speed_3V_text": "p.170: 'z.B. „3 Volt“ (= 8.10^7 cm/sec) bei Aluminium' (the speed of photoelectrons that a 3 V potential stops, in Lenard's conversion)",
+   "speed_3V_text": "p.170: 'z.B. „3 Volt“ (= 8.10^7 cm/sec) bei Aluminium' (the speed of photoelectrons that a 3 V potential stops, converted with Lenard's own e/mu = 1e7 emu/g, p.159 footnote; with today's e/m it is 1.03e8 cm/s)",
    "aluminium_1000_text": "p.168: with aluminium plates the light was varied about 1000 : 1 'ohne dass merkliche Aenderung des Nullpunktes eintrat'",
-   "status": "1.06 V and the 70 times: the physics check v0.1 (text layer); the p.168 sentences: CHECKED (fact-check, page image, v04-s45 page check)"
+   "status": "Tab. VII and p.170: CHECKED (page image, fact-check 2026-12-16); the p.168 sentences: CHECKED (fact-check, page image, v04-s45 page check)"
   },
   "model": "Einstein 1905 (Ann. d. Phys. 17 p.146): the greatest kinetic energy K_max = h nu - W; the voltage that stops every electron U_0 = K_max / e. Light intensity sets only how many come out. The share that still gets across against a reverse voltage U is 1 - U / U_0 if the energies are spread evenly from 0 to K_max: that spread is ASSUMED (it is how the film draws it); real spectra are not even, and the measured voltage also carries the contact potential between the two metals (Lenard 1902 section 38, Millikan 1916), not modelled."
  },
