@@ -16,8 +16,8 @@ the plate voltage and the coil field, and can leave gas in the tube (Hertz's 188
 | on the page | kind | value and source |
 |---|---|---|
 | the seven runs (gas, θ, H, F, l, m/e, v) | **measured**, CHECKED | Thomson, *Phil. Mag.* 44 (1897) p. 309, table transcribed from the page image |
-| θ = eFl/mv², φ = eHl/mv; balanced v = F/H, m/e = H²l/(Fθ) | **source**, TEXT-LAYER | same, pp. 307-308 |
-| plates 5 cm long, 2 cm broad, 1.5 cm apart | **measured**, TEXT-LAYER, UNVERIFIED | p. 296. The length agrees with the table's l = 5 (CHECKED). The voltage slider is F × 1.5 cm |
+| θ = eFl/mv², φ = eHl/mv; balanced v = F/H, m/e = H²l/(Fθ) | **source**, page image | same, pp. 307-308 |
+| plates 5 cm long, 2 cm broad, 1.5 cm apart | **measured**, page image | p. 296. The length agrees with the table's l = 5 (CHECKED). The voltage slider is F × 1.5 cm |
 | "two volts" | **measured**, CHECKED | p. 297: the deflection was proportional to the voltage and could be seen at two volts |
 | deflection angles, speed, m/e with the fields as set | computed | each run fixes v = F/H and e/m = Fθ/(H²l); θ_E = (e/m)Fl/v², θ_B = (e/m)Hl/v; the spot moves by θ_E − θ_B |
 | "some gas left": no bend | **drawn** switch | F = 0. Hertz 1883 saw no deflection; Thomson p. 297 put it down to the gas left in the tube conducting. The leak itself is not modelled |
@@ -34,11 +34,11 @@ stop the rays.
 
 | on the page | kind | value and source |
 |---|---|---|
-| the three tables (voltage, observed, calculated) | **measured**, PAGE-READ, UNVERIFIED | Thomson and Rutherford, *Phil. Mag.* 42 (1896) p. 398 (page image n417) |
+| the three tables (voltage, observed, calculated) | **measured**, page image | Thomson and Rutherford, *Phil. Mag.* 42 (1896) p. 398 (page image n417) |
 | equation (4): I − i = C i²/E² | **source**, CHECKED ("saturated", p. 394); the equation TEXT-LAYER | p. 398. C and I fitted, as the paper did, to its two starred rows (9 V and 70 V) |
 | current, saturation current, share collected | computed | i/I = (√(x⁴ + 4x²) − x²)/2, x = E/√(CI) |
 | strength of the rays k | computed | I × k, C unchanged, so small currents × √k (p. 403 says weaker rays lower the saturation current more than the small currents) |
-| 1/30 at 1 V, T ≈ 1/10 s, 0.33 cm/s per V/cm | **measured**, PAGE-READ, UNVERIFIED | pp. 401-402 (page images n420, n421) |
+| 1/30 at 1 V, T ≈ 1/10 s, 0.33 cm/s per V/cm | **measured**, page image | pp. 401-402 (page images n420, n421) |
 | "half the ions gone in" | computed, order of magnitude | T = 0.1 s/√k, air only |
 | still conducting after the rays stop, half a second away | **measured**, CHECKED | pp. 392-393 |
 | ions, their speed and lifetime, the dial | **drawn** | in proportion to the readouts, slowed |
@@ -77,23 +77,27 @@ the rays onto the glass and gives the radius ρ. The reader picks a tube and a r
 |---|---|---|
 | Table 1: three tubes, 12 + 11 + 3 rows (gas, W/Q, I, m/e, v) | **measured**, CHECKED | Thomson, *Phil. Mag.* 44 (1897) p. 306, transcribed from the page image |
 | Q = Ne, W = N·½mv², Hρ = I; m/e = I²Q/2W, v = 2W/QI | **source**, CHECKED | pp. 302-303 |
-| coaxial cylinders, thermocouple; Helmholtz coils, 2ρ = CE²/AC, ρ uncertain by up to 20 % | **source**, TEXT-LAYER, UNVERIFIED | pp. 303-304 |
+| coaxial cylinders, thermocouple; Helmholtz coils, 2ρ = CE²/AC + AC, ρ uncertain by up to 20 % | **source**, page image | pp. 303-304 |
 | W/Q in J/C, I in T·m, m/e, v, × today's, v/c | computed | from the chosen row; emu → SI (1 emu = 10 C, 1 erg = 10⁻⁷ J, 1 G = 10⁻⁴ T) |
 | arc radius | computed | ρ = I/H; drawn scaled down |
 | dials, cup glow | **drawn** | show charge collecting and the cup warming; not readings |
 
 **Print inconsistencies (3, in 2 rows of tube 1).** Row 8 (hydrogen): the printed W/Q 6 × 10¹² gives a speed above light's; both the
 printed m/e and v need 6 × 10¹¹ (an exponent misprint). Row 10 (carbonic acid): m/e follows, the printed v 7.5 × 10⁹ does not
-(6.5 × 10⁹ computed). The whole table runs from 0.32 to 1.0 × 10⁻⁷ in m/e, so row 1's closeness to today's value (1.01 ×) is luck.
+(6.5 × 10⁹ computed). Two more rows miss by about 9 %, printed as in the paper: tube 2 row 2 (W/Q 4.4 × 10¹¹, I 195) gives m/e 0.432 and v 4.51 × 10⁹ against the printed .47 and 4.1; tube 2 row 6 (carbonic acid) gives v 2.70 × 10⁹ against 2.5. The whole table runs from 0.32 to 1.0 × 10⁻⁷ in m/e, so row 1's closeness to today's value (1.01 ×) is luck.
 
-## UNVERIFIED
+## Checked on page images (fact-check 2026-12-16)
 
-- Plate size and gap, 1897 p. 296 (TEXT-LAYER): sets the voltage scale of `cross`.
-- The formulas of the second method, 1897 pp. 307-308 (TEXT-LAYER).
-- The coaxial cylinders, the coils and 2ρ = CE²/AC, 1897 pp. 303-304 (TEXT-LAYER).
-- The three conduction tables, 1896 p. 398, and 1/30, 1/10 s, 0.33 cm/s, pp. 401-402 (PAGE-READ).
-- The worked run of 1898, pp. 540-541 (PAGE-READ) and p. 539 (TEXT-LAYER); the water at other expansions (TEXT-LAYER).
-- The coil's opposite field outside the plates, 1897 pp. 309-310: the blog's paraphrase is CHECKED, the quoted words TEXT-LAYER.
+- 1897: p. 296 plates (5 cm long, 2 broad, 1.5 apart); pp. 303-304 cylinders, coils a radius apart, ρ uncertain by about 20 %, and
+  2ρ = CE²/AC + AC; pp. 307-308 the second-method formulas; p. 309 the seven runs (aluminium cathode in the first five, platinum in
+  the last two); p. 310 the words on the opposite field outside the plates; p. 306 all 26 rows of Table 1.
+- 1896: p. 398 the three tables (starred rows 9 and 70 V); pp. 401-402 1/30, 1/10 s, 0.33 cm/s.
+- 1898: p. 539 (1.36, .41, 254.8, −18.2, .0000134, .167, 606, .00129); pp. 540-541; pp. 532-533 (4.94, 4.74); p. 542 (5.2, 7.4,
+  mean 7.3); p. 543 (8/9 × 7.3 = 6.5).
+
+## Still unread
+
+- 1898 p. 531, the expansion window 1.25-1.40: quoted as in the checked blog, page not reopened for this lab.
 
 ## Not made
 

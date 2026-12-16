@@ -255,7 +255,7 @@ export default {
  },
  "table2_1897": {
   "source": "Thomson, Phil. Mag. 44 (1897): p.307-308 the second method, theta = F e l / m v^2 (the angle through which the electric field F, acting over the length l, turns the rays), phi = H e l / m v (the magnetic field H); H adjusted until phi = theta, then v = F / H and m/e = H^2 theta ... printed as m/e = H^2 l / F theta; p.309 the table 'In the following experiments the current through the coils was adjusted so that the electrostatic deflexion was the same as the magnetic'. Units: H in G, F in emu (abvolt per cm), l in cm, m/e in g per emu, v in cm/s.",
-  "status": "CHECKED: table transcribed from the full-resolution page image (the fact-checker's transcription of both tables), recomputed within 12 % in the film's physics check. The formulas on pp.307-308: TEXT-LAYER (read in the archive.org text layer for this lab).",
+  "status": "CHECKED: table transcribed from the full-resolution page image (the fact-checker's transcription of both tables), recomputed within 12 % in the film's physics check. The formulas on pp.307-308: page image checked by the fact-checker 2026-12-16 (read in the archive.org text layer for this lab).",
   "columns": [
    "gas",
    "theta numerator",
@@ -339,13 +339,13 @@ export default {
    ]
   ],
   "row_count": 7,
-  "cathode": "p.309 (TEXT-LAYER): aluminium cathode in the first five experiments, platinum in the last two.",
+  "cathode": "p.309 (CHECKED (page image, fact-check 2026-12-16)): aluminium cathode in the first five experiments, platinum in the last two.",
   "plates": {
    "length_cm": 5,
    "broad_cm": 2,
    "apart_cm": 1.5,
    "source": "p.296: 'two parallel aluminium plates about 5 cm. long by 2 broad and at a distance of 1.5 cm. apart'",
-   "status": "TEXT-LAYER, UNVERIFIED (the length 5 agrees with the table's l = 5, which is CHECKED). The voltage on the page's slider is the field times 1.5 cm."
+   "status": "CHECKED (page image, fact-check 2026-12-16)"
   },
   "two_volts": {
    "V": 2,
@@ -354,7 +354,7 @@ export default {
   },
   "fringe_field": {
    "source": "p.309-310: 'no allowance has been made for the magnetic force due to the coil in the region outside the plates; in this region the magnetic force will be in the opposite direction ... thus the effective value of H will be smaller than the value used in the equations, so that the values of m/e are larger'",
-   "status": "CHECKED as the blog's paraphrase (blog physics check); quoted words TEXT-LAYER"
+   "status": "CHECKED as the blog's paraphrase (blog physics check); quoted words page image checked by the fact-checker 2026-12-16"
   },
   "hertz_1883": {
    "source": "Hertz 1883: 'under the conditions of the experiment, the cathode ray was not deflected by any electromotive force' (blog, from the checked sources); Thomson p.297: the absence of deflexion is due to the conductivity of the gas left in the tube.",
@@ -364,7 +364,7 @@ export default {
  },
  "conduction_1896": {
   "source": "J. J. Thomson and E. Rutherford, 'On the Passage of Electricity through Gases exposed to Roentgen Rays', Phil. Mag. 5th ser. 42 (1896) pp.392-407. p.394: the current 'gets, as it were, saturated'; p.395 equations (1)-(3): dn/dt = q - alpha n^2 - i / l e, i = n e U E / l; p.398 equation (4) I - i = C i^2 / E^2, C = alpha l^3 / e U^2, and the tables 'Leakage through Chlorine Gas', '... Air', '... Hydrogen' (E.M.F. in volts, current observed and current calculated by equation 4, arbitrary scale; the rows marked * were used to calculate the constants); p.400-401: I = q l e, T the time for the conducting particles to fall to one half after the rays stop, T = 1 / sqrt(q alpha), equation (5) I (I - i) = l^4 i^2 / (T^2 E^2 U^2) and (6) i / I = E U T / l^2 on the straight part; p.401-402: 'In an experiment where l was about 1 cm., the rate of leak through air for a potential-difference of 1 volt was about 1/30 of the maximum rate of leak, hence the charged particles must in the time T have moved through about 1/30 of a centimetre ... T was of the order of 1/10 of a second. This would make the velocities of the charged particles in the air about .33 cm./sec. for a gradient of one volt per cm.'",
-  "status": "CHECKED: 'saturated' (the fact-checker's sources note 2.4, page image p.394), 'for a short time', 'about 1/2 second', the definition of T (the fact-checker's batch 1 section 3, page images p.392, p.393, p.400). PAGE-READ for this lab, UNVERIFIED: the three tables on p.398 and the numbers 1/30, 1/10, .33 on pp.401-402 (archive.org londonedinburgh5421896lon, page images n417, n420, n421).",
+  "status": "CHECKED: 'saturated' (the fact-checker's sources note 2.4, page image p.394), 'for a short time', 'about 1/2 second', the definition of T (the fact-checker's batch 1 section 3, page images p.392, p.393, p.400). page image checked by the fact-checker 2026-12-16: the three tables on p.398 and the numbers 1/30, 1/10, .33 on pp.401-402 (archive.org londonedinburgh5421896lon, page images n417, n420, n421).",
   "tables": {
    "air": {
     "E": [
@@ -508,7 +508,7 @@ export default {
    "u0_text": "1.6 x 3 x 10^2 (Rutherford's mean velocity of the + and - ion, 1.6 cm/s per volt per cm, in esu)",
    "e_printed_esu": 6.3e-10,
    "source": "pp.539-541: one experiment worked through: t0 = 16 C, expansion 1.36, log((273+t0)/(273+t1)) = .41 log 1.36, 273 + t = 254.8, t1 = -18.2, vapour density at 16 C .0000134, C = .167, L = 606, air .00129 g per cc at 0 C and 760 mm; p.540: 'If we put t = 1.2, we get ... rho = 50.7 x 10^-7 ... q, the amount of water deposited per unit volume of the expanded gas, is 47.7 x 10^-7 grms.' 'when the rays were on, the velocity of the drops was .14 cm./sec., while without the rays the velocity was .41 cm./sec.'; p.541: v = .14, g = 981, mu = 1.8 x 10^-4, a^2 = 11.5 x 10^-8, a = 3.39 x 10^-4, 4/3 pi a^3 = 1.63 x 10^-10, n = q / (4/3 pi a^3) = 2.94 x 10^4 in the expanded gas, 2.94 x 1.36 x 10^4 = 4 x 10^4 before; electrometer 90 divisions for two Leclanche cells, capacity 38 (esu), electrodes 3.6 cm across and 2 cm apart, leak 9 divisions a minute, so the charge per second is 38/300 E = pi (1.8)^2 x 4 x 10^4 x e x 4.8 x 10^2 x E; 'hence e = 6.3 x 10^-10'.",
-   "status": "PAGE-READ for this lab, UNVERIFIED: p.540 and p.541 (archive.org londonedinburgh5461898lon, page images n577, n578). The p.539 numbers (t0, 1.36, .41, -18.2, .0000134, .167, 606, .00129): TEXT-LAYER, UNVERIFIED (the page image did not download whole)."
+   "status": "CHECKED (page image, fact-check 2026-12-16): pp.539-541"
   },
   "water_other_expansions": {
    "x": [
@@ -520,7 +520,7 @@ export default {
     4.94e-06
    ],
    "source": "p.532-533: 'The amount of water deposited per cub. centim. by an expansion of 1.4 is 4.94 x 10^-6 gram., while the amount deposited by an expansion of 1.35 is 4.74 x 10^-6 gram.'",
-   "status": "TEXT-LAYER, UNVERIFIED"
+   "status": "page image checked by the fact-checker 2026-12-16"
   },
   "nuclei_correction": {
    "speed_ratio": 3,
