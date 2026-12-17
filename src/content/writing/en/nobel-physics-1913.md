@@ -15,6 +15,15 @@ excerpt: "On the evening of 10 July 1908, in the laboratory of Leiden University
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/NAEyXjcCuN4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="The Gentleman of Absolute Zero: Kamerlingh Onnes and Superconductivity | Nobel Physics 1913"></iframe>
 
+**Try it yourself**: five devices below, each starts when you click it. When mercury, tin and lead lose their resistance; how cold the 1908 helium liquefier had to get the helium before expanding it cooled it further; a magnetic field on a lead coil, and where the resistance comes back; how long a current with no battery lasts; and how a pendulum's swing slowly turns as the Earth turns under it. The last one shows the rule of Foucault's pendulum, not the apparatus Kamerlingh Onnes used in his 1879 thesis.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=mercury&lang=en" title="A metal in liquid helium: when does its resistance go?" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=liquefier&lang=en" title="The 1908 helium liquefier: how cold first, before expanding cools it" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=coil&lang=en" title="The lead coil's wall: a few hundred gauss and the resistance is back" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=ring&lang=en" title="A current with no battery: how long until it fades" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=pendulum&lang=en" title="The swing slowly turns: the Earth is turning under it" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

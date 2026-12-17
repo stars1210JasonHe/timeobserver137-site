@@ -15,6 +15,15 @@ excerpt: "1908 年 7 月 10 日晚上，荷兰莱顿大学的实验室里，第�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/NAEyXjcCuN4?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="The Gentleman of Absolute Zero: Kamerlingh Onnes and Superconductivity | Nobel Physics 1913"></iframe>
 
+**动手玩**：下面五个装置，点一下才开始。先看汞、锡、铅冷到几度，电阻突然没了。再看 1908 年的氦液化器，要先把氦冷到多低，让它膨胀才会更冷。接着给铅线圈加磁场，看电阻在哪里回来。然后看一个没有电池的电流能撑多久。最后看摆的方向怎么跟着地球慢慢转。最后这个演示的是傅科摆的规律，不是卡末林·昂内斯 1879 年论文里用的装置。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=mercury&lang=zh" title="把金属泡进液氦：电阻什么时候没了" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=liquefier&lang=zh" title="1908 年的氦液化器：先冷到哪里，才会越胀越冷" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=coil&lang=zh" title="铅线圈的墙：磁场超过几百高斯，电阻回来了" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=ring&lang=zh" title="没有电池的电流：等多久才会变小" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1913/index.html?d=pendulum&lang=zh" title="摆的方向慢慢转：地球在它下面转" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
