@@ -1,16 +1,16 @@
 // 1913 lab, device "pendulum": a long pendulum over a floor disc (the film's C04, for the title of the 1879 thesis, "New proofs of the
 // rotation of the Earth").  The reader sets the latitude, the length of the wire and how many hours have passed; the swing plane has turned
-// by 15.04 deg per hour times sin(latitude).  This is Foucault's law, not the thesis's own apparatus, which no checked source describes.
+// by 15.04 deg per hour times sin(latitude).  The thesis used Foucault's pendulum, 1.2 m long (the slider's start); not drawn after it.
 // Numbers: ../physics.js (built from ../physics.json, checked by ../verify_lab.py, section 5).
 import { THREE } from "../lab.js";
 import P from "../physics.js";
 import { COL, zh, num, clamp, mesh, std, brassMat, darkMat, label, poly } from "./kit.js";
 
-const PD = P.pendulum, G = PD.places;
+const PD = P.pendulum, G = PD.places, TH = PD.thesis_apparatus;
 const OM = 360 / PD.sidereal_day_s * 3600;                          // 15.041 deg per hour
 function physics(s) {
   const raw = Number(s.lat), lat = clamp(Number.isFinite(raw) ? raw : G.Groningen, -90, 90);
-  const L = clamp(Number(s.len) || 10, PD.length_m[0], PD.length_m[1]), h = clamp(Number(s.h) || 0, 0, 24);
+  const L = clamp(Number(s.len) || TH.length_m, PD.length_m[0], PD.length_m[1]), h = clamp(Number(s.h) || 0, 0, 24);
   const rate = OM * Math.sin(lat * Math.PI / 180), T = 2 * Math.PI * Math.sqrt(L / PD.g_m_per_s2);
   return { lat, L, h, rate, T, turned: rate * h, full: Math.abs(rate) > 1e-9 ? 360 / Math.abs(rate) : Infinity, perSwing: Math.abs(rate) * T / 3600 };
 }
@@ -25,10 +25,10 @@ export default {
     <line x1="200" y1="18" x2="262" y2="160" stroke="#cfd4da"/><circle cx="262" cy="162" r="13" fill="#cfa64e" stroke="none"/>
     <rect x="170" y="10" width="60" height="9" fill="#3a3a40" stroke="none"/></svg>`,
   controls: [
-    { type: "slider", id: "lat", label: { zh: "纬度（北纬为正）", en: "Latitude (north is positive)" }, min: -90, max: 90, step: 0.5, value: 53,
+    { type: "slider", id: "lat", label: { zh: "纬度（北纬为正）", en: "Latitude (north is positive)" }, min: -90, max: 90, step: 0.2, value: 53.2,
       fmt: (v) => v === 0 ? zh("赤道", "equator") : v > 0 ? zh(`北纬 ${num(v, 1)}°`, `${num(v, 1)}° N`) : zh(`南纬 ${num(-v, 1)}°`, `${num(-v, 1)}° S`) },
     { type: "slider", id: "h", label: { zh: "开始摆以后过了多久", en: "Time since it started swinging" }, min: 0, max: 24, step: 0.25, value: 3, fmt: (v) => num(v, 2) + zh(" 小时", " h") },
-    { type: "slider", id: "len", label: { zh: "摆线的长度", en: "Length of the wire" }, min: PD.length_m[0], max: PD.length_m[1], step: 1, value: 10, fmt: (v) => num(v, 0) + zh(" 米", " m") },
+    { type: "slider", id: "len", label: { zh: "摆线的长度", en: "Length of the wire" }, min: PD.length_m[0], max: PD.length_m[1], step: 0.2, value: TH.length_m, fmt: (v) => num(v, 1) + zh(" 米", " m") },
   ],
   readouts: [
     { id: "turned", label: { zh: "摆的方向已经转了", en: "The swing has turned by" }, cls: "gold" },
@@ -36,6 +36,7 @@ export default {
     { id: "full", label: { zh: "转满一圈要", en: "Time for a full turn" } },
     { id: "T", label: { zh: "来回摆一次", en: "One swing there and back" } },
     { id: "per", label: { zh: "每摆一次，方向只转", en: "Turn in a single swing" } },
+    { id: "his", label: { zh: "他 1879 年在格罗宁根量到", en: "He measured in Groningen, 1879" } },
   ],
   read(s) {
     const ph = physics(s);
@@ -46,11 +47,12 @@ export default {
       full: ph.full === Infinity ? zh("永远不转", "it never turns") : ph.full > 1000 ? zh(`${num(ph.full / 24, 0)} 天`, `${num(ph.full / 24, 0)} days`) : zh(`${num(ph.full, 1)} 小时`, `${num(ph.full, 1)} h`),
       T: num(ph.T, 1) + zh(" 秒", " s"),
       per: num(ph.perSwing, 3) + "°",
+      his: zh(`每小时 ${num(TH.measured_deg_per_h, 2)}°`, `${num(TH.measured_deg_per_h, 2)}° per hour`),
     };
   },
   foot: {
-    zh: "卡末林·昂内斯 1879 年 7 月 10 日在格罗宁根答辩的博士论文，题目是《地球自转的新证明》（1879 年 7 月 11 日《新格罗宁根报》第 1 版）。论文里用的是什么装置，没有查到能核对的资料，所以这里演示的是傅科摆的规律，不是他的装置。规律：摆的方向每小时转 15.04° × sin(纬度)，15.04° 是地球相对恒星每小时转过的角度（一圈 86164 秒）。格罗宁根在北纬 53.22°，每小时转 12.05°，转满一圈 29.9 小时。摆线长短只改变来回一次的时间（2π√(长度 ÷ g)，g 取 9.80665 米每二次方秒，小角度），不改变转的快慢。画出来的摆一直按同一个节奏摆，摆幅画得很大。改时间时方向很快转过去，真实的转动慢得肉眼看不出来。",
-    en: "The doctoral thesis Kamerlingh Onnes defended in Groningen on 10 July 1879 was called 'New proofs of the rotation of the Earth' (Nieuwe Groninger Courant, 11 July 1879, p. 1). No source we could check describes the apparatus he used, so this shows the law of Foucault's pendulum, not his instrument. The law: the direction of the swing turns by 15.04° × sin(latitude) per hour; 15.04° is how far the Earth turns in an hour against the stars (one turn in 86,164 s). Groningen lies at 53.22° N: 12.05° per hour, a full turn in 29.9 h. The length of the wire changes only the time of one swing (2π√(length ÷ g), g = 9.80665 m/s², small swings), not how fast the direction turns. The pendulum drawn always swings at the same pace and much too widely; when the time is changed its direction turns across quickly, while the real turn is too slow to see.",
+    zh: "卡末林·昂内斯 1879 年 7 月 10 日在格罗宁根答辩的博士论文，题目是《地球自转的新证明》（1879 年 7 月 11 日《新格罗宁根报》第 1 版）。论文用的就是傅科摆，只是很短：摆长 1.2 米，15 公斤的铅球，封在抽到十分之一大气压的金属罩里。他测得每小时 12.04 度，理论值 12.03 度（van Delft, <i>Heike Kamerlingh Onnes. Een biografie</i>, 2005, 第 107、115 页，论文原书没有看到）。这里演示的是同一条规律，摆的样子不是照他的装置画的。规律：摆的方向每小时转 15.04° × sin(纬度)，15.04° 是地球相对恒星每小时转过的角度（一圈 86164 秒）。格罗宁根在北纬 53.22°，每小时转 12.05°，转满一圈 29.9 小时。摆线长短只改变来回一次的时间（2π√(长度 ÷ g)，g 取 9.80665 米每二次方秒，小角度），不改变转的快慢。画出来的摆一直按同一个节奏摆，摆幅画得很大。改时间时方向很快转过去，真实的转动慢得肉眼看不出来。",
+    en: "The doctoral thesis Kamerlingh Onnes defended in Groningen on 10 July 1879 was called 'New proofs of the rotation of the Earth' (Nieuwe Groninger Courant, 11 July 1879, p. 1). The thesis did use Foucault's pendulum, a very short one: 1.2 m long, with a 15 kg lead ball, in a metal case pumped down to a tenth of an atmosphere. He measured 12.04° per hour against a theoretical 12.03° (van Delft, <i>Heike Kamerlingh Onnes. Een biografie</i>, 2005, pp. 107, 115; the thesis itself was not seen). This device shows the same law; it is not drawn after his instrument. The law: the direction of the swing turns by 15.04° × sin(latitude) per hour; 15.04° is how far the Earth turns in an hour against the stars (one turn in 86,164 s). Groningen lies at 53.22° N: 12.05° per hour, a full turn in 29.9 h. The length of the wire changes only the time of one swing (2π√(length ÷ g), g = 9.80665 m/s², small swings), not how fast the direction turns. The pendulum drawn always swings at the same pace and much too widely; when the time is changed its direction turns across quickly, while the real turn is too slow to see.",
   },
 
   create(ctx) {

@@ -33,16 +33,16 @@ Model: none. The page shows what the papers printed at that temperature. Where t
 |---|---|---|
 | 0.0013 at 4.3 K; below 0.0001 at 3 K (against solid mercury extrapolated to 0 °C) | **checked** | Comm. 120b, Proc. 13 (1911) p. 1275 |
 | below 3 × 10⁻⁶ Ω at 3 K, "one ten-millionth" | **checked** | Comm. 122b, Proc. 14 (1911) p. 114 |
-| 39.7 Ω at 0 °C (solid, extrapolated) | **text layer** | same paper |
+| 39.7 Ω at 0 °C (solid, extrapolated) | **checked** | same paper |
 | gradual from 4.29 to 4.21 K, very fast from 4.21 to 4.19 K | **checked** | Comm. 124c, Proc. 14 (1911) p. 821 |
 | below 7.6 × 10⁻⁸ | computed | 3 × 10⁻⁶ / 39.7 |
-| tin 3.806 K, and 3.78 K in another run | **checked** (3.806), **text layer** (3.78) | Proc. 16 (1913) pp. 675, 674 |
+| tin 3.806 K, and 3.78 K in another run | **checked** | Proc. 16 (1913) pp. 675, 674 |
 | lead already superconducting in boiling helium; about 6 K estimated | **checked** | Proc. 16 p. 675; Nobel lecture p. 333 |
-| lead still superconducting at 4.29 K | **text layer** | Proc. 16 p. 675 |
+| lead still superconducting at 4.29 K | **checked** | Proc. 16 p. 675 |
 | no bath between 4.3 and 14 K | **checked** | Proc. 16 p. 675 |
-| the bath reaches down to 1.15 K | **text layer** | presentation speech and Nobel lecture |
+| the bath reaches down to 1.15 K (the lecture calls it an estimate) | **checked** | presentation speech (Swedish and German texts); Nobel lecture p. 327 |
 | today: mercury 4.15 K | **modern value** | Webb, Marsiglio, Hirsch, *Physica C* 514 (2015) 17–27, table III |
-| today: tin 3.72 K, lead 7.19 K | **UNVERIFIED** | handbook values |
+| today: tin 3.72 K, lead 7.20 K | **modern value, checked** | B. W. Roberts, *J. Phys. Chem. Ref. Data* 5 (1976) 581, table 1(a), p. 588 |
 | U-tube, leads, meter, needle, the shape of the curve between printed points | **drawn** | |
 
 The lecture (p. 333) says the resistance falls "from 1/500 ... to a millionth part". That 1/500 is larger than the 0.0013 printed for the
@@ -64,8 +64,8 @@ the point, the degrees are an order of magnitude.
 
 | on the page | kind | value and source |
 |---|---|---|
-| liquid air brings the helium to −190 °C | **text layer** | Comm. 108, Proc. 11 (1908) p. 176 |
-| liquid hydrogen under 6 cm of mercury brings it to 15 K | **text layer** | same, pp. 175, 177 |
+| liquid air brings the helium to −190 °C | **checked** | Comm. 108, Proc. 11 (1908) p. 176 |
+| liquid hydrogen under 6 cm (of mercury, not printed) brings it to 15 K | **checked** | same, pp. 175, 177 |
 | 80 to 100 atm before the cock | **checked** | same, p. 180 |
 | boiling point "perhaps ... 4.5 K", density 0.15 | **checked** | same, p. 184 |
 | 7.30 p.m., 60 cm³ left; a few cm³ at 9.40 | **checked** | same, pp. 181, 182 |
@@ -90,7 +90,7 @@ room temperature, 0 below the threshold. The threshold is taken on the applied f
 | 1000 turns of 1/70 mm² lead on an 8 mm tube, layer 1.1 × 1.1 cm, 734 Ω, 10 mH | **checked** | Comm. 140b, Proc. 17 (1914) p. 13 |
 | 0.5 to 0.6 A | **checked** | same, p. 17 |
 | threshold 600 gauss for lead at helium's boiling point | **checked** | Nobel lecture p. 334, footnote |
-| threshold about 1000 gauss for this coil at 1.8 K | **text layer** | Comm. 140b |
+| threshold about 1000 gauss for this coil at 1.8 K | **checked** | Comm. 140b, p. 13 |
 | 100,000 gauss from a 25 cm lead coil | **checked** | Proc. 16 (1913) pp. 685–686, footnote |
 | the Earth's field 0.5 gauss | **modern value** | NOAA NCEI, MagLab |
 | resistance in helium above the threshold | not shown | not printed |
@@ -112,7 +112,7 @@ Model: **computed**. I = I₀ e^(−t/τ), τ = L/R. In helium R is the largest 
 | ring: inner radius 1.2 cm, 0.3 × 0.35 cm; 320 A constant to 1 % for half an hour | **checked** | Comm. 141b, Proc. 17 p. 519 |
 | coil in helium: τ over 73.5 h, R below 3.8 × 10⁻⁸ Ω | computed | 3 h / −ln 0.96 |
 | ring in helium: τ over 49.7 h, R below 2.2 × 10⁻¹³ Ω | computed | 0.5 h / −ln 0.99 |
-| ring: 39 nH | computed | rectangular-section ring formula (Rosa and Grover: **UNVERIFIED** as a citation), checked against the round-wire formula |
+| ring: 39 nH | computed | rectangular-section ring formula (Rosa and Grover, *Bull. Bureau of Standards* 8 (1912) pp. 135–136, **checked**), also checked against the round-wire formula |
 | lead's resistivity 1.76 × 10⁻⁷ Ω·m, so the ring has 1.4 mΩ at room temperature | **INFERRED** | from the coil's own printed numbers |
 | ring, coil, compass angle, dots | **drawn** | |
 
@@ -122,8 +122,9 @@ The 10 % step at the helium refill is counted by the paper as a disturbance, not
 
 A long pendulum over a floor disc. The gold line is the direction of the swing now, the dim one its direction at the start.
 
-Controls: latitude −90…90°; time since the start 0–24 h; length of the wire 2–70 m.
-Readouts: how far the swing has turned and which way; turn per hour; time for a full turn; the time of one swing; the turn in one swing.
+Controls: latitude −90…90°; time since the start 0–24 h; length of the wire 1.2–70 m (1.2 m was his).
+Readouts: how far the swing has turned and which way; turn per hour; time for a full turn; the time of one swing; the turn in one swing;
+what he measured in 1879.
 
 Model: **computed**. The swing turns by 15.04° × sin(latitude) per hour, clockwise seen from above in the north; one swing takes
 2π√(length/g) (small swings).
@@ -131,12 +132,13 @@ Model: **computed**. The swing turns by 15.04° × sin(latitude) per hour, clock
 | on the page | kind | value and source |
 |---|---|---|
 | the thesis title, 10 July 1879, Groningen | **checked** | Nieuwe Groninger Courant, 11 July 1879, p. 1 |
-| the Earth turns once against the stars in 86,164 s | **modern value** | sidereal day 86164.0905 s (**UNVERIFIED** as a citation) |
+| the Earth turns once against the stars in 86,164 s | **modern value** | sidereal day 86164.0905 s, IERS Earth Orientation Center (web text) |
+| the thesis's pendulum: 1.2 m, a 15 kg lead ball, a case pumped to 0.1 atm; measured 12.04° per hour, theory 12.03° | **secondary source** | D. van Delft, *Heike Kamerlingh Onnes. Een biografie* (2005), pp. 107, 115; the thesis itself was not seen; "per hour" is not printed there |
 | g = 9.80665 m/s² | definition | standard gravity |
-| Groningen 53.22° N: 12.05° per hour, a full turn in 29.9 h | computed | latitude **UNVERIFIED** (rounded city-centre value) |
+| Groningen 53.22° N: 12.05° per hour, a full turn in 29.9 h | computed | latitude: geographic reference data (web text); no official Dutch source found |
 | the size and pace of the swing, the speed at which the direction turns across | **drawn** | the real turn is too slow to see |
 
-No checked source describes the apparatus of the thesis. The device shows Foucault's law, not the thesis's instrument.
+The thesis did use Foucault's pendulum. The device shows the same law; it is not drawn after his instrument.
 
 ## Not made
 

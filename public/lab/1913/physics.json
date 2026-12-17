@@ -16,11 +16,11 @@
     "source": "H. Kamerlingh Onnes, 'The liquefaction of helium', Comm. Phys. Lab. Leiden 108, Proc. KNAW 11 (1908) pp.168-185.",
     "precool_air_C": -190,
     "precool_air_source": "p.176: the tube 'which conveys at an initial temperature of - 190 deg the compressed helium which is to be cooled down further' (the liquid-air stage).",
-    "precool_air_status": "TEXT (OCR of p.176; also in the film's physics check CHECK-1913-v01 §4 and the brief's row C09, Proc. 11 p.177 item f)",
+    "precool_air_status": "PAGE (p.176, page check 2026-12-17; the page prints 190 deg with a minus sign and no C)",
     "precool_H2_K": 15,
     "H2_bath_cmHg": 6,
     "precool_H2_source": "p.175: liquid hydrogen 'which evaporating under a pressure of 6 cm. is to cool the compressed helium to 15 deg K. (just above the melting point of hydrogen)'; p.177 item f: 'through the refrigerating tube ... lying in the liquid hydrogen evaporating under a pressure of 6 cm., here the compressed helium is cooled down to 15 deg K; g. and from here in the regenerator coil ... Then it expands through the cock'.",
-    "precool_H2_status": "TEXT (OCR of pp.175, 177); the film's check uses the same 15 K",
+    "precool_H2_status": "PAGE (pp.175 and 177, page check 2026-12-17; '6 cm.' is printed without 'mercury', read as the usual cm of mercury)",
     "helium_p_atm": [
       80,
       100
@@ -80,7 +80,7 @@
     4.3
   ],
   "bath_range_source": "Presentation speech, Th. Nordstrom, 10 Dec 1913 (nobelprize.org text): 'temperatures which lie between 4,3 deg and 1,15 deg from absolute zero'; Nobel lecture: 'The temperature then reached was 1.15 deg K ... the lowest temperature recorded up to that time' (Comm. 119).",
-  "bath_range_status": "TEXT (web text of the speech; lecture PDF text), sources list 2026-10-29 §1.2 and §4",
+  "bath_range_status": "PAGE (lecture p.327: '1.15 deg K according to the law of vapour pressure found. (Of course we can only make an estimate here.'; speech in Swedish and German, Les Prix Nobel en 1913: '4,3 deg ... 1,15 deg'; page check 2026-12-17)",
   "no_cryostat_K": [
     4.3,
     14
@@ -112,7 +112,7 @@
       "printed_fraction": 1e-07,
       "reappears_K": 4.2,
       "source": "Comm. 122b, Proc. KNAW 14 (1911) p.114: 'At 3 deg K. the resistance was found to have fallen below 3 x 10^-6 ohm, that is to one ten-millionth of the value which it would have at 0 deg C.' (solid mercury extrapolated to 0 deg C: 39.7 ohm; the liquid at 0 deg C: 172.7 ohm); on warming the resistance came back at 'slightly more than 4 deg.2 K'.",
-      "status": "PAGE (helper) for the quote; 39.7 and 172.7 ohm TEXT (film physics check CHECK-1913-v01 §5)"
+      "status": "PAGE (helper) for the quote; 39.7 and 172.7 ohm PAGE (p.114, page check 2026-12-17)"
     },
     "november": {
       "gradual_K": [
@@ -144,17 +144,17 @@
       3.78,
       3.806
     ],
-    "tin_source": "p.674 'the disappearance took place suddenly at 3 deg.78 K' (TEXT, at the foot of the page); p.675 'sudden disappearance was observed when the temperature fell to 3 deg.806 K' (PAGE). Two readings, two runs; the lecture p.333 rounds both to 'The transition point of tin lies at 3.8 deg K'.",
+    "tin_source": "p.674 'the disappearance took place suddenly at 3 deg.78 K' (PAGE, page check 2026-12-17); p.675 'sudden disappearance was observed when the temperature fell to 3 deg.806 K' (PAGE). Two readings, two runs; the lecture p.333 rounds both to 'The transition point of tin lies at 3.8 deg K'.",
     "lead_highest_K": 4.29,
-    "lead_source": "p.675: lead 'when it was immersed in liquid helium appeared to be super-conducting, without the necessity of reducing the pressure at which the helium boiled' (PAGE); up to 4.29 K, the warmest this cryostat reached, it stayed superconducting (TEXT); p.682 'the vanishing point for lead lies at about 6 deg K.' (TEXT); lecture p.333 'that of lead probably at 6 deg K' (PAGE).",
+    "lead_source": "p.675: lead 'when it was immersed in liquid helium appeared to be super-conducting, without the necessity of reducing the pressure at which the helium boiled' (PAGE); up to 4.29 K, the warmest this cryostat reached, it stayed superconducting (PAGE, page check 2026-12-17); p.682 'the vanishing point for lead lies at about 6 deg K.' (TEXT); lecture p.333 'that of lead probably at 6 deg K' (PAGE).",
     "lead_estimate_K": 6,
     "status": "as marked in each source line (fact-checker, page check 2026-11-18 N3; six questions 2026-11-18 §5)",
     "modern_K": {
       "Sn": 3.72,
-      "Pb": 7.19
+      "Pb": 7.20
     },
-    "modern_source": "handbook values (Pb 7.19 K is the value the film's blog physics check used, marked [recalled]; Sn 3.72 K likewise from memory).",
-    "modern_status": "UNVERIFIED"
+    "modern_source": "B. W. Roberts, J. Phys. Chem. Ref. Data 5 (1976) 581, table 1(a), p.588: Sn 3.722 +- 0.001 K, Pb 7.196 +- 0.006 K (the same table has mercury 4.154 +- 0.001 K).",
+    "modern_status": "PAGE (page check 2026-12-17)"
   },
   "coil_1914": {
     "source": "Kamerlingh Onnes, 'Further experiments with liquid helium. J. The imitation of an Ampere molecular current or of a permanent magnet by means of a supra-conductor', Comm. 140b, Proc. KNAW 17 (1914) pp.12-20 (meeting of 24 April 1914), and its continuation Comm. 140c, pp.278 ff. (30 May 1914).",
@@ -187,7 +187,7 @@
     },
     "threshold_1_8K_gauss": 1000,
     "threshold_1_8K_source": "140b: 'Finally the threshold value of the magnetic field, below which no resistance is produced in the coil was known: at 1 deg.8 K. it had been found to be about 1000 gauss.'",
-    "threshold_1_8K_status": "TEXT (fact-checker, page check 2026-11-18 N4: the 1914 papers read in the text layer)",
+    "threshold_1_8K_status": "PAGE (Proc. 17 p.13, page check 2026-12-17)",
     "may_run": {
       "ratio_printed": 5e-11,
       "r_cgs_printed": 37,
@@ -244,24 +244,32 @@
     "ring": "a ring of mean radius a and rectangular section: L = mu0 a (ln(8a / g) - 2), g = the geometric mean distance of the section from itself, 0.2235 (h + w) for a rectangle (Rosa and Grover, Bull. Bureau of Standards 8, 1912, the standard tables).",
     "ring_check": "second instrument: the round-wire formula L = mu0 a (ln(8a / r) - 7/4) with a wire of the same cross-section area (the film's blog check A2 uses it for a copper ring).",
     "solenoid_centre": "field at the centre of a thick solenoid (inner radius r1, outer r2, length l, N turns, current I spread evenly over the winding section): B = mu0 N I / (2 (r2 - r1)) ln[(r2 + sqrt(r2^2 + (l/2)^2)) / (r1 + sqrt(r1^2 + (l/2)^2))]. Second instrument in verify_lab.py: the sum of single-turn fields mu0 I r^2 / (2 (r^2 + z^2)^1.5) over a grid of turns.",
-    "status": "MODERN textbook formulas (UNVERIFIED as citations: Rosa and Grover not re-read for this lab); both checked against a second method in verify_lab.py"
+    "status": "MODERN textbook formulas. Ring: Rosa and Grover, Bull. Bureau of Standards 8 (1912) No. 1, p.135 eq. [85] (L = 4 pi a n^2 (log 8a/R - 2) in cm, Maxwell's approximation) and p.136 (R approximately 0.2235 (alpha + beta)): PAGE (page check 2026-12-17). Both formulas checked against a second method in verify_lab.py"
   },
   "pendulum": {
     "sidereal_day_s": 86164.0905,
     "g_m_per_s2": 9.80665,
-    "constants_source": "sidereal day (one turn of the Earth against the stars): IERS conventions value 86164.0905 s, MODERN (not re-read for this lab: UNVERIFIED as a citation); g: standard gravity 9.80665 m/s^2, exact by definition (CGPM 1901). The local g at 52-53 deg N is about 0.1 % larger; the lab uses the standard value.",
+    "constants_source": "sidereal day (one turn of the Earth against the stars): IERS conventions value 86164.0905 s, MODERN, read on the constants page of the IERS Earth Orientation Center, Paris Observatory ('Conventional duration of the sidereal day' 86164.09053083288 s; the same page's stellar day, strictly one turn against the stars, is 86164.098903691 s, 0.008 s longer: no displayed value changes); g: standard gravity 9.80665 m/s^2, exact by definition (CGPM 1901). The local g at 52-53 deg N is about 0.1 % larger; the lab uses the standard value.",
     "status": "MODERN",
     "places": {
       "Groningen": 53.22,
       "Leiden": 52.16
     },
     "places_source": "latitudes in degrees north, modern geography (rounded city-centre values).",
-    "places_status": "UNVERIFIED",
+    "places_status": "MODERN: Groningen agrees with Wikipedia 53.21889 and GeoNames 53.21917 (web text, 2026-12-17); no official Dutch source found. Leiden is used only in verify_lab.py and was not checked",
     "thesis": "'Nieuwe bewijzen voor de aswenteling der aarde' (New proofs of the rotation of the Earth), defended in Groningen on 10 July 1879: Nieuwe Groninger Courant and Het nieuws van den dag, 11 July 1879, p.1 (PAGE, fact-checker, page check 2026-11-18 §3).",
-    "thesis_content_status": "UNVERIFIED: that the thesis is about Foucault's pendulum is how the film draws it (brief row C04: 'a pendulum whose swing plane slowly turns'); no checked document describes the apparatus of the thesis. The lab therefore shows Foucault's law, not his apparatus.",
+    "thesis_apparatus": {
+      "length_m": 1.2,
+      "ball_kg": 15,
+      "case_atm": 0.1,
+      "measured_deg_per_h": 12.04,
+      "theory_deg_per_h": 12.03,
+      "source": "Dirk van Delft, Heike Kamerlingh Onnes. Een biografie (2005), ch. 7, DBNL edition: p.103 (Foucault's pendulum, the subject given by Kirchhoff), pp.107-108 (1.2 m, a lead ball of 15 kg, a metal case pumped to 0.1 atm, knife edges, read with a telescope), p.115 (mean turn 12.04 deg, theory for Groningen 12.03 deg; 'per hour' is not printed, it follows from the values).",
+      "status": "SECONDARY (p.115 on the page image, pp.103-108 in the text layer, page check 2026-12-17); the thesis itself was not seen"
+    },
     "model": "Foucault's pendulum: the swing plane turns (clockwise seen from above in the north) at Omega sin(latitude), Omega = 360 deg per sidereal day = 15.041 deg/h; a full turn takes (sidereal day) / |sin(latitude)|. Period of the swing 2 pi sqrt(length / g) (small swings). The turn on screen is drawn many times faster than real, as the film did.",
     "length_m": [
-      2,
+      1.2,
       70
     ],
     "length_note": "CHOICE: the slider's range"
