@@ -15,6 +15,14 @@ excerpt: "1912 年春天，慕尼黑大学理论物理研究所的两位年轻�
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/FALmb77Yaiw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Spots on a Plate: Max von Laue and X-rays in Crystals | Nobel Physics 1914"></iframe>
 
+**动手玩**：下面四个装置，点一下才开始。先看 1912 年的装置里，底片要放在哪里才照得到斑点，再看普通光栅为什么对 X 射线太粗、晶体又为什么正合适，接着让劳厄的三套圆锥交在一条线上，最后从闪锌矿底片上的一圈斑点算出波长，再用比值去检验它。
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=apparatus&lang=zh" title="1912 年的装置：底片放在哪里，才照出斑点" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=grating&lang=zh" title="光栅：普通光栅对 X 射线太粗，晶体正合适" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=lattice&lang=zh" title="劳厄的三个条件：三套圆锥交在一条线上" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=zincblende&lang=zh" title="闪锌矿的一圈斑点：算出波长，再用比值检验" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

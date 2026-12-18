@@ -15,6 +15,14 @@ excerpt: "In the spring of 1912, two young men at the Institute of Theoretical P
 
 <iframe width="200" height="113" src="https://www.youtube.com/embed/FALmb77Yaiw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Spots on a Plate: Max von Laue and X-rays in Crystals | Nobel Physics 1914"></iframe>
 
+**Try it yourself**: four devices below, each starts when you click it. Where the plate had to stand in the 1912 set-up to catch the spots; why an ordinary grating is far too coarse for X-rays and a crystal just right; Laue's three sets of cones meeting in one line; and one ring of spots on the zinc blende plate, the wavelength it gives and the ratio that tests it.
+
+<style>.lab-embed{margin:0 0 18px}.lab-embed iframe{display:block;width:100%;height:90svh;max-height:860px;min-height:520px;border:0;border-radius:6px;background:#101114}@media (min-width:760px){.lab-embed{width:min(1100px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%)}}</style>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=apparatus&lang=en" title="The 1912 set-up: where the plate must stand to catch the spots" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=grating&lang=en" title="The grating: far too coarse for X-rays, a crystal just right" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=lattice&lang=en" title="Laue's three conditions: three sets of cones meeting in one line" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+<div class="lab-embed"><iframe src="/lab/1914/index.html?d=zincblende&lang=en" title="One ring of zinc blende: a wavelength, and the ratio that tests it" allow="fullscreen" allowfullscreen loading="lazy"></iframe></div>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.
