@@ -11,6 +11,10 @@ seriesOrder: 14
 excerpt: "1912 年春天，慕尼黑大学理论物理研究所的两位年轻人弗里德里希和克尼平，照劳厄的建议，让一束 X 射线穿过一块晶体，晶体后面的底片上出现了一圈圈排得有规律的斑点。这说明 X 射线是波，也说明晶体里的原子真的排成了点阵。"
 ---
 
+**配套视频（YouTube）**：英文原声，可切换中文配音，中英字幕
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/FALmb77Yaiw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Spots on a Plate: Max von Laue and X-rays in Crystals | Nobel Physics 1914"></iframe>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。

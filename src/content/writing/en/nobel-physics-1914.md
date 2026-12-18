@@ -11,6 +11,10 @@ seriesOrder: 14
 excerpt: "In the spring of 1912, two young men at the Institute of Theoretical Physics of the University of Munich, Friedrich and Knipping, following a suggestion by Max von Laue, sent a beam of X-rays through a crystal, and on the plate behind the crystal there appeared rings of regularly arranged spots. This showed that X-rays are waves, and also that the atoms in a crystal really are arranged in a lattice."
 ---
 
+**Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/FALmb77Yaiw?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="Spots on a Plate: Max von Laue and X-rays in Crystals | Nobel Physics 1914"></iframe>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.
