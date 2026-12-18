@@ -116,12 +116,14 @@ those lies in 0.038–0.15. The plate shows directions with |h₁|, |h₂|, h₃
 The measured spots of Tafel II Fig. 5 on the film (cube axes level), the predicted ring and its eight points, the crystal at distance z
 in front of the film, and a small cell model.
 
-Controls: the set of eight spots ((3,5,1) Laue's ring; (5,3,1) the same ring; (2,8,2) Laue's "second order?"; (1,5,1) the next set out,
-indexed here; (2,3,1) the third set, measured and indexed here); the film distance z, 2–6 cm (3.56 cm to start); the lattice model
-(Laue 1912: one ZnS per small cube; today: a face-centred cell with four ZnS).
-Readouts: the ratio of this ring's radius to the (3,5,1) ring, predicted and measured (z drops out: this is the test); the predicted
-radius z tan θ and the measured one; cos θ and θ; the wavelengths along this direction (Laue's a, or today's cell with its series
-λ, λ/2, λ/3 …, starting from twice the indices for mixed odd and even); the cell.
+Controls: the set of eight spots, as Laue indexes them ((3,5,1) Laue's ring, p. 368; (5,3,1) the same ring; (2,8,2) Laue's "second
+order?", p. 368; (2,10,2) 2nd order, λ/a = 0.0370, p. 370; (2,3,1) 1st order, λ/a = 0.1428, p. 372; (2,10,4) 4th order,
+λ/a = 0.0667, p. 371); the film distance z, 2–6 cm (3.56 cm to start); the lattice model (Laue 1912: one ZnS per small cube; today: a
+face-centred cell with four ZnS).
+Readouts: the ratio of this ring's radius to the (3,5,1) ring, predicted against Laue's printed radii (z drops out: this is the test);
+the predicted radius z tan θ, Laue's printed radius and, where the page measured the printed plate itself, that radius too; cos θ and θ;
+the wavelengths along this direction (λ/a = 2h₃/Σh² with Laue's a, or today's cell with its series λ, λ/2, λ/3 …, counted from the
+lowest indices along the direction, so (2,10,2) starts at (1,5,1)'s λ, and starting from twice those indices for mixed odd and even); the cell.
 
 Model: eq. (13), cos θ = 1 − h₃ λ / a, r = z tan θ. The eight points of a set sit at the angles of (±h₁, ±h₂) and (±h₂, ±h₁).
 
@@ -137,10 +139,14 @@ and gives the ratio as its first readout. It never gives 0.309 Å (or any single
 | the second ring from inside: r = 1.25 cm, z = 3.56 cm, tan φ = 0.350, φ = 19°20′, γ = 0.9436 | **checked** | Laue 1912b pp. 366–367 |
 | z = 3.56 cm chosen to fit the rings | **checked** | Laue 1912b p. 366 footnote 1 |
 | (2,8,2): 1 − γ = 0.1111, φ = 27°16′, tan φ = 0.5154, r = 1.84 cm (3.56 × 0.5154 = 1.835) | **checked** | Laue 1912b p. 368 |
-| (3,5) set 1.26 cm (198.6 px at 400 dpi); (1,5) set 1.45 cm | **measured on the plate** | physics check of the film; re-measured here |
-| (2,3) set 2.14 cm | **measured on the plate** (here) | same scan, same spot finder |
-| the indices (1,5,1) and (2,3,1) of the outer two sets | **INFERRED**, **UNVERIFIED** | from their angles to the nearest cube axis (11.3°, 33.7°) and radius; not in any checked document |
-| ratios to (3,5,1): (1,5,1) 1.1543 predicted, 1.1539 measured; (2,3,1) 1.7005 predicted, 1.6972 measured | computed | `verify_lab.py` |
+| (2,10,2): Σh² = 108, λ / a = 4/108 = 0.0370, a ring of 2nd order, the third ring from inside, r = 1.46 cm (theory 3.56 × 0.40792 = 1.452) | **checked** | Laue 1912b p. 370 |
+| paired with it: the innermost ring r = 1.01 cm, (1,7,1) and (5,5,1), Σh² = 51, λ / a = 0.0392; settled at λ / a = 0.0377 | **checked** | Laue 1912b pp. 370–371 (notes only, not an option) |
+| (2,10,2) = 2 × (1,5,1): the same direction and the same spot; read as (1,5,1) it would be a first order of λ / a = 2/27 = 0.0741, a wavelength Laue does not use | computed | |
+| (2,10,4): Σh² = 120, λ / a = 8/120 = 0.0667, 4th order, r = 3.31 cm (theory 3.300) | **checked** | Laue 1912b p. 371 |
+| (2,3,1): Σh² = 14, λ / a = 2/14 = 0.1428 (fourth decimal cut), λ = 4.83 × 10⁻⁹ cm, 1st order, r = 2.12 cm (theory 2.139) | **checked** | Laue 1912b p. 372 |
+| Laue's "order" of these rings is h₃ | computed | from the four rows above |
+| ratios to (3,5,1), predicted against Laue's radii: (2,10,2) 1.1543 against 1.46/1.25 = 1.168; (2,3,1) 1.7005 against 2.12/1.25 = 1.696; (2,10,4) 2.623 against 3.31/1.25 = 2.648 | computed | `verify_lab.py` |
+| on the printed plate here: (3,5,1) set 1.261 cm (198.6 px at 400 dpi), (2,10,2) set 1.455 cm, (2,3,1) set 2.140 cm; ratios 1.154 and 1.697 | **measured on the plate** | the first two also in the film's physics check; secondary to Laue's printed radii |
 | today: a face-centred cubic cell, a₀ = 0.541 nm, four ZnS (0.54095 nm from M = 97.474, ρ = 4.090, N_A) | **modern value** | density from the Wikipedia *Zinc sulfide* page (weak); NBS Circular 539: 0.5406 nm |
 | volume per ZnS: Laue 0.0386 nm³, today 0.0396 nm³ (2.5 % apart) | computed | |
 | fcc: indices all odd or all even | **modern value** | structure rule |
@@ -153,7 +159,6 @@ and gives the ratio as its first readout. It never gives 0.309 Å (or any single
   recomputed).
 - The zinc blende beam at right angles to the plate (FKL p. 317): text layer.
 - Eq. (13), Laue 1912b p. 366, and "only in exceptional cases", FKL p. 307: text layer (eq. (13) is derived again in `verify_lab.py`).
-- The indices (1,5,1) and (2,3,1) of the two outer sets on Fig. 5, and the 2.14 cm radius of the third set: inferred and measured here.
 - The 1 : 1 print scale of the Fig. 5 scan (ratios do not depend on it); the mm scale of the Fig. 1 crop (unknown, drawn).
 - Laue's 1912 view of the primary rays as pulses and the fluorescence question: from the film's physics check only.
 - Today's a₀ from a Wikipedia density (agrees with NBS Circular 539 to 0.07 %).
@@ -174,10 +179,13 @@ and gives the ratio as its first readout. It never gives 0.309 Å (or any single
 
 `python verify_lab.py` reads `physics.json`, recomputes every derived value and ends with `RESULT ALL PASS (0 failures)`. It re-derives
 the cube-axis angle of Fig. 5 and the three sets of eight from the measured spots, the 90° coincidence of Fig. 5 and its absence for
-Fig. 1, a from Laue's inputs, the ring angles and radii, the ratio test, the z that would fit each ring alone, today's a₀ and the volume
+Fig. 1, a from Laue's inputs, the ring angles and radii (Laue's (2,10,2), (2,3,1) and (2,10,4) against his printed radii), the ratio
+test, the z that would fit each ring alone, today's a₀ and the volume
 per ZnS, and the −4 axis of zinc blende on atom positions. It also sweeps the device files for a tube voltage. Its controls (lines
-starting `CTRL ok`, 22 of them) are wrong inputs that must be rejected, among them: a planted "30 kV" the voltage sweep must catch; a
+starting `CTRL ok`, 25 of them) are wrong inputs that must be rejected, among them: a planted "30 kV" the voltage sweep must catch; a
 shadow from the anticathode in place of rays from the crystal; Fig. 5 turned by 30°, 45°, 60° and Fig. 1 turned by 90°, 180°; the sets
 (3,5) and (2,3) swapped; lines per cm read as lines per mm; degrees in place of radians; eq. (13) without its factor 2; each part of
-m = 65.4 + 32 deleted; today's Avogadro number in Laue's arithmetic; the outer sets indexed with h₃ = 2; one ZnS per cell with today's
-numbers; a mixed-parity index allowed in the face-centred cell.
+m = 65.4 + 32 deleted; today's Avogadro number in Laue's arithmetic; (2,10,2) with h₃ = 1 in the λ formula (2/108); the (1,5,1) first order
+λ/a = 0.0741 presented as Laue's; the 1.46 cm ring read as (2,10,4); the third set indexed (2,3,2); one ZnS per cell with today's
+numbers; a mixed-parity index allowed in the face-centred cell; today's series for (2,10,2) taken from the printed indices without reducing
+them to (1,5,1), which drops 0.0401 and 0.0134 nm.

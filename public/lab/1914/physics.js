@@ -310,7 +310,7 @@ export default {
      23
     ]
    },
-   "sets_note": "Which spot belongs to which set of eight: by its angle from the nearest cube axis on the plate (31.0 deg for (3,5), 11.3 deg for (1,5), 33.7 deg for (2,3)) and by its radius; verify_lab.py re-derives this.",
+   "sets_note": "Which spot belongs to which set of eight: by its angle from the nearest cube axis on the plate (31.0 deg for (3,5), 11.3 deg for (1,5), 33.7 deg for (2,3)) and by its radius; verify_lab.py re-derives this. The keys name the angle class only; Laue's indices are in zincblende.laue_rings.",
    "axis_deg": 5.6,
    "axis_note": "the angle of the pattern's cube-axis mirror line from the scan's horizontal, fitted in verify_lab.py; the lab turns the scan by -5.6 deg so the cube axes are level",
    "turn_tolerance": 0.12,
@@ -431,8 +431,52 @@ export default {
    "r151_cm": 1.45,
    "source": "physics check CHECK-1914-v01 lines 43-44, Tafel II Fig. 5 at 400 dpi: the (3,5,1)-type inner eight 'Radius about 198 px at 400 dpi = 1.26 cm', at 31 and 59 deg from the mirror lines; 'the outer eight (about 1.45 cm, 11 deg from the mirror lines ... 22.6 for (1,5)) are a different set'",
    "status": "MEASURED-ON-PLATE (print scale 1:1 INFERRED; the ratio of two radii does not depend on it)",
-   "index_151": "INFERRED here: the outer eight sit at the angles of (1,5); with h3 = 1 the predicted radius at z = 3.56 cm is 1.45 cm, and h3 = 2 would put it near 3.3 cm. The checked documents do not index this set; whether Laue's p.368 table lists (1,5,1) was not read.",
-   "index_231": "INFERRED here, and the radius MEASURED here (same instrument, spots_fig5 set '231'): the third set of eight sits at the angles of (2,3) (33.7 deg from the nearest cube axis). Not in any checked document: UNVERIFIED."
+   "set_names": "The set keys '351', '151', '231' (here and in apparatus.spots_fig5.sets) name the angle class h1:h2 on the plate only. Laue indexes the '151' set as (2,10,2), 2nd order (p.370), and the '231' set as (2,3,1), 1st order (p.372): see laue_rings."
+  },
+  "laue_rings": {
+   "ring_2102": {
+    "h": [
+     2,
+     10,
+     2
+    ],
+    "sum": 108,
+    "lambda_over_a_printed": 0.037,
+    "order": 2,
+    "r_cm_printed": 1.46,
+    "source": "L12b p.370: 'Dazu gehoert als Ring 2. Ordnung der stark ausgebildete 3. Ring von innen (r = 1,46 cm) mit dem achtfachen Punkt | 2 | 10 | 2 | 108 | 4/108 = 0,0370'. Paired there with the inner ring r = 1,01 cm, the points (1,7,1) and (5,5,1), sum 51, lambda/a = 2/51 = 0,0392; p.371 settles on lambda/a = 0,0377.",
+    "status": "PAGE (page-image read of L12b pp.370-371, 2026-12-18, quoted to this lab; not re-read here)",
+    "note": "(2,10,2) = 2 x (1,5,1): the same direction, the same spot (a direction depends only on the index ratios). Read as (1,5,1) it would be a first order of lambda/a = 2/27 = 0.0741, a wavelength Laue does not use."
+   },
+   "ring_231": {
+    "h": [
+     2,
+     3,
+     1
+    ],
+    "sum": 14,
+    "lambda_over_a_printed": 0.1428,
+    "lambda_cm_printed": 4.83e-09,
+    "order": 1,
+    "r_cm_printed": 2.12,
+    "source": "L12b p.372: 'lambda = 0,1428 a = 4,83.10^-9 cm, welche mit dem achtfachen Punkt | 2 | 3 | 1 | 14 | 2/14 = 0,1428 | einen Ring 1. Ordnung (r = 2,12 cm) bildet'. 2/14 = 0.142857: the print cuts the fourth decimal.",
+    "status": "PAGE (page-image read of L12b p.372, 2026-12-18, quoted to this lab; not re-read here)"
+   },
+   "ring_2104": {
+    "h": [
+     2,
+     10,
+     4
+    ],
+    "sum": 120,
+    "lambda_over_a_printed": 0.0667,
+    "order": 4,
+    "r_cm_printed": 3.31,
+    "source": "L12b p.371: (2,10,4), sum 120, lambda/a = 8/120 = 0,0667, a ring of 4th order, r = 3,31 cm.",
+    "status": "PAGE (page-image read of L12b p.371, 2026-12-18, quoted to this lab; not re-read here)",
+    "note": "not among the 24 spots measured on the plate here"
+   },
+   "order_word": "Laue's 'Ordnung' of these rings is h3, the order along the row parallel to the beam."
   },
   "today": {
    "a0_nm": 0.541,
