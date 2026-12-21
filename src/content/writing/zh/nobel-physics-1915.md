@@ -168,7 +168,7 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 他后来回忆，劳厄以为是 X 射线里只有几种特定的波长，所以只在几个方向上出现斑点。他想反过来，挑方向的也许是晶体的结构，而 X 射线本身，可能像白光一样，什么波长都有。
 
-这里的「他」是小布拉格，回忆在他 1922 年的诺贝尔演讲里（第 371–372 页）：「it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light」。
+这里的「他」是小布拉格，回忆在他 1922 年的诺贝尔演讲里（第 371 页）：「it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light」。
 
 1912 年 11 月 11 日，小布拉格的论文在剑桥哲学会宣读。
 

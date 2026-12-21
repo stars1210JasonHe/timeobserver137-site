@@ -168,7 +168,7 @@ Channels still meant particles passing between the atoms. But the younger Bragg 
 
 He later recalled that Laue thought the X-rays contained only a few particular wavelengths, so the spots appeared in only a few directions. He wanted to turn it around: perhaps it was the structure of the crystal that picked the directions, and the X-rays themselves might be like white light, with every wavelength in them.
 
-The "he" here is the younger Bragg. The recollection is in his 1922 Nobel lecture (pp. 371–372): "it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light".
+The "he" here is the younger Bragg. The recollection is in his 1922 Nobel lecture (p. 371): "it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light".
 
 On 11 November 1912, the younger Bragg's paper was read before the Cambridge Philosophical Society.
 
