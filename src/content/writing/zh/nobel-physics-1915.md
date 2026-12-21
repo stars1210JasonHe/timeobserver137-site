@@ -11,6 +11,10 @@ seriesOrder: 15
 excerpt: "1912 年秋天，劳厄的斑点照片传到英国。剑桥的小布拉格把每个斑点看成晶体里一组平面的反射，写下了后来叫作布拉格定律的式子。"
 ---
 
+**配套视频（YouTube）**：英文原声，可切换中文配音，中英字幕
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/juQwAngCHRM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Bottle of Wine at the Front: William and Lawrence Bragg | Nobel Physics 1915"></iframe>
+
 ## 可以动手玩的装置
 
 这一集配了四个可以在网页上玩的装置，页面的顺序是光谱仪、云母、X 射线管、声测。装置里的每个数都写明了出处，看不到出处的设定也标明是页面自己的选择。

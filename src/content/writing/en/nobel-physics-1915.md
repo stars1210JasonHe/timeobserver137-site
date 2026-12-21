@@ -11,6 +11,10 @@ seriesOrder: 15
 excerpt: "In the autumn of 1912, Laue's photograph of the spots reached England. In Cambridge the younger Bragg took each spot to be a reflection from one set of planes in the crystal, and wrote down the formula later called Bragg's law."
 ---
 
+**Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/juQwAngCHRM?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="A Bottle of Wine at the Front: William and Lawrence Bragg | Nobel Physics 1915"></iframe>
+
 ## Apparatus to play with
 
 This episode comes with four pieces of apparatus that can be played with on the web. In page order they are the spectrometer, mica, the X-ray tube and sound ranging. Every number in the apparatus states its source, and any setting whose source cannot be seen is marked as the page's own choice.
