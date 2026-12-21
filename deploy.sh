@@ -170,7 +170,7 @@ echo "    noindex:     $(printf '%s' "$html" | grep -ci 'noindex' || true)   (0 
 
 # Embedded assets: content-type check, with retry on soft-404 (200 text/html).
 echo "==> embedded /content assets (content-type; retries soft-404):"
-printf '%s' "$html" | grep -oE 'src="/content/[^"]*"' | sed 's/src="//;s/"$//' | sort -u | while read -r u; do
+printf '%s' "$html" | { grep -oE 'src="/content/[^"]*"' || true; } | sed 's/src="//;s/"$//' | sort -u | while read -r u; do
   ct=""
   for j in 1 2 3 4; do
     ct=$(curl -s -I -m 20 "$DOMAIN$u" | grep -i '^content-type' | tr -d '\r' | awk '{print $2}')
