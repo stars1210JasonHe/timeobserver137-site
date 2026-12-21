@@ -50,6 +50,10 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 1915 年，第一次世界大战的西线，比利时。英国陆军正在前线建第一个声测站，用声音去找敌人大炮的位置。
 
+![1915 年，第一次世界大战的西线，比利时。英国陆军正在前线建第一个声测站，用声音去找敌人大炮的位置。一个年轻的炮兵军官在这里听到消息，他和父亲一起得了诺贝尔物理学奖。他叫威廉·劳伦斯·布拉格，父亲叫威廉·亨利·布拉格。](/content/images/2026/12/nobel-1915/1915-01-C20.gif)
+
+*图 1　1915 年，第一次世界大战的西线，比利时。英国陆军正在前线建第一个声测站，用声音去找敌人大炮的位置。一个年轻的炮兵军官在这里听到消息，他和父亲一起得了诺贝尔物理学奖。他叫威廉·劳伦斯·布拉格，父亲叫威廉·亨利·布拉格。*
+
 片子开头这两句，出处是小布拉格 1962 年的回忆「Personal Reminiscences」（收在埃瓦尔德编的《Fifty Years of X-Ray Diffraction》，国际晶体学联合会 IUCr 的扫描本第 534 页，Gauss 看了页图）：「It was in 1915, when we were setting up our first Sound Ranging base in Belgium, that I heard of the award of the Nobel Prize to my father and myself.」他先被派去孚日（Vosges）学法军的办法，英军的小分队后来设在「Kemmel Hill just south of Ypres」，伊普尔南边的凯默尔山。在我们读过的文字材料里，只有这篇回忆提到凯默尔山（帝国战争博物馆 Q 108925 那张照片的说明也是凯默尔山），Van der Kloot 2005 年写他和声测的那篇文章全文没有这个词（Notes and Records of the Royal Society 59，pp.273–284，以下简称 VdK）。
 
 一个年轻的炮兵军官在这里听到消息，他和父亲一起得了诺贝尔物理学奖。他叫威廉·劳伦斯·布拉格，父亲叫威廉·亨利·布拉格。
@@ -66,13 +70,25 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 这一年的奖给了这一对父子。下面就叫他们老布拉格和小布拉格。
 
+![这一年的奖给了这一对父子。下面就叫他们老布拉格和小布拉格。](/content/images/2026/12/nobel-1915/1915-02-C21.gif)
+
+*图 2　这一年的奖给了这一对父子。下面就叫他们老布拉格和小布拉格。*
+
 授奖理由的瑞典语原文是「för deras förtjänster om utforskandet av kristallstrukturer medelst röntgenstrålar」，奖由两人各得一半。诺贝尔奖官网的「Nobel Prize facts」页列了得奖的父子，同一年、同一个奖的只有布拉格父子这一对，其余几对都隔着几十年，比如玻尔父子是 1922 年和 1975 年。
 
 小布拉格三年前才从剑桥毕业。他至今还是最年轻的诺贝尔物理学奖得主。
 
+![小布拉格三年前才从剑桥毕业。他至今还是最年轻的诺贝尔物理学奖得主。](/content/images/2026/12/nobel-1915/1915-03-C22.gif)
+
+*图 3　小布拉格三年前才从剑桥毕业。他至今还是最年轻的诺贝尔物理学奖得主。*
+
 诺贝尔基金会 1920 年印的《Les Prix Nobel en 1914–1918》里有小布拉格的小传（archive.org 扫描本，第 102 页），写他 1912 年在剑桥的自然科学荣誉学位考试（Natural Sciences Tripos）里得了一等，Gauss 核过是第二部分，1912 年 6 月。官网 facts 页写「The youngest physics laureate: Nobel Prize in Physics 1915 Lawrence Bragg, Awarded at age 25」。官网生平页那句「the youngest-ever laureate」写于 1960 年代，2014 年 17 岁的马拉拉得了和平奖以后，它只在物理学奖里还成立。
 
 一对父子，怎么会因为同一件事，分到同一个奖呢？
+
+![一对父子，怎么会因为同一件事，分到同一个奖呢？](/content/images/2026/12/nobel-1915/1915-04-C23a.gif)
+
+*图 4　一对父子，怎么会因为同一件事，分到同一个奖呢？*
 
 ## 世界的另一头
 
@@ -90,9 +106,17 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 儿子劳伦斯，也就是小布拉格，在阿德莱德出生，后来又有了弟弟罗伯特。
 
+![儿子劳伦斯，也就是小布拉格，在阿德莱德出生，后来又有了弟弟罗伯特。](/content/images/2026/12/nobel-1915/1915-05-C23b.gif)
+
+*图 5　儿子劳伦斯，也就是小布拉格，在阿德莱德出生，后来又有了弟弟罗伯特。*
+
 小布拉格生于 1890 年 3 月 31 日（小传第 102 页）。罗伯特的生年我们没有一手，从他 1915 年 22 岁推，是 1892 或 1893 年。阿德莱德大学图书馆藏的一张约 1902 年的全家照，John Jenkin 2008 年的传记第 230 页给的名字从左到右是 Willie（就是劳伦斯，坐着）、Gwendoline、Bob（站着）、William。
 
 1896 年，伦琴发现 X 射线才几个月，老布拉格就在阿德莱德大学，当着几位医生的面拍出了 X 射线照片。第一张拍的正是他自己的手。
+
+![1896 年，伦琴发现 X 射线才几个月，他就在阿德莱德大学，当着几位医生的面拍出了 X 射线照片。第一张拍的正是他自己的手。](/content/images/2026/12/nobel-1915/1915-06-R3.gif)
+
+*图 6　1896 年，伦琴发现 X 射线才几个月，他就在阿德莱德大学，当着几位医生的面拍出了 X 射线照片。第一张拍的正是他自己的手。*
 
 伦琴是 1895 年底发现 X 射线的，到 1896 年 5 月是五个月上下。南澳美术馆的一个网页根据当年的报道写道：5 月 29 日星期五晚上，Barbour 把他从英国带来的管子拿到阿德莱德大学的实验室，「The experiments were conducted by Professor Bragg of the University assisted by Mr Barbour, with Mr Rowe processing the negatives. Witnessing the experiment were Doctors Giles, Swift and London. The first experiment was a five-minute exposure of Professor Bragg's hand with a coin under one finger」。在场的医生是三位。同一页说，前一天（5 月 28 日星期四）Barbour 在 Rowe 的帮助下已经拍出过一只手，所以不能说老布拉格是南澳第一个。6 月 17 日他才对公众演示。（原报没有打开，Trove 当时打不开，这几处日期都是转引）
 
@@ -104,6 +128,10 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 他研究镭放出的 α 粒子在空气里能走多远。在他眼里，连 X 射线也是一颗颗飞出去的粒子。
 
+![他研究镭放出的 α 粒子在空气里能走多远。在他眼里，连 X 射线也是一颗颗飞出去的粒子。](/content/images/2026/12/nobel-1915/1915-07-C01.gif)
+
+*图 7　他研究镭放出的 α 粒子在空气里能走多远。在他眼里，连 X 射线也是一颗颗飞出去的粒子。*
+
 直到 1913 年 4 月，老布拉格还没有放下这个看法。那篇父子合写的论文第 436 页说：「These results do not really affect the use of the corpuscular theory of X-rays. … The problem remains to discover how two hypotheses so different in appearance can be so closely linked together.」
 
 1909 年，老布拉格回到英国，在利兹大学当物理教授。小布拉格则进了剑桥的三一学院。
@@ -114,19 +142,35 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 1912 年秋天，劳厄的那张底片传到了英国。上一集讲过，X 射线穿过一块晶体，在底片上留下了许多斑点。当时父子俩都在琢磨它。
 
+![1912 年秋天，劳厄的那张底片传到了英国。上一集讲过，X 射线穿过一块晶体，在底片上留下了许多斑点。当时父子俩都在琢磨它。](/content/images/2026/12/nobel-1915/1915-08-C24.gif)
+
+*图 8　1912 年秋天，劳厄的那张底片传到了英国。上一集讲过，X 射线穿过一块晶体，在底片上留下了许多斑点。当时父子俩都在琢磨它。*
+
 两份 1920 年的小传各说了一句。老布拉格的小传：「In 1912 he was greatly interested in the new work of von Laue, and, in conjunction with his son, W. L. Bragg, who had just completed his course at Cambridge, he began its careful examination. The son made certain very effective suggestions as to the manner in which von Laue's results should be approached and studied」。小布拉格的小传：「In the autumn of that year he commenced his examination of the von Laue phenomena and published his first paper on the subject in the Proceedings of the Cambridge Philosophical Society in November」。
 
 10 月，老布拉格在《自然》杂志上写了一封短信。他说，这些斑点的方向都是晶体原子之间的一条条通道。这是小布拉格指给他看的。
 
+![10 月，老布拉格在《自然》杂志上写了一封短信。他说，这些斑点的方向都是晶体原子之间的一条条通道。这是小布拉格指给他看的。](/content/images/2026/12/nobel-1915/1915-09-C25.gif)
+
+*图 9　10 月，老布拉格在《自然》杂志上写了一封短信。他说，这些斑点的方向都是晶体原子之间的一条条通道。这是小布拉格指给他看的。*
+
 信题为「X-rays and Crystals」，登在《Nature》第 90 卷第 219 页（1912 年 10 月 24 日），落款「Leeds, October 18」。那一句是：「The rule has suggested itself to me as a consequence of an attempt to combine Dr. Laue's theory with a fact which my son pointed out to me, viz. that all the directions of the secondary pencils in this position of the crystal are 'avenues' between the crystal atoms.」
 
 通道，说的还是粒子从原子之间穿过去。而小布拉格想的却是另一回事。
+
+![通道，说的还是粒子从原子之间穿过去。而小布拉格想的却是另一回事。他后来回忆，劳厄以为是 X 射线里只有几种特定的波长，所以只在几个方向上出现斑点。他想反过来，挑方向的也许是晶体的结构，而 X 射线本身，可能像白光一样，什么波长都有。](/content/images/2026/12/nobel-1915/1915-10-C02.gif)
+
+*图 10　通道，说的还是粒子从原子之间穿过去。而小布拉格想的却是另一回事。他后来回忆，劳厄以为是 X 射线里只有几种特定的波长，所以只在几个方向上出现斑点。他想反过来，挑方向的也许是晶体的结构，而 X 射线本身，可能像白光一样，什么波长都有。*
 
 他后来回忆，劳厄以为是 X 射线里只有几种特定的波长，所以只在几个方向上出现斑点。他想反过来，挑方向的也许是晶体的结构，而 X 射线本身，可能像白光一样，什么波长都有。
 
 这里的「他」是小布拉格，回忆在他 1922 年的诺贝尔演讲里（第 371–372 页）：「it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light」。
 
 1912 年 11 月 11 日，小布拉格的论文在剑桥哲学会宣读。
+
+![1912 年 11 月 11 日，小布拉格的论文在剑桥哲学会宣读。小布拉格在论文里提议，把每个斑点都看成 X 射线在晶体里某一组平面上的反射。这些平面一层叠一层，间距相等。相邻两层反射回来的波，前后差着同样长的一段路。所以在一个角度上，一组平面只把波长合适的那几种反射出去。斑点出现在哪些方向，看的是晶体里有哪些平面、朝着哪边，挑方向的是晶体。](/content/images/2026/12/nobel-1915/1915-11-C26.gif)
+
+*图 11　1912 年 11 月 11 日，小布拉格的论文在剑桥哲学会宣读。小布拉格在论文里提议，把每个斑点都看成 X 射线在晶体里某一组平面上的反射。这些平面一层叠一层，间距相等。相邻两层反射回来的波，前后差着同样长的一段路。所以在一个角度上，一组平面只把波长合适的那几种反射出去。斑点出现在哪些方向，看的是晶体里有哪些平面、朝着哪边，挑方向的是晶体。*
 
 论文题为「The Diffraction of Short Electromagnetic Waves by a Crystal」，登在《Proceedings of the Cambridge Philosophical Society》第 17 卷第 43–57 页，由 J. J. 汤姆孙代为提交。学会第 301 页的会议记录写，那天的会在卡文迪什实验室开，汤姆孙主持，这篇是第 4 项。全文唯一的致谢在第 57 页，谢的是波普：「In conclusion, I wish to thank Professor Pope for his kind help and advice on the subject of crystal structure.」没有谢父亲，也没有谢威尔逊。从第 57 页本身看不出更多意思。
 
@@ -138,13 +182,25 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 同一页上，第一次印出了一个公式，把波长、平面的间距和角度连在了一起。这就是后来的布拉格定律。它的样子和今天课本上的不太一样，推导那一段再讲。
 
+![同一页上，第一次印出了一个公式，把波长、平面的间距和角度连在了一起。这就是后来的布拉格定律。它的样子和今天课本上的不太一样，推导那一段再讲。](/content/images/2026/12/nobel-1915/1915-12-C27.gif)
+
+*图 12　同一页上，第一次印出了一个公式，把波长、平面的间距和角度连在了一起。这就是后来的布拉格定律。它的样子和今天课本上的不太一样，推导那一段再讲。*
+
 第 46 页第 19–22 行：「The pulses in the train follow each other at intervals of 2d cos θ, where θ is the angle of incidence of the primary rays on the plane, d is the shortest distance between successive identical planes in the crystal.」第 27 行接着写，这一串脉冲可以分解成「a series of wave-lengths λ, λ/2, λ/3, λ/4 etc. where λ = 2d cos θ」。这里的 θ 是入射角，从晶面的垂线量起，式子里也没有整数 n。
 
 小布拉格还发现，劳厄给闪锌矿设想的排法不对。照英国化学家波普和巴洛的理论，原子除了在立方体的每个角上，每个面的中心还有一个，这样斑点才对得上。
 
+![小布拉格还发现，劳厄给闪锌矿设想的排法不对。照英国化学家波普和巴洛的理论，原子除了在立方体的每个角上，每个面的中心还有一个，这样斑点才对得上。](/content/images/2026/12/nobel-1915/1915-13-C03.gif)
+
+*图 13　小布拉格还发现，劳厄给闪锌矿设想的排法不对。照英国化学家波普和巴洛的理论，原子除了在立方体的每个角上，每个面的中心还有一个，这样斑点才对得上。*
+
 第 47 页：「Laue considers that the molecules of zinc-blende are arranged at the corners of cubes … According to the theory of Pope and Barlow this is not the most probable arrangement.」他的排法是「a cube with an atom at each corner and one at the centre of each cube face」，今天叫面心立方，这个词他当时没有用。
 
 到了 11 月底，老布拉格又在《自然》上写道，我儿子提出了一个理论，可以算出所有斑点的位置。
+
+![到了 11 月底，老布拉格又在《自然》上写道，我儿子提出了一个理论，可以算出所有斑点的位置。他还写了一句，现在的问题，不是在 X 射线的两种理论里选一个，而是要找一个兼有两者本事的理论。](/content/images/2026/12/nobel-1915/1915-14-C28.gif)
+
+*图 14　到了 11 月底，老布拉格又在《自然》上写道，我儿子提出了一个理论，可以算出所有斑点的位置。他还写了一句，现在的问题，不是在 X 射线的两种理论里选一个，而是要找一个兼有两者本事的理论。*
 
 《Nature》第 90 卷第 360–361 页（1912 年 11 月 28 日）：「In a paper read recently before the Cambridge Philosophical Society my son has given a theory which makes it possible to calculate the positions of the spots for all dispositions of crystal and photographic plate.」
 
@@ -154,9 +210,17 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 12 月，小布拉格又在《自然》上报告，威尔逊建议试试云母这种一片片剥得开的晶体。
 
+![12 月，小布拉格又在《自然》上报告，威尔逊建议试试云母这种一片片剥得开的晶体。](/content/images/2026/12/nobel-1915/1915-15-C29a.gif)
+
+*图 15　12 月，小布拉格又在《自然》上报告，威尔逊建议试试云母这种一片片剥得开的晶体。*
+
 信题为「The Specular Reflection of X-rays」，《Nature》第 90 卷第 410 页（1912 年 12 月 12 日），落款卡文迪什实验室：「it was suggested to me by Mr. C. T. R. Wilson that crystals with very distinct cleavage planes, such as mica, might possibly show strong specular reflection of the rays.」射线「was allowed to fall at an angle of incidence of 80° on a slip of mica about one millimetre thick」。入射角 80 度是从垂线量的，换成和云母面的夹角是 10 度。
 
 一束 X 射线斜着照上去，真的像光照到镜子上一样，被反射了回来。
+
+![一束 X 射线斜着照上去，真的像光照到镜子上一样，被反射了回来。反射是有了。](/content/images/2026/12/nobel-1915/1915-16-R2.gif)
+
+*图 16　一束 X 射线斜着照上去，真的像光照到镜子上一样，被反射了回来。反射是有了。*
 
 同一封信还写，改变角度和距离，「the laws of reflection were obeyed」，在底片前加 1 毫米铝片，反射的射线弱了很多（Abel 为装置页读的页图）。
 
@@ -164,11 +228,23 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 它是不是也像镜子一样呢？到底又有多强呢？
 
+![它是不是也像镜子一样呢？到底又有多强呢？](/content/images/2026/12/nobel-1915/1915-17-C29b.gif)
+
+*图 17　它是不是也像镜子一样呢？到底又有多强呢？*
+
 ## 光谱仪
 
 可照相底片只拍得下斑点在哪里，每个斑点有多强，很难量准。
 
+![可照相底片只拍得下斑点在哪里，每个斑点有多强，很难量准。](/content/images/2026/12/nobel-1915/1915-18-C36.gif)
+
+*图 18　可照相底片只拍得下斑点在哪里，每个斑点有多强，很难量准。*
+
 老布拉格在利兹换了一个办法。
+
+![老布拉格在利兹换了一个办法。他把光学里的分光计改了一下，原来看光的望远镜，换成一个电离室。X 射线从晶体上反射出来，进到电离室里，让里面的气体导电，电流越大，反射越强。](/content/images/2026/12/nobel-1915/1915-19-R1.gif)
+
+*图 19　老布拉格在利兹换了一个办法。他把光学里的分光计改了一下，原来看光的望远镜，换成一个电离室。X 射线从晶体上反射出来，进到电离室里，让里面的气体导电，电流越大，反射越强。*
 
 1913 年 4 月那篇论文第 428 页这样写这台光谱仪：「we have used an apparatus resembling a spectrometer in form, an ionisation chamber taking the place of the telescope. The collimator is replaced by a lead block pierced by a hole which can be stopped down to slits of various widths. The revolving table in the centre carries the crystal. The ionisation chamber is tubular, 15 cm. long and 5 cm. in diameter」，电离室里充的是二氧化硫，为的是让电流大一些。实物在伦敦科学博物馆，藏品号 1926-1021，皇家研究院寄存，年代写「1910-1926」，制作者写「Unknown maker」。常说的「光谱仪是 C. H. Jenkinson 1913 年做的」，博物馆的记录和 1915 年的书里都没有他的名字。
 
@@ -176,19 +252,39 @@ X 射线管：剖开的管子，阴极射线打在斜放的靶上，靶发出的
 
 慢慢转动晶体，电流大多数时候很小。只有转到几个特定的角度，电流会突然变大。
 
+![慢慢转动晶体，电流大多数时候很小。只有转到几个特定的角度，电流会突然变大。](/content/images/2026/12/nobel-1915/1915-20-C04.gif)
+
+*图 20　慢慢转动晶体，电流大多数时候很小。只有转到几个特定的角度，电流会突然变大。*
+
 这条曲线印在 4 月论文第 431 页的图 3，曲线 I 是岩盐立方体的面，三个尖峰是铂的三条线。同一页的图 2 是黄铁矿，不是岩盐。
 
 1913 年 4 月，父子署名的论文说，最先出现的那三个尖峰，是三种单一波长的射线。
+
+![1913 年 4 月，父子署名的论文说，最先出现的那三个尖峰，是三种单一波长的射线。](/content/images/2026/12/nobel-1915/1915-21-C04p_a.gif)
+
+*图 21　1913 年 4 月，父子署名的论文说，最先出现的那三个尖峰，是三种单一波长的射线。*
 
 论文题为「The Reflection of X-rays by Crystals」，《Proceedings of the Royal Society A》第 88 卷第 428–438 页，4 月 7 日收到，4 月 17 日宣读。第 436 页：「The three peaks A, B, and C represent three sets of homogeneous rays. Rays of a definite quality are reflected from a crystal when, and only when, the crystal is set at the right angle. This is really an alternative way of stating the original deduction of Laue.」
 
 那年夏天他们写明，这几种射线是 X 射线管里的铂靶发出的。
 
+![那年夏天他们写明，这几种射线是 X 射线管里的铂靶发出的。](/content/images/2026/12/nobel-1915/1915-22-C04p_b.gif)
+
+*图 22　那年夏天他们写明，这几种射线是 X 射线管里的铂靶发出的。*
+
 1913 年 7 月 30 日收到的金刚石论文第 277–278 页，把「the commonly used bulb which contains a platinum anticathode」发出的射线分成两种：各种波长都有的「heterogeneous rays」，和靶的金属自己的「characteristic radiations」。
 
 X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电流，来自各种波长都有的那一大片。转到哪个角度，晶体就从这一大片里反射出合适的那一种波长。尖峰是叠在上面的几种特别强的单一波长。所以小布拉格说的像白光，和这三个尖峰并不矛盾。
 
+![X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电流，来自各种波长都有的那一大片。转到哪个角度，晶体就从这一大片里反射出合适的那一种波长。尖峰是叠在上面的几种特别强的单一波长。所以小布拉格说的像白光，和这三个尖峰并不矛盾。](/content/images/2026/12/nobel-1915/1915-23-C04b.gif)
+
+*图 23　X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电流，来自各种波长都有的那一大片。转到哪个角度，晶体就从这一大片里反射出合适的那一种波长。尖峰是叠在上面的几种特别强的单一波长。所以小布拉格说的像白光，和这三个尖峰并不矛盾。*
+
 4 月那篇论文里还写，对单一颜色的光和单一波长的 X 射线来说，除了波长，没有别的不同。
+
+![4 月那篇论文里还写，对单一颜色的光和单一波长的 X 射线来说，除了波长，没有别的不同。](/content/images/2026/12/nobel-1915/1915-24-C30.gif)
+
+*图 24　4 月那篇论文里还写，对单一颜色的光和单一波长的 X 射线来说，除了波长，没有别的不同。*
 
 第 436 页原话：「In the application of electromagnetic theory to monochromatic light on the one hand, and to homogeneous X-rays on the other, there is no difference to be considered beyond that of wave-length.」
 
@@ -202,6 +298,10 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 
 小布拉格在剑桥用照相底片研究岩盐，也就是氯化钠。1913 年他写道，在氯化钠里，每个钠原子周围有六个氯原子，离它一样近，它可以和其中任何一个配成一个分子。
 
+![小布拉格在剑桥用照相底片研究岩盐，也就是氯化钠。1913 年他写道，在氯化钠里，每个钠原子周围有六个氯原子，离它一样近，它可以和其中任何一个配成一个分子。也就是说，晶体里并没有一个个的氯化钠分子。诺贝尔委员会后来的说明里写，晶体是由原子组成的点阵，而不是像一直以来想象的那样，由分子组成。上一集里，劳厄说布拉格父子大胆猜对的氯化钠结构，就是这一个。](/content/images/2026/12/nobel-1915/1915-25-C05.gif)
+
+*图 25　小布拉格在剑桥用照相底片研究岩盐，也就是氯化钠。1913 年他写道，在氯化钠里，每个钠原子周围有六个氯原子，离它一样近，它可以和其中任何一个配成一个分子。也就是说，晶体里并没有一个个的氯化钠分子。诺贝尔委员会后来的说明里写，晶体是由原子组成的点阵，而不是像一直以来想象的那样，由分子组成。上一集里，劳厄说布拉格父子大胆猜对的氯化钠结构，就是这一个。*
+
 论文是「The Structure of Some Crystals as Indicated by their Diffraction of X-rays」，《Proceedings of the Royal Society A》第 89 卷第 248–277 页。第 276 页的摘要（Gauss 看了页图）：「in sodium chloride the sodium atom has six neighbouring chlorine atoms equally close with which it might pair off to form a molecule of NaCl.」小布拉格 1962 年回忆，是波普的帮助和威尔逊的影响让他去分析氯化钠和氯化钾，晶体是波普从德国弄来的。
 
 也就是说，晶体里并没有一个个的氯化钠分子。诺贝尔委员会后来的说明里写，晶体是由原子组成的点阵，而不是像一直以来想象的那样，由分子组成。
@@ -211,6 +311,10 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 上一集里，劳厄说布拉格父子大胆猜对的氯化钠结构，就是这一个。
 
 同年夏天，父子俩又算出了金刚石的结构。每个碳原子都有四个邻居，距离都是零点一五二纳米。他们写道，把立方体和坐标轴都拿掉，剩下的只有一个长度和四个方向。
+
+![同年夏天，父子俩又算出了金刚石的结构。每个碳原子都有四个邻居，距离都是零点一五二纳米。他们写道，把立方体和坐标轴都拿掉，剩下的只有一个长度和四个方向。可一个反射角，怎么就能变成 X 射线的波长，又怎么变成原子之间的距离？](/content/images/2026/12/nobel-1915/1915-26-C06.gif)
+
+*图 26　同年夏天，父子俩又算出了金刚石的结构。每个碳原子都有四个邻居，距离都是零点一五二纳米。他们写道，把立方体和坐标轴都拿掉，剩下的只有一个长度和四个方向。可一个反射角，怎么就能变成 X 射线的波长，又怎么变成原子之间的距离？*
 
 金刚石论文第 283 页：「Every carbon atom, as may be seen from fig. 5, has four neighbours at distances from it equal to a√3/2 = 1·522 × 10⁻⁸ cm.」下面几行：「We may take away all the structure of cubes and rectangular axes, and leave only a design into which no elements enter but one length and four directions equally inclined to each other.」1.522 × 10⁻⁸ 厘米就是 0.152 纳米。论文里的 a 是八个小立方体里一个的边长，不是整个立方体的边长（Abel）。
 
@@ -222,17 +326,41 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 
 讲推导之前，先把要用到的四样东西说清楚。
 
+![讲推导之前，先把要用到的四样东西说清楚。](/content/images/2026/12/nobel-1915/1915-27-C07q.gif)
+
+*图 27　讲推导之前，先把要用到的四样东西说清楚。*
+
 第一个，加强。1914 那一集讲过，两束波走到同一点，路程差正好是整数个波长，就互相加强，差半个波长，就互相抵消。
+
+![第一个，加强。1914 那一集讲过，两束波走到同一点，路程差正好是整数个波长，就互相加强，差半个波长，就互相抵消。](/content/images/2026/12/nobel-1915/1915-28-C07.gif)
+
+*图 28　第一个，加强。1914 那一集讲过，两束波走到同一点，路程差正好是整数个波长，就互相加强，差半个波长，就互相抵消。*
 
 第二个，晶面。晶体里的原子排得整整齐齐，可以看成一层层互相平行的平面。同一块晶体，可以有很多组这样的平面，方向不同，相邻两层之间的距离也不同。这个距离叫作晶面的间距。
 
+![第二个，晶面。晶体里的原子排得整整齐齐，可以看成一层层互相平行的平面。同一块晶体，可以有很多组这样的平面，方向不同，相邻两层之间的距离也不同。这个距离叫作晶面的间距。](/content/images/2026/12/nobel-1915/1915-29-C08.gif)
+
+*图 29　第二个，晶面。晶体里的原子排得整整齐齐，可以看成一层层互相平行的平面。同一块晶体，可以有很多组这样的平面，方向不同，相邻两层之间的距离也不同。这个距离叫作晶面的间距。*
+
 第三个，角度。这一集说的角是射线和晶面之间的夹角，叫掠射角。射线进来和出去，跟晶面的夹角一样大，所以它一共拐过的角度，是掠射角的两倍。1914 那一集量的是这个拐过的角。
 
+![第三个，角度。这一集说的角是射线和晶面之间的夹角，叫掠射角。射线进来和出去，跟晶面的夹角一样大，所以它一共拐过的角度，是掠射角的两倍。1914 那一集量的是这个拐过的角。](/content/images/2026/12/nobel-1915/1915-30-C09.gif)
+
+*图 30　第三个，角度。这一集说的角是射线和晶面之间的夹角，叫掠射角。射线进来和出去，跟晶面的夹角一样大，所以它一共拐过的角度，是掠射角的两倍。1914 那一集量的是这个拐过的角。*
+
 第四个，质量。一块东西的质量，等于它的体积乘上密度。一个分子的质量，差不多等于它的分子量乘上一个氢原子的质量。比如水的分子量差不多是十八，一个水分子就差不多有十八个氢原子那么重。
+
+![第四个，质量。一块东西的质量，等于它的体积乘上密度。一个分子的质量，差不多等于它的分子量乘上一个氢原子的质量。比如水的分子量差不多是十八，一个水分子就差不多有十八个氢原子那么重。](/content/images/2026/12/nobel-1915/1915-31-C10.gif)
+
+*图 31　第四个，质量。一块东西的质量，等于它的体积乘上密度。一个分子的质量，差不多等于它的分子量乘上一个氢原子的质量。比如水的分子量差不多是十八，一个水分子就差不多有十八个氢原子那么重。*
 
 ### 两层晶面
 
 先看两层晶面。两束射线平行地射进来，一束在上层反射，一束在下层反射。下面那束要多走一段路，先多走一段进去，再多走一段出来。
+
+![先看两层晶面。两束射线平行地射进来，一束在上层反射，一束在下层反射。下面那束要多走一段路，先多走一段进去，再多走一段出来。每一段的长度是晶面间距乘上掠射角的正弦。所以多走的路，是两倍的间距乘上掠射角的正弦。多走的路正好是整数个波长，从每一层反射回来的波就互相加强。波长乘上这个整数，等于两倍的间距乘上掠射角的正弦。这就是布拉格定律，1913 年 4 月的论文里，已经写成了今天的样子。](/content/images/2026/12/nobel-1915/1915-32-C11.gif)
+
+*图 32　先看两层晶面。两束射线平行地射进来，一束在上层反射，一束在下层反射。下面那束要多走一段路，先多走一段进去，再多走一段出来。每一段的长度是晶面间距乘上掠射角的正弦。所以多走的路，是两倍的间距乘上掠射角的正弦。多走的路正好是整数个波长，从每一层反射回来的波就互相加强。波长乘上这个整数，等于两倍的间距乘上掠射角的正弦。这就是布拉格定律，1913 年 4 月的论文里，已经写成了今天的样子。*
 
 每一段的长度是晶面间距乘上掠射角的正弦。所以多走的路，是两倍的间距乘上掠射角的正弦。
 
@@ -240,21 +368,45 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 
 一面镜子在什么角度都能反射。晶体对一种波长的 X 射线，却只在几个特定的角度上反射，因为只有在这些角度上，一层层反射回来的波才步调一致。光谱仪上那几个尖峰，就是这样来的。
 
+![一面镜子在什么角度都能反射。晶体对一种波长的 X 射线，却只在几个特定的角度上反射，因为只有在这些角度上，一层层反射回来的波才步调一致。光谱仪上那几个尖峰，就是这样来的。](/content/images/2026/12/nobel-1915/1915-33-C12.gif)
+
+*图 33　一面镜子在什么角度都能反射。晶体对一种波长的 X 射线，却只在几个特定的角度上反射，因为只有在这些角度上，一层层反射回来的波才步调一致。光谱仪上那几个尖峰，就是这样来的。*
+
 1912 年那篇论文里印的是余弦，角是从晶面的垂线量起的，也没有那个整数。那个角和掠射角加起来正好是直角，所以说的是同一条定律。小布拉格不写整数，因为他说的是同一个角度上反射出来的一串波长，λ、λ/2、λ/3，一直下去。今天的写法里，这一串就是 n 等于一、二、三。同一个式子，两种看法。波长固定，n 给出几个角度。角度固定，n 给出一串波长。
 
+![1912 年那篇论文里印的是余弦，角是从晶面的垂线量起的，也没有那个整数。那个角和掠射角加起来正好是直角，所以说的是同一条定律。他不写整数，因为他说的是同一个角度上反射出来的一串波长，λ、λ/2、λ/3，一直下去。今天的写法里，这一串就是 n 等于一、二、三。同一个式子，两种看法。波长固定，n 给出几个角度。角度固定，n 给出一串波长。](/content/images/2026/12/nobel-1915/1915-34-C13.gif)
+
+*图 34　1912 年那篇论文里印的是余弦，角是从晶面的垂线量起的，也没有那个整数。那个角和掠射角加起来正好是直角，所以说的是同一条定律。他不写整数，因为他说的是同一个角度上反射出来的一串波长，λ、λ/2、λ/3，一直下去。今天的写法里，这一串就是 n 等于一、二、三。同一个式子，两种看法。波长固定，n 给出几个角度。角度固定，n 给出一串波长。*
+
 小布拉格后来在诺贝尔演讲里说，把衍射看成反射，没有用到劳厄的数学里没有的新原理。
+
+![他后来在诺贝尔演讲里说，把衍射看成反射，没有用到劳厄的数学里没有的新原理。](/content/images/2026/12/nobel-1915/1915-35-C31a.gif)
+
+*图 35　他后来在诺贝尔演讲里说，把衍射看成反射，没有用到劳厄的数学里没有的新原理。*
 
 老布拉格没有作诺贝尔演讲。原话在第 372 页：「To regard the diffraction as a reflexion of the X-rays involved no new principle that was not already contained in von Laue's mathematical treatment.」
 
 上一集讲过，劳厄要三个方向的条件同时满足，才定得下一个斑点。换成反射，射线反射出去的方向已经定了，一组晶面只剩一个条件，角度对上就行。
 
+![上一集讲过，劳厄要三个方向的条件同时满足，才定得下一个斑点。换成反射，射线反射出去的方向已经定了，一组晶面只剩一个条件，角度对上就行。](/content/images/2026/12/nobel-1915/1915-36-C13b.gif)
+
+*图 36　上一集讲过，劳厄要三个方向的条件同时满足，才定得下一个斑点。换成反射，射线反射出去的方向已经定了，一组晶面只剩一个条件，角度对上就行。*
+
 1913 年的索尔维会议上，劳厄说，布拉格父子的看法和他的理论原则上是一回事。老布拉格说，劳厄完全正确，反射的说法只是更容易懂，也更好用。
+
+![1913 年的索尔维会议上，劳厄说，布拉格父子的看法和他的理论原则上是一回事。老布拉格说，劳厄完全正确，反射的说法只是更容易懂，也更好用。](/content/images/2026/12/nobel-1915/1915-37-C31b.gif)
+
+*图 37　1913 年的索尔维会议上，劳厄说，布拉格父子的看法和他的理论原则上是一回事。老布拉格说，劳厄完全正确，反射的说法只是更容易懂，也更好用。*
 
 会议文集《La structure de la matière》（1921 年出版）第 123 页：「Le professeur Laue fait observer que la façon dont MM. Bragg considèrent les phénomènes est identique, en principe, à la théorie qu'il a défendue dès le début. M. Bragg. — M. Laue a parfaitement raison. La seule prétention de la méthode d'interprétation par réflexion est la facilité avec laquelle elle peut être comprise et employée.」这里答话的 M. Bragg 是老布拉格：会议成员名单里只有「W.-H. Bragg, de Leeds」，同一页上一段他用第三人称提到儿子的论文「un Mémoire de W.-Lawrence Bragg」。这一页是老布拉格「La réflexion des rayons X et le spectromètre à rayons X」那份报告后面的讨论（Gauss 看了页图）。
 
 ### 岩盐的一个算例
 
 要从量到的角度算出波长，还缺一样东西，晶面的间距。在岩盐里，钠和氯一个挨一个地交替排开，每个原子各占一个小立方体，边长就是和立方体的面平行的那组晶面的间距。
+
+![要从量到的角度算出波长，还缺一样东西，晶面的间距。在岩盐里，钠和氯一个挨一个地交替排开，每个原子各占一个小立方体，边长就是和立方体的面平行的那组晶面的间距。一个钠加一个氯，占两个小立方体。用岩盐的密度乘上这个体积，应该等于一个氯化钠的质量。晶体里没有分子，可一钠一氯这一对，照分子量算，质量是五十八点五乘上一个氢原子的质量。他用的氢原子质量是一点六四乘十的负二十四次方克。这样算出来，晶面的间距大约是零点二八二纳米。光谱仪上中间那个尖峰，在岩盐立方体的面上，掠射角大约是十一点四度。代进布拉格定律，取 n 等于一，X 射线的波长大约是零点一一纳米。](/content/images/2026/12/nobel-1915/1915-38-C14.gif)
+
+*图 38　要从量到的角度算出波长，还缺一样东西，晶面的间距。在岩盐里，钠和氯一个挨一个地交替排开，每个原子各占一个小立方体，边长就是和立方体的面平行的那组晶面的间距。一个钠加一个氯，占两个小立方体。用岩盐的密度乘上这个体积，应该等于一个氯化钠的质量。晶体里没有分子，可一钠一氯这一对，照分子量算，质量是五十八点五乘上一个氢原子的质量。他用的氢原子质量是一点六四乘十的负二十四次方克。这样算出来，晶面的间距大约是零点二八二纳米。光谱仪上中间那个尖峰，在岩盐立方体的面上，掠射角大约是十一点四度。代进布拉格定律，取 n 等于一，X 射线的波长大约是零点一一纳米。*
 
 一个钠加一个氯，占两个小立方体。用岩盐的密度乘上这个体积，应该等于一个氯化钠的质量。
 
@@ -272,6 +424,10 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 
 这个数也不是一次就算对的。1913 年 4 月的论文里，他们先算出零点一七八纳米，又在同一页上说，也可能要减一半，是零点零八九纳米。
 
+![这个数也不是一次就算对的。1913 年 4 月的论文里，他们先算出零点一七八纳米，又在同一页上说，也可能要减一半，是零点零八九纳米。等小布拉格弄清了岩盐里原子到底怎么排，才定在零点一一纳米。](/content/images/2026/12/nobel-1915/1915-39-C32.gif)
+
+*图 39　这个数也不是一次就算对的。1913 年 4 月的论文里，他们先算出零点一七八纳米，又在同一页上说，也可能要减一半，是零点零八九纳米。等小布拉格弄清了岩盐里原子到底怎么排，才定在零点一一纳米。*
+
 4 月论文第 437 页用的是同一个氢原子质量 1.64 × 10⁻²⁴ 克和密度 2.17，算出 a = 4.45 × 10⁻⁸ 厘米，「λ = 2a sin θ = 1·78 × 10⁻⁸ for the peak B」，又写，如果奇数级的谱真是因为某种原因看不见，「we must halve the first estimate」，就是 0.89 × 10⁻⁸ 厘米。Abel 的解释：4 月他们还不知道该取哪一种间距，是两层在各方面都一样的平面之间的距离，还是相邻两层之间的距离，前者得 1.78，后者得 0.89。
 
 等小布拉格弄清了岩盐里原子到底怎么排，才定在零点一一纳米。
@@ -279,6 +435,10 @@ X 射线管发出的，两样都有。尖峰底下那片一直不为零的小电
 4 月的算法把钠和氯当成一样的点，每个点一个原子。小布拉格 6 月的排法是钠和氯在简单立方上交替，每个原子占 d³，一钠一氯占 2d³，那个 2 就是这么来的。密度一样、同样 2d³ 里的质量变成两倍，间距就变大 2 的立方根倍，也就是 1.26 倍（Abel）。老布拉格 1913 年 6 月的一篇论文（《Proceedings of the Royal Society A》第 89 卷第 246 页）也写了这一步：「2 × 2·81 × 10⁻⁸ × 0·196 = 1·10 × 10⁻⁸」，那里取的角是 11.3 度，密度 2.15（Gauss 看了页图）。从 4 月的 0.89 到 6 月的 1.10 是 1.236 倍：排法让它大 26 %，角度让它小 2 %，密度只差 0.3 %（Abel）。
 
 波长定了，再量别的晶体的反射角，就能反过来算出它们的晶面间距。金刚石就是这样，先量出晶面的间距，再定下原子怎么排，才得出前面那个零点一五二纳米。
+
+![波长定了，再量别的晶体的反射角，就能反过来算出它们的晶面间距。金刚石就是这样，先量出晶面的间距，再定下原子怎么排，才得出前面那个零点一五二纳米。这些工作做完的第二年，战争就开始了。这个奖又是在什么样的情况下颁出来的？](/content/images/2026/12/nobel-1915/1915-40-C15.gif)
+
+*图 40　波长定了，再量别的晶体的反射角，就能反过来算出它们的晶面间距。金刚石就是这样，先量出晶面的间距，再定下原子怎么排，才得出前面那个零点一五二纳米。这些工作做完的第二年，战争就开始了。这个奖又是在什么样的情况下颁出来的？*
 
 金刚石论文用的是铑靶。第 278 页说铑的主线波长是 0.607 × 10⁻⁸ 厘米，是在岩盐 (100) 面上、按岩盐的新结构推出来的。第 279 页量到金刚石 (111) 面的 sin θ = 0.1495，所以这组晶面的间距是 0.607 ÷ (2 × 0.1495) = 2.03 × 10⁻⁸ 厘米。缺了二级谱，说明每层之间还夹着一层，把间距按 1 比 3 分开，原子之间的距离是大的那一份，¾ × 2.03 = 1.522 × 10⁻⁸ 厘米（Abel）。所以 1.522 不是晶面间距，是间距加上排法。
 
@@ -337,6 +497,10 @@ d(111) = 0.607 × 10⁻⁸ ÷ (2 × 0.1495) = 2.030 × 10⁻⁸ 厘米，¾ × 2
 
 1915 年 1 月，父子合写的书《X 射线与晶体结构》要出版了。序是老布拉格一个人写的。
 
+![1915 年 1 月，父子合写的书《X 射线与晶体结构》要出版了。序是老布拉格一个人写的。他写道，书因为这时候的种种困难推迟了。同样的情况，让他一个人来写这篇序。他又写，有一点他很想说清楚，反射的想法是他儿子的。](/content/images/2026/12/nobel-1915/1915-41-C33a.gif)
+
+*图 41　1915 年 1 月，父子合写的书《X 射线与晶体结构》要出版了。序是老布拉格一个人写的。他写道，书因为这时候的种种困难推迟了。同样的情况，让他一个人来写这篇序。他又写，有一点他很想说清楚，反射的想法是他儿子的。*
+
 书名《X Rays and Crystal Structure》，伦敦 G. Bell 出版。扉页上老布拉格的头衔还是利兹大学的「Cavendish Professor of Physics」。第 vi 页：「In this little book my son and I have first made an attempt to set out the chief facts and principles relating to X-rays and to crystals」。
 
 他写道，书因为这时候的种种困难推迟了。同样的情况，让他一个人来写这篇序。
@@ -353,9 +517,17 @@ d(111) = 0.607 × 10⁻⁸ ÷ (2 × 0.1495) = 2.030 × 10⁻⁸ 厘米，¾ × 2
 
 他后来写道，第一次看见掩体里的记录仪对炮弹飞过的声音几乎没有反应，大炮的炮声一到，却反应强烈，那种激动，他永远忘不了。
 
+![他后来写道，第一次看见掩体里的记录仪对炮弹飞过的声音几乎没有反应，大炮的炮声一到，却反应强烈，那种激动，他永远忘不了。](/content/images/2026/12/nobel-1915/1915-42-C16.gif)
+
+*图 42　他后来写道，第一次看见掩体里的记录仪对炮弹飞过的声音几乎没有反应，大炮的炮声一到，却反应强烈，那种激动，他永远忘不了。*
+
 这里的「他」是小布拉格。原话：「I shall never forget the thrill when we first saw the recording apparatus in our dugout paying almost no attention to the 'shell-wave' … but giving a powerful response when the real report of the gun reached it.」
 
 这一年的提名里，诺贝尔物理委员会的委员阿伦尼乌斯，第一选择是莫塞莱，就是那位和达尔文一起做过类似实验的年轻人。他用布拉格父子的反射法，排出了元素的原子序数。
+
+![这一年的提名里，诺贝尔物理委员会的委员阿伦尼乌斯，第一选择是莫塞莱，就是那位和达尔文一起做过类似实验的年轻人。他用布拉格父子的反射法，排出了元素的原子序数。](/content/images/2026/12/nobel-1915/1915-43-C34a.gif)
+
+*图 43　这一年的提名里，诺贝尔物理委员会的委员阿伦尼乌斯，第一选择是莫塞莱，就是那位和达尔文一起做过类似实验的年轻人。他用布拉格父子的反射法，排出了元素的原子序数。*
 
 提名档案第 4-1 号，阿伦尼乌斯提的是老布拉格、达尔文和莫塞莱三人，附注原文：「First choice: Either H.G.J. Moseley alone or a division between H.G.J. Moseley, W.H. Bragg and C.G. Darwin. Second choice: H. Deslandres and G.E. Hale, divided」。同一年他也在化学奖里提了老布拉格。阿伦尼乌斯在这个系列的 1902、1908、1909 几集里出现过。莫塞莱用反射法排原子序数的工作发表在 1913 年 12 月和 1914 年 4 月的《Philosophical Magazine》（第 26 卷第 1024–1034 页、第 27 卷第 703–713 页，Gauss 查的 Crossref 记录）。
 
@@ -365,9 +537,17 @@ d(111) = 0.607 × 10⁻⁸ ÷ (2 × 0.1495) = 2.030 × 10⁻⁸ 厘米，¾ × 2
 
 战争也让提名少了一大半，1915 年只剩 18 条。老布拉格被提名了 4 次，小布拉格只有 2 次。
 
+![战争也让提名少了一大半，1915 年只剩 18 条。老布拉格被提名了 4 次，小布拉格只有 2 次。](/content/images/2026/12/nobel-1915/1915-44-C17.gif)
+
+*图 44　战争也让提名少了一大半，1915 年只剩 18 条。老布拉格被提名了 4 次，小布拉格只有 2 次。*
+
 提名数，1913 年 39 条，1914 年 38 条，1915 年 18 条（档案里第 4、5 号各分成两条）。按被提名人数，老布拉格 4 次（第 2 号迈耶、第 3 号理查兹、第 4-1 号阿伦尼乌斯、第 5-1 号邦斯特德），劳厄 3 次，黑尔 3 次，小布拉格 2 次（第 3 号、第 5-1 号），普朗克 2 次。同时提到父子两人的只有这两条。理查兹的附注是「The nomination was divided between W.H. Bragg and W.L. Bragg.」，邦斯特德的是「First choice: Either M. von Laue alone or a division between M. von Laue, W.H. Bragg and W.L. Bragg. Second choice: M. Planck」。小布拉格一生在物理学奖里只被提名过这 2 次。
 
 1915 年 11 月 12 日，科学院决定把这一年的奖平分给布拉格父子。就在前一天，它刚把推迟了一年的 1914 年的奖给了劳厄。
+
+![1915 年 11 月 12 日，科学院决定把这一年的奖平分给布拉格父子。就在前一天，它刚把推迟了一年的 1914 年的奖给了劳厄。证书上的落款是 1916 年 6 月 1 日。这几年的奖都是在没有任何典礼的情况下颁发的。](/content/images/2026/12/nobel-1915/1915-45-C35a.gif)
+
+*图 45　1915 年 11 月 12 日，科学院决定把这一年的奖平分给布拉格父子。就在前一天，它刚把推迟了一年的 1914 年的奖给了劳厄。证书上的落款是 1916 年 6 月 1 日。这几年的奖都是在没有任何典礼的情况下颁发的。*
 
 证书的法文原文（《Les Prix Nobel en 1914–1918》第 133 页，Gauss 看了页图）：「L'Académie Royale des Sciences de Suède dans sa séance du 12 novembre 1915, a décidé … de remettre la moitié du prix de l'année 1915 … à WILLIAM HENRY BRAGG」，「Le diplôme de M. William Lawrence Bragg a la même rédaction que le précédant.」同一卷第 8 页开头写，1915 年的奖在「le jour suivant」给了布拉格父子（前一页在这个扫描本里缺了）。瑞典文的标题写「tilldelades den 11 och 12 november」，两天都写了。英文版格朗奎斯特说明的第 23 页把年份印成了「1919」，是印错的。
 
@@ -377,11 +557,19 @@ d(111) = 0.607 × 10⁻⁸ ÷ (2 × 0.1495) = 2.030 × 10⁻⁸ 厘米，¾ × 2
 
 没有颁奖演说，只有诺贝尔物理委员会主席格朗奎斯特写的一份说明。他写，是小布拉格发现这个现象可以当成反射来算，光谱仪是老布拉格造的。
 
+![没有颁奖演说，只有诺贝尔物理委员会主席格朗奎斯特写的一份说明。他写，是小布拉格发现这个现象可以当成反射来算，光谱仪是老布拉格造的。小布拉格在比利时的前线听到了这个消息。](/content/images/2026/12/nobel-1915/1915-46-C33b.gif)
+
+*图 46　没有颁奖演说，只有诺贝尔物理委员会主席格朗奎斯特写的一份说明。他写，是小布拉格发现这个现象可以当成反射来算，光谱仪是老布拉格造的。小布拉格在比利时的前线听到了这个消息。*
+
 官网的「颁奖演说」页开头一句是「The following account of the work of the Braggs is by Professor G. Granqvist, Chairman of the Nobel Committee for Physics」。两句原文：「It was consequently a discovery of epoch-making significance when W.L. Bragg found out that the phenomenon could be treated mathematically as a reflection by the successive parallel planes」，「The instrument requisite for the said purpose, the so-called X-ray spectrometer, was constructed by Professor W.H. Bragg, W.L. Bragg's father」。
 
 小布拉格在比利时的前线听到了这个消息。
 
 1920 年 6 月 1 日，斯德哥尔摩补办典礼，就是上一集说的、王室没有一个人到场的那一次。父子俩都没有去。英国物理学家巴克拉，就是上一集里说科学院不认国籍的那一位，在宴会上替他们解释，老布拉格已经有了几件推不掉的约定，小布拉格的请柬到得太晚，来不及准备。
+
+![1920 年 6 月 1 日，斯德哥尔摩补办典礼，就是上一集说的、王室没有一个人到场的那一次。父子俩都没有去。英国物理学家巴克拉，就是上一集里说科学院不认国籍的那一位，在宴会上替他们解释，老布拉格已经有了几件推不掉的约定，小布拉格的请柬到得太晚，来不及准备。小布拉格自己两年后说，是一连串不幸的情况，让他没能接受邀请。](/content/images/2026/12/nobel-1915/1915-47-C35b.gif)
+
+*图 47　1920 年 6 月 1 日，斯德哥尔摩补办典礼，就是上一集说的、王室没有一个人到场的那一次。父子俩都没有去。英国物理学家巴克拉，就是上一集里说科学院不认国籍的那一位，在宴会上替他们解释，老布拉格已经有了几件推不掉的约定，小布拉格的请柬到得太晚，来不及准备。小布拉格自己两年后说，是一连串不幸的情况，让他没能接受邀请。*
 
 巴克拉那晚的宴会致辞（官网）：「When the invitation came to hand Professor Sir W.H. Bragg had already entered into several important engagements which could not conveniently be cancelled, and unfortunately Professor W.L. Bragg did not receive his invitation until too late to make preparations for the journey.」同一晚古尔斯特兰德的欢迎词：「Only Messrs von Laue, Willstätter and Barkla have responded to our invitation to see them here to-day.」典礼是那天下午五点在音乐学院的大厅办的，王储妃 5 月 1 日去世，王室没有人到场（《Les Prix Nobel en 1919–1920》）。
 
@@ -417,9 +605,17 @@ VdK 第 276 页：「Father had reported some of their joint work in two letters
 
 同一场演讲里，他也说到了莫塞莱。战争让莫塞莱辉煌的事业，刚开始就断了。
 
+![同一场演讲里，他也说到了莫塞莱。战争让莫塞莱辉煌的事业，刚开始就断了。](/content/images/2026/12/nobel-1915/1915-48-C34b.gif)
+
+*图 48　同一场演讲里，他也说到了莫塞莱。战争让莫塞莱辉煌的事业，刚开始就断了。*
+
 第 376 页：「Moseley's death in the war cut short his brilliant career at its outset.」
 
 他说，显微镜能看清的最小尺度，受光的波长限制。有了波长这么短的 X 射线，这个尺度一下子缩小了一万倍，人们真的能看进分子和原子的里面了。
+
+![他说，显微镜能看清的最小尺度，受光的波长限制。有了波长这么短的 X 射线，这个尺度一下子缩小了一万倍，人们真的能看进分子和原子的里面了。](/content/images/2026/12/nobel-1915/1915-49-C18.gif)
+
+*图 49　他说，显微镜能看清的最小尺度，受光的波长限制。有了波长这么短的 X 射线，这个尺度一下子缩小了一万倍，人们真的能看进分子和原子的里面了。*
 
 第 377–378 页：「The study of structure by means of a microscope is limited by the coarseness of the light」，「this limit of minuteness has at one step been decreased ten thousand times」，「We are actually looking into the interior of the molecule and the atom with this fine-grained form of light.」一万倍是他自己给的整数，演讲里没有写怎么算的。
 
@@ -433,6 +629,10 @@ VdK 第 276 页：「Father had reported some of their joint work in two letters
 
 小布拉格后来主持剑桥的卡文迪什实验室。1960 年代，他提名过佩鲁茨、肯德鲁、霍奇金，还有沃森、克里克和威尔金斯。
 
+![小布拉格后来主持剑桥的卡文迪什实验室。1960 年代，他提名过佩鲁茨、肯德鲁、霍奇金，还有沃森、克里克和威尔金斯。这些后辈们靠 X 射线，看清了蛋白质、DNA，还有青霉素和维生素 B12 的结构。](/content/images/2026/12/nobel-1915/1915-50-C37.gif)
+
+*图 50　小布拉格后来主持剑桥的卡文迪什实验室。1960 年代，他提名过佩鲁茨、肯德鲁、霍奇金，还有沃森、克里克和威尔金斯。这些后辈们靠 X 射线，看清了蛋白质、DNA，还有青霉素和维生素 B12 的结构。*
+
 官网生平写他是「Cavendish Professor of Experimental Physics, Cambridge, from 1938 to 1953」。提名档案里，他做提名人一共 24 次，其中物理学奖 1960、1961 年提了佩鲁茨、肯德鲁和霍奇金，化学奖 1960 年提了沃森、克里克和威尔金斯，1961、1963 年提了佩鲁茨和肯德鲁，1963、1964 年提了霍奇金。
 
 这些后辈们靠 X 射线，看清了蛋白质、DNA，还有青霉素和维生素 B12 的结构。
@@ -440,6 +640,10 @@ VdK 第 276 页：「Father had reported some of their joint work in two letters
 三个奖的授奖理由：1962 年化学奖，佩鲁茨、肯德鲁，「for their studies of the structures of globular proteins」。1962 年生理学或医学奖，克里克、沃森、威尔金斯，「for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material」。1964 年化学奖，霍奇金，「for her determinations by X-ray techniques of the structures of important biochemical substances」。只有霍奇金的那一条写了 X 射线。DNA 用的是纤维的 X 射线照片，不是单晶，所以旁白只说「靠 X 射线」。
 
 今天，蛋白质结构数据库里，大约八成的结构还是用 X 射线照晶体测出来的。
+
+![今天，蛋白质结构数据库里，大约八成的结构还是用 X 射线照晶体测出来的。不过 2025 年新放进库里的结构，已经有四成是用电子显微镜测的。布拉格定律本身，今天的写法和 1913 年一样，晶体学里讲一组晶面怎样衍射，用的还是这个条件。](/content/images/2026/12/nobel-1915/1915-51-C19.gif)
+
+*图 51　今天，蛋白质结构数据库里，大约八成的结构还是用 X 射线照晶体测出来的。不过 2025 年新放进库里的结构，已经有四成是用电子显微镜测的。布拉格定律本身，今天的写法和 1913 年一样，晶体学里讲一组晶面怎样衍射，用的还是这个条件。*
 
 Gauss 2026 年 12 月 21 日查的蛋白质结构数据库（RCSB PDB）检索接口：库里全部实验结构 264,433 个，X 射线 210,198 个，约八成（79.5 %），只算蛋白质，226,505 个里 X 射线 186,603 个，占 82.4 %。这里的 X 射线包括 X 射线加中子这类混合方法。
 
@@ -453,6 +657,10 @@ Gauss 2026 年 12 月 21 日查的蛋白质结构数据库（RCSB PDB）检索�
 
 靠晶体的间距推波长这个办法，后来也被校过。1931 年有人用刻线光栅直接量 X 射线的波长，发现靠晶体推出来的数小了大约千分之二。
 
+![靠晶体的间距推波长这个办法，后来也被校过。1931 年有人用刻线光栅直接量 X 射线的波长，发现靠晶体推出来的数小了大约千分之二。](/content/images/2026/12/nobel-1915/1915-52-C38.gif)
+
+*图 52　靠晶体的间距推波长这个办法，后来也被校过。1931 年有人用刻线光栅直接量 X 射线的波长，发现靠晶体推出来的数小了大约千分之二。*
+
 1931 年的是 Bearden，《Physical Review》第 37 卷第 1210–1229 页。Gauss 读的是摘要里的表，光栅量的值比晶体的值大 0.217 % 到 0.224 %，比如铜的 Kα 线从 1.53838 埃变成 1.54172 埃，1.54172 ÷ 1.53838 = 1.00217。正文没有看到。这里的晶体值是后来以方解石为基准的精密标度，不是 1913 年用岩盐算的数，差在哪里，摘要里没有写，所以这里不讲原因。
 
 小布拉格在 1922 年演讲的最后说，他真希望自己有更多的工作可以讲给大家听，配得上科学院给他的荣誉，可是战争把工作打断了那么多年。
@@ -462,6 +670,10 @@ Gauss 2026 年 12 月 21 日查的蛋白质结构数据库（RCSB PDB）检索�
 劳厄、布拉格父子，和千千万万的普通人一样，命运都被那一场世界大战改变了。比起许多普通人，这些被我们铭记的科学家要幸运一些，可战争留给他们的创伤，也值得被正视。
 
 科学是客观严谨的，但科学家是一个个活生生的人，和你我一样的人。
+
+![科学是客观严谨的，但科学家是一个个活生生的人，和你我一样的人。](/content/images/2026/12/nobel-1915/1915-53-C23c.gif)
+
+*图 53　科学是客观严谨的，但科学家是一个个活生生的人，和你我一样的人。*
 
 这就是 1915 年诺贝尔物理学奖的故事。
 

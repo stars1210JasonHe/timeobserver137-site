@@ -50,6 +50,10 @@ The two men share a name. Following the film, this article calls the father the 
 
 1915, the Western Front of the First World War, in Belgium. The British Army was setting up its first sound-ranging station at the front, using sound to find where the enemy's guns were.
 
+![1915, the Western Front of the First World War, in Belgium. The British Army was setting up its first sound-ranging station at the front, using sound to find where the enemy's guns were. Here a young artillery officer heard the news that he and his father had together won the Nobel Prize in Physics. His name was William Lawrence Bragg, and his father was William Henry Bragg.](/content/images/2026/12/nobel-1915/1915-01-C20.gif)
+
+*Figure 1. 1915, the Western Front of the First World War, in Belgium. The British Army was setting up its first sound-ranging station at the front, using sound to find where the enemy's guns were. Here a young artillery officer heard the news that he and his father had together won the Nobel Prize in Physics. His name was William Lawrence Bragg, and his father was William Henry Bragg.*
+
 The source of these two opening sentences of the film is the younger Bragg's 1962 recollection "Personal Reminiscences" (in Fifty Years of X-Ray Diffraction, edited by Ewald; p. 534 of the scan of the International Union of Crystallography, IUCr; Gauss looked at the page image): "It was in 1915, when we were setting up our first Sound Ranging base in Belgium, that I heard of the award of the Nobel Prize to my father and myself." He was first sent to the Vosges to learn the French army's method, and the British unit was later set up on "Kemmel Hill just south of Ypres". Among the written sources we have read, only this recollection mentions Kemmel Hill (the caption of the Imperial War Museum photograph Q 108925 also says Kemmel Hill). The 2005 article by Van der Kloot on him and sound ranging does not contain the name anywhere in its text (Notes and Records of the Royal Society 59, pp. 273–284; called VdK below).
 
 Here a young artillery officer heard the news that he and his father had together won the Nobel Prize in Physics. His name was William Lawrence Bragg, and his father was William Henry Bragg.
@@ -66,13 +70,25 @@ Robert was a second lieutenant in A Battery, 58th Brigade, Royal Field Artillery
 
 That year's prize went to this father and son. From here on we will call them the elder Bragg and the younger Bragg.
 
+![That year's prize went to this father and son. From here on we will call them the elder Bragg and the younger Bragg.](/content/images/2026/12/nobel-1915/1915-02-C21.gif)
+
+*Figure 2. That year's prize went to this father and son. From here on we will call them the elder Bragg and the younger Bragg.*
+
 The citation in the Swedish original is "för deras förtjänster om utforskandet av kristallstrukturer medelst röntgenstrålar", and the two each received half of the prize. The "Nobel Prize facts" page of the Nobel Prize website lists the fathers and sons who have won prizes. The Braggs are the only pair who won in the same year and the same prize; all the other pairs are decades apart, the Bohrs, for example, in 1922 and 1975.
 
 The younger Bragg had graduated from Cambridge only three years before. He is still the youngest Nobel laureate in physics.
 
+![The younger Bragg had graduated from Cambridge only three years before. He is still the youngest Nobel laureate in physics.](/content/images/2026/12/nobel-1915/1915-03-C22.gif)
+
+*Figure 3. The younger Bragg had graduated from Cambridge only three years before. He is still the youngest Nobel laureate in physics.*
+
 Les Prix Nobel en 1914–1918, printed by the Nobel Foundation in 1920, contains a short biography of the younger Bragg (archive.org scan, p. 102). It says he took a first in the Natural Sciences Tripos at Cambridge in 1912; Gauss checked that this was Part II, in June 1912. The facts page on the website says "The youngest physics laureate: Nobel Prize in Physics 1915 Lawrence Bragg, Awarded at age 25". The line "the youngest-ever laureate" on the website's biography page was written in the 1960s. Since the 17-year-old Malala received the Peace Prize in 2014, it holds only within the physics prize.
 
 How could a father and a son come to share one prize for the same piece of work?
+
+![How could a father and a son come to share one prize for the same piece of work?](/content/images/2026/12/nobel-1915/1915-04-C23a.gif)
+
+*Figure 4. How could a father and a son come to share one prize for the same piece of work?*
 
 ## The other side of the world
 
@@ -90,9 +106,17 @@ The biography's own words: "He married in 1889 Gwendoline daughter of Sir Charle
 
 Their son Lawrence, the younger Bragg, was born in Adelaide, and later came a younger brother, Robert.
 
+![Their son Lawrence, the younger Bragg, was born in Adelaide, and later came a younger brother, Robert.](/content/images/2026/12/nobel-1915/1915-05-C23b.gif)
+
+*Figure 5. Their son Lawrence, the younger Bragg, was born in Adelaide, and later came a younger brother, Robert.*
+
 The younger Bragg was born on 31 March 1890 (biography, p. 102). We have no primary source for Robert's year of birth. Working back from his being 22 in 1915, it is 1892 or 1893. For a family photograph of about 1902 held by the University of Adelaide Library, John Jenkin's 2008 biography, p. 230, gives the names from left to right as Willie (that is, Lawrence, seated), Gwendoline, Bob (standing) and William.
 
 In 1896, only a few months after Röntgen discovered X-rays, he took X-ray photographs at the University of Adelaide in front of several doctors. The first thing he photographed was his own hand.
+
+![In 1896, only a few months after Röntgen discovered X-rays, he took X-ray photographs at the University of Adelaide in front of several doctors. The first thing he photographed was his own hand.](/content/images/2026/12/nobel-1915/1915-06-R3.gif)
+
+*Figure 6. In 1896, only a few months after Röntgen discovered X-rays, he took X-ray photographs at the University of Adelaide in front of several doctors. The first thing he photographed was his own hand.*
 
 The "he" in this passage is the elder Bragg. Röntgen discovered X-rays at the end of 1895, so by May 1896 it was about five months. A web page of the Art Gallery of South Australia, drawing on the reports of the time, says that on the evening of Friday 29 May, Barbour took the tube he had brought from England to the laboratory of the University of Adelaide: "The experiments were conducted by Professor Bragg of the University assisted by Mr Barbour, with Mr Rowe processing the negatives. Witnessing the experiment were Doctors Giles, Swift and London. The first experiment was a five-minute exposure of Professor Bragg's hand with a coin under one finger". Three doctors were present. The same page says that the day before (Thursday 28 May) Barbour, with Rowe's help, had already photographed a hand, so the elder Bragg cannot be called the first in South Australia. He gave a public demonstration only on 17 June. (the original newspaper was not opened, Trove would not open at the time, and these dates are all quoted at second hand.)
 
@@ -104,6 +128,10 @@ The words of the 1920 biography: "The first years of University life were spent 
 
 He studied how far the alpha particles given off by radium travel in air. In his eyes even X-rays were particles, flying out one by one.
 
+![He studied how far the alpha particles given off by radium travel in air. In his eyes even X-rays were particles, flying out one by one.](/content/images/2026/12/nobel-1915/1915-07-C01.gif)
+
+*Figure 7. He studied how far the alpha particles given off by radium travel in air. In his eyes even X-rays were particles, flying out one by one.*
+
 As late as April 1913 the elder Bragg had not given up this view. The paper father and son wrote together says on p. 436: "These results do not really affect the use of the corpuscular theory of X-rays. … The problem remains to discover how two hypotheses so different in appearance can be so closely linked together."
 
 In 1909 the elder Bragg returned to England, as professor of physics at the University of Leeds. The younger Bragg went up to Trinity College, Cambridge.
@@ -114,19 +142,35 @@ The 1920 biography and the website both say 1909. The younger Bragg's 1962 recol
 
 In the autumn of 1912, Laue's photographic plate reached England. As the last episode told, X-rays passing through a crystal left many spots on the plate. Father and son were both puzzling over it at the time.
 
+![In the autumn of 1912, Laue's photographic plate reached England. As the last episode told, X-rays passing through a crystal left many spots on the plate. Father and son were both puzzling over it at the time.](/content/images/2026/12/nobel-1915/1915-08-C24.gif)
+
+*Figure 8. In the autumn of 1912, Laue's photographic plate reached England. As the last episode told, X-rays passing through a crystal left many spots on the plate. Father and son were both puzzling over it at the time.*
+
 The two 1920 biographies each have a sentence on this. The elder Bragg's: "In 1912 he was greatly interested in the new work of von Laue, and, in conjunction with his son, W. L. Bragg, who had just completed his course at Cambridge, he began its careful examination. The son made certain very effective suggestions as to the manner in which von Laue's results should be approached and studied". The younger Bragg's: "In the autumn of that year he commenced his examination of the von Laue phenomena and published his first paper on the subject in the Proceedings of the Cambridge Philosophical Society in November".
 
 In October the elder Bragg wrote a short letter to the journal Nature. He said the directions of the spots were all channels running between the atoms of the crystal. It was the younger Bragg who had pointed this out to him.
 
+![In October the elder Bragg wrote a short letter to the journal Nature. He said the directions of the spots were all channels running between the atoms of the crystal. It was the younger Bragg who had pointed this out to him.](/content/images/2026/12/nobel-1915/1915-09-C25.gif)
+
+*Figure 9. In October the elder Bragg wrote a short letter to the journal Nature. He said the directions of the spots were all channels running between the atoms of the crystal. It was the younger Bragg who had pointed this out to him.*
+
 The letter is titled "X-rays and Crystals" and appeared in Nature vol. 90, p. 219 (24 October 1912), signed "Leeds, October 18". The sentence is: "The rule has suggested itself to me as a consequence of an attempt to combine Dr. Laue's theory with a fact which my son pointed out to me, viz. that all the directions of the secondary pencils in this position of the crystal are 'avenues' between the crystal atoms."
 
 Channels still meant particles passing between the atoms. But the younger Bragg was thinking of something else.
+
+![Channels still meant particles passing between the atoms. But the younger Bragg was thinking of something else. He later recalled that Laue thought the X-rays contained only a few particular wavelengths, so the spots appeared in only a few directions. He wanted to turn it around: perhaps it was the structure of the crystal that picked the directions, and the X-rays themselves might be like white light, with every wavelength in them.](/content/images/2026/12/nobel-1915/1915-10-C02.gif)
+
+*Figure 10. Channels still meant particles passing between the atoms. But the younger Bragg was thinking of something else. He later recalled that Laue thought the X-rays contained only a few particular wavelengths, so the spots appeared in only a few directions. He wanted to turn it around: perhaps it was the structure of the crystal that picked the directions, and the X-rays themselves might be like white light, with every wavelength in them.*
 
 He later recalled that Laue thought the X-rays contained only a few particular wavelengths, so the spots appeared in only a few directions. He wanted to turn it around: perhaps it was the structure of the crystal that picked the directions, and the X-rays themselves might be like white light, with every wavelength in them.
 
 The "he" here is the younger Bragg. The recollection is in his 1922 Nobel lecture (pp. 371–372): "it occurred to me that perhaps we ought to look for the origin of this selection of certain directions of diffraction in the peculiarities of the crystal structure, and not in the constitution of the X-ray beam; this might be of the nature of white light".
 
 On 11 November 1912, the younger Bragg's paper was read before the Cambridge Philosophical Society.
+
+![On 11 November 1912, the younger Bragg's paper was read before the Cambridge Philosophical Society. In the paper the younger Bragg proposed to see every spot as a reflection of X-rays from one set of planes in the crystal. These planes lie one on top of another, equally spaced. The waves reflected from two neighboring layers differ by the same extra length of path. So at a given angle, a set of planes reflects only the few wavelengths that fit. Which directions the spots appear in depends on which planes the crystal has and which way they face: it is the crystal that picks the directions.](/content/images/2026/12/nobel-1915/1915-11-C26.gif)
+
+*Figure 11. On 11 November 1912, the younger Bragg's paper was read before the Cambridge Philosophical Society. In the paper the younger Bragg proposed to see every spot as a reflection of X-rays from one set of planes in the crystal. These planes lie one on top of another, equally spaced. The waves reflected from two neighboring layers differ by the same extra length of path. So at a given angle, a set of planes reflects only the few wavelengths that fit. Which directions the spots appear in depends on which planes the crystal has and which way they face: it is the crystal that picks the directions.*
 
 The paper is titled "The Diffraction of Short Electromagnetic Waves by a Crystal" and appeared in the Proceedings of the Cambridge Philosophical Society, vol. 17, pp. 43–57. It was communicated on his behalf by J. J. Thomson. The Society's minutes, on p. 301, record that the meeting that day was held in the Cavendish Laboratory with Thomson in the chair, and that this paper was item 4. The only acknowledgement in the whole paper is on p. 57, and it thanks Pope: "In conclusion, I wish to thank Professor Pope for his kind help and advice on the subject of crystal structure." It does not thank his father, nor Wilson. Nothing more can be read from p. 57 itself.
 
@@ -138,13 +182,25 @@ These planes lie one on top of another, equally spaced. The waves reflected from
 
 On the same page a formula was printed for the first time, linking the wavelength, the spacing of the planes and the angle. This is what later became Bragg's law. It looks a little different from today's textbooks, and the derivation section will come back to it.
 
+![On the same page a formula was printed for the first time, linking the wavelength, the spacing of the planes and the angle. This is what later became Bragg's law. It looks a little different from today's textbooks, and the derivation section will come back to it.](/content/images/2026/12/nobel-1915/1915-12-C27.gif)
+
+*Figure 12. On the same page a formula was printed for the first time, linking the wavelength, the spacing of the planes and the angle. This is what later became Bragg's law. It looks a little different from today's textbooks, and the derivation section will come back to it.*
+
 Page 46, lines 19–22: "The pulses in the train follow each other at intervals of 2d cos θ, where θ is the angle of incidence of the primary rays on the plane, d is the shortest distance between successive identical planes in the crystal." Line 27 goes on to say that this train of pulses can be resolved into "a series of wave-lengths λ, λ/2, λ/3, λ/4 etc. where λ = 2d cos θ". The θ here is the angle of incidence, measured from the perpendicular to the planes, and there is no whole number n in the formula either.
 
 The younger Bragg also found that the arrangement Laue had assumed for zinc blende was wrong. Following the theory of the English chemists Pope and Barlow, besides an atom at every corner of the cube there is one at the center of every face, and only then do the spots come out right.
 
+![The younger Bragg also found that the arrangement Laue had assumed for zinc blende was wrong. Following the theory of the English chemists Pope and Barlow, besides an atom at every corner of the cube there is one at the center of every face, and only then do the spots come out right.](/content/images/2026/12/nobel-1915/1915-13-C03.gif)
+
+*Figure 13. The younger Bragg also found that the arrangement Laue had assumed for zinc blende was wrong. Following the theory of the English chemists Pope and Barlow, besides an atom at every corner of the cube there is one at the center of every face, and only then do the spots come out right.*
+
 Page 47: "Laue considers that the molecules of zinc-blende are arranged at the corners of cubes … According to the theory of Pope and Barlow this is not the most probable arrangement." His arrangement is "a cube with an atom at each corner and one at the centre of each cube face", which today is called face-centered cubic. He did not use that term at the time.
 
 At the end of November the elder Bragg wrote again in Nature: my son has given a theory which makes it possible to calculate the positions of all the spots.
+
+![At the end of November the elder Bragg wrote again in Nature: my son has given a theory which makes it possible to calculate the positions of all the spots. He also wrote that the problem now was not to decide between two theories of X-rays, but to find one theory which possesses the capacities of both.](/content/images/2026/12/nobel-1915/1915-14-C28.gif)
+
+*Figure 14. At the end of November the elder Bragg wrote again in Nature: my son has given a theory which makes it possible to calculate the positions of all the spots. He also wrote that the problem now was not to decide between two theories of X-rays, but to find one theory which possesses the capacities of both.*
 
 Nature vol. 90, pp. 360–361 (28 November 1912): "In a paper read recently before the Cambridge Philosophical Society my son has given a theory which makes it possible to calculate the positions of the spots for all dispositions of crystal and photographic plate."
 
@@ -154,9 +210,17 @@ This sentence was also written by the elder Bragg, in the same letter: "The prob
 
 In December the younger Bragg reported in Nature that Wilson had suggested trying mica, a crystal that peels apart in sheets.
 
+![In December the younger Bragg reported in Nature that Wilson had suggested trying mica, a crystal that peels apart in sheets.](/content/images/2026/12/nobel-1915/1915-15-C29a.gif)
+
+*Figure 15. In December the younger Bragg reported in Nature that Wilson had suggested trying mica, a crystal that peels apart in sheets.*
+
 The letter is titled "The Specular Reflection of X-rays", Nature vol. 90, p. 410 (12 December 1912), signed from the Cavendish Laboratory: "it was suggested to me by Mr. C. T. R. Wilson that crystals with very distinct cleavage planes, such as mica, might possibly show strong specular reflection of the rays." The beam "was allowed to fall at an angle of incidence of 80° on a slip of mica about one millimetre thick". The angle of incidence of 80 degrees is measured from the perpendicular. As the angle with the surface of the mica it is 10 degrees.
 
 A beam of X-rays falling on it at a slant was indeed reflected back, just as light is from a mirror.
+
+![A beam of X-rays falling on it at a slant was indeed reflected back, just as light is from a mirror. So there was reflection.](/content/images/2026/12/nobel-1915/1915-16-R2.gif)
+
+*Figure 16. A beam of X-rays falling on it at a slant was indeed reflected back, just as light is from a mirror. So there was reflection.*
 
 The same letter also says that when the angle and the distance were changed "the laws of reflection were obeyed", and that a 1 mm sheet of aluminum in front of the plate made the reflected rays much weaker (from the page image Abel read for the apparatus page).
 
@@ -164,11 +228,23 @@ So there was reflection.
 
 But was it really like a mirror? And how strong was it?
 
+![But was it really like a mirror? And how strong was it?](/content/images/2026/12/nobel-1915/1915-17-C29b.gif)
+
+*Figure 17. But was it really like a mirror? And how strong was it?*
+
 ## The spectrometer
 
 But a photographic plate only records where the spots are, and how strong each spot is is hard to measure well.
 
+![But a photographic plate only records where the spots are, and how strong each spot is is hard to measure well.](/content/images/2026/12/nobel-1915/1915-18-C36.gif)
+
+*Figure 18. But a photographic plate only records where the spots are, and how strong each spot is is hard to measure well.*
+
 In Leeds the elder Bragg tried another way.
+
+![In Leeds the elder Bragg tried another way. He altered the spectrometer of optics, replacing the telescope used for looking at light with an ionization chamber. X-rays reflected from the crystal entered the chamber and made the gas inside conduct, and the larger the current, the stronger the reflection.](/content/images/2026/12/nobel-1915/1915-19-R1.gif)
+
+*Figure 19. In Leeds the elder Bragg tried another way. He altered the spectrometer of optics, replacing the telescope used for looking at light with an ionization chamber. X-rays reflected from the crystal entered the chamber and made the gas inside conduct, and the larger the current, the stronger the reflection.*
 
 The April 1913 paper describes this spectrometer on p. 428: "we have used an apparatus resembling a spectrometer in form, an ionisation chamber taking the place of the telescope. The collimator is replaced by a lead block pierced by a hole which can be stopped down to slits of various widths. The revolving table in the centre carries the crystal. The ionisation chamber is tubular, 15 cm. long and 5 cm. in diameter". The ionization chamber was filled with sulfur dioxide, to make the current larger. The instrument itself is in the Science Museum in London, object number 1926-1021, on loan from the Royal Institution, dated "1910-1926", with the maker given as "Unknown maker". As for the common claim that "the spectrometer was made by C. H. Jenkinson in 1913", neither the museum's record nor the 1915 book has his name.
 
@@ -176,19 +252,39 @@ He altered the spectrometer of optics, replacing the telescope used for looking 
 
 As the crystal was slowly turned, the current was small most of the time. Only at a few particular angles did it suddenly jump.
 
+![As the crystal was slowly turned, the current was small most of the time. Only at a few particular angles did it suddenly jump.](/content/images/2026/12/nobel-1915/1915-20-C04.gif)
+
+*Figure 20. As the crystal was slowly turned, the current was small most of the time. Only at a few particular angles did it suddenly jump.*
+
 This curve is printed as Fig. 3 on p. 431 of the April paper. Curve I is the cube face of rock salt, and the three peaks are the three platinum lines. Fig. 2 on the same page is pyrite, not rock salt.
 
 In April 1913 a paper signed by father and son said that the first three peaks to appear were rays of three single wavelengths.
+
+![In April 1913 a paper signed by father and son said that the first three peaks to appear were rays of three single wavelengths.](/content/images/2026/12/nobel-1915/1915-21-C04p_a.gif)
+
+*Figure 21. In April 1913 a paper signed by father and son said that the first three peaks to appear were rays of three single wavelengths.*
 
 The paper is titled "The Reflection of X-rays by Crystals", Proceedings of the Royal Society A, vol. 88, pp. 428–438, received on 7 April and read on 17 April. Page 436: "The three peaks A, B, and C represent three sets of homogeneous rays. Rays of a definite quality are reflected from a crystal when, and only when, the crystal is set at the right angle. This is really an alternative way of stating the original deduction of Laue."
 
 That summer they wrote that these rays came from the platinum target in the X-ray tube.
 
+![That summer they wrote that these rays came from the platinum target in the X-ray tube.](/content/images/2026/12/nobel-1915/1915-22-C04p_b.gif)
+
+*Figure 22. That summer they wrote that these rays came from the platinum target in the X-ray tube.*
+
 The diamond paper, received on 30 July 1913, divides on pp. 277–278 the rays given off by "the commonly used bulb which contains a platinum anticathode" into two kinds: "heterogeneous rays", which contain all wavelengths, and the "characteristic radiations" of the target metal itself.
 
 An X-ray tube gives off both. The small current under the peaks, which never drops to zero, comes from the broad spread in which every wavelength is present. At whatever angle the crystal stands, it reflects the one wavelength that fits out of that broad spread. The peaks are a few especially strong single wavelengths sitting on top of it. So the younger Bragg's white light and the three peaks do not contradict each other.
 
+![An X-ray tube gives off both. The small current under the peaks, which never drops to zero, comes from the broad spread in which every wavelength is present. At whatever angle the crystal stands, it reflects the one wavelength that fits out of that broad spread. The peaks are a few especially strong single wavelengths sitting on top of it. So the younger Bragg's white light and the three peaks do not contradict each other.](/content/images/2026/12/nobel-1915/1915-23-C04b.gif)
+
+*Figure 23. An X-ray tube gives off both. The small current under the peaks, which never drops to zero, comes from the broad spread in which every wavelength is present. At whatever angle the crystal stands, it reflects the one wavelength that fits out of that broad spread. The peaks are a few especially strong single wavelengths sitting on top of it. So the younger Bragg's white light and the three peaks do not contradict each other.*
+
 The April paper also said that between light of a single color and X-rays of a single wavelength there is no difference to be considered beyond that of wavelength.
+
+![The April paper also said that between light of a single color and X-rays of a single wavelength there is no difference to be considered beyond that of wavelength.](/content/images/2026/12/nobel-1915/1915-24-C30.gif)
+
+*Figure 24. The April paper also said that between light of a single color and X-rays of a single wavelength there is no difference to be considered beyond that of wavelength.*
 
 The words on p. 436: "In the application of electromagnetic theory to monochromatic light on the one hand, and to homogeneous X-rays on the other, there is no difference to be considered beyond that of wave-length."
 
@@ -202,6 +298,10 @@ The younger Bragg's words in 1962: "I did not start to work with my father till 
 
 In Cambridge the younger Bragg studied rock salt, that is sodium chloride, with photographic plates. In 1913 he wrote that in sodium chloride each sodium atom has six chlorine atoms around it, all equally close, and it might pair off with any one of them to form a molecule.
 
+![In Cambridge the younger Bragg studied rock salt, that is sodium chloride, with photographic plates. In 1913 he wrote that in sodium chloride each sodium atom has six chlorine atoms around it, all equally close, and it might pair off with any one of them to form a molecule. In other words, there are no separate molecules of sodium chloride in the crystal at all. The Nobel Committee's later account said the crystals consist of lattices of atoms and not, as had always been imagined, of molecules. In the last episode, the sodium chloride structure that Laue said the Braggs had boldly guessed right is this one.](/content/images/2026/12/nobel-1915/1915-25-C05.gif)
+
+*Figure 25. In Cambridge the younger Bragg studied rock salt, that is sodium chloride, with photographic plates. In 1913 he wrote that in sodium chloride each sodium atom has six chlorine atoms around it, all equally close, and it might pair off with any one of them to form a molecule. In other words, there are no separate molecules of sodium chloride in the crystal at all. The Nobel Committee's later account said the crystals consist of lattices of atoms and not, as had always been imagined, of molecules. In the last episode, the sodium chloride structure that Laue said the Braggs had boldly guessed right is this one.*
+
 The paper is "The Structure of Some Crystals as Indicated by their Diffraction of X-rays", Proceedings of the Royal Society A, vol. 89, pp. 248–277. The summary on p. 276 (Gauss looked at the page image): "in sodium chloride the sodium atom has six neighbouring chlorine atoms equally close with which it might pair off to form a molecule of NaCl." The younger Bragg recalled in 1962 that it was Pope's help and Wilson's influence that led him to analyze sodium chloride and potassium chloride, and that Pope got the crystals from Germany.
 
 In other words, there are no separate molecules of sodium chloride in the crystal at all. The Nobel Committee's later account said the crystals consist of lattices of atoms and not, as had always been imagined, of molecules.
@@ -211,6 +311,10 @@ Granqvist's account, in the words of the English translation: "the crystals cons
 In the last episode, the sodium chloride structure that Laue said the Braggs had boldly guessed right is this one.
 
 The same summer, father and son also worked out the structure of diamond. Every carbon atom has four neighbors, all 0.152 nanometers away. They wrote: we may take away all the structure of cubes and axes, and leave only one length and four directions.
+
+![The same summer, father and son also worked out the structure of diamond. Every carbon atom has four neighbors, all 0.152 nanometers away. They wrote: we may take away all the structure of cubes and axes, and leave only one length and four directions. But how can an angle of reflection become the wavelength of X-rays, and then the distance between atoms?](/content/images/2026/12/nobel-1915/1915-26-C06.gif)
+
+*Figure 26. The same summer, father and son also worked out the structure of diamond. Every carbon atom has four neighbors, all 0.152 nanometers away. They wrote: we may take away all the structure of cubes and axes, and leave only one length and four directions. But how can an angle of reflection become the wavelength of X-rays, and then the distance between atoms?*
 
 The diamond paper, p. 283: "Every carbon atom, as may be seen from fig. 5, has four neighbours at distances from it equal to a√3/2 = 1·522 × 10⁻⁸ cm." A few lines below: "We may take away all the structure of cubes and rectangular axes, and leave only a design into which no elements enter but one length and four directions equally inclined to each other." 1.522 × 10⁻⁸ centimeters is 0.152 nanometers. The a in the paper is the edge of one of the eight small cubes, not the edge of the whole cube (Abel).
 
@@ -222,17 +326,41 @@ But how can an angle of reflection become the wavelength of X-rays, and then the
 
 Before the derivation, first the four things it uses.
 
+![Before the derivation, first the four things it uses.](/content/images/2026/12/nobel-1915/1915-27-C07q.gif)
+
+*Figure 27. Before the derivation, first the four things it uses.*
+
 The first is reinforcement. As the 1914 episode told, when two waves arrive at the same point and their paths differ by exactly a whole number of wavelengths, they reinforce each other, and when they differ by half a wavelength, they cancel.
+
+![The first is reinforcement. As the 1914 episode told, when two waves arrive at the same point and their paths differ by exactly a whole number of wavelengths, they reinforce each other, and when they differ by half a wavelength, they cancel.](/content/images/2026/12/nobel-1915/1915-28-C07.gif)
+
+*Figure 28. The first is reinforcement. As the 1914 episode told, when two waves arrive at the same point and their paths differ by exactly a whole number of wavelengths, they reinforce each other, and when they differ by half a wavelength, they cancel.*
 
 The second is crystal planes. The atoms in a crystal are lined up in perfect order, and can be seen as layer upon layer of parallel planes. One crystal can hold many such sets of planes, facing different ways, with different distances between neighboring layers. This distance is called the spacing of the planes.
 
+![The second is crystal planes. The atoms in a crystal are lined up in perfect order, and can be seen as layer upon layer of parallel planes. One crystal can hold many such sets of planes, facing different ways, with different distances between neighboring layers. This distance is called the spacing of the planes.](/content/images/2026/12/nobel-1915/1915-29-C08.gif)
+
+*Figure 29. The second is crystal planes. The atoms in a crystal are lined up in perfect order, and can be seen as layer upon layer of parallel planes. One crystal can hold many such sets of planes, facing different ways, with different distances between neighboring layers. This distance is called the spacing of the planes.*
+
 The third is the angle. The angle in this episode is the one between the ray and the plane, called the glancing angle. The ray goes in and comes out at the same angle to the plane, so the whole turn it makes is twice the glancing angle. What the 1914 episode measured was this turn.
 
+![The third is the angle. The angle in this episode is the one between the ray and the plane, called the glancing angle. The ray goes in and comes out at the same angle to the plane, so the whole turn it makes is twice the glancing angle. What the 1914 episode measured was this turn.](/content/images/2026/12/nobel-1915/1915-30-C09.gif)
+
+*Figure 30. The third is the angle. The angle in this episode is the one between the ray and the plane, called the glancing angle. The ray goes in and comes out at the same angle to the plane, so the whole turn it makes is twice the glancing angle. What the 1914 episode measured was this turn.*
+
 The fourth is mass. The mass of a piece of matter is its volume times its density. The mass of one molecule is about its molecular weight times the mass of one hydrogen atom. For example, the molecular weight of water is about eighteen, so one water molecule weighs about as much as eighteen hydrogen atoms.
+
+![The fourth is mass. The mass of a piece of matter is its volume times its density. The mass of one molecule is about its molecular weight times the mass of one hydrogen atom. For example, the molecular weight of water is about eighteen, so one water molecule weighs about as much as eighteen hydrogen atoms.](/content/images/2026/12/nobel-1915/1915-31-C10.gif)
+
+*Figure 31. The fourth is mass. The mass of a piece of matter is its volume times its density. The mass of one molecule is about its molecular weight times the mass of one hydrogen atom. For example, the molecular weight of water is about eighteen, so one water molecule weighs about as much as eighteen hydrogen atoms.*
 
 ### Two layers of crystal planes
 
 First look at two layers of planes. Two rays come in parallel, one reflected by the upper layer and one by the lower. The lower ray travels further, an extra stretch going in and an extra stretch coming out.
+
+![First look at two layers of planes. Two rays come in parallel, one reflected by the upper layer and one by the lower. The lower ray travels further, an extra stretch going in and an extra stretch coming out. Each stretch is the plane spacing times the sine of the glancing angle. So the extra path is twice the spacing times the sine of the glancing angle. When the extra path is exactly a whole number of wavelengths, the waves reflected from every layer reinforce each other. The wavelength times this whole number equals twice the spacing times the sine of the glancing angle. This is Bragg's law, and the paper of April 1913 already wrote it the way we write it today.](/content/images/2026/12/nobel-1915/1915-32-C11.gif)
+
+*Figure 32. First look at two layers of planes. Two rays come in parallel, one reflected by the upper layer and one by the lower. The lower ray travels further, an extra stretch going in and an extra stretch coming out. Each stretch is the plane spacing times the sine of the glancing angle. So the extra path is twice the spacing times the sine of the glancing angle. When the extra path is exactly a whole number of wavelengths, the waves reflected from every layer reinforce each other. The wavelength times this whole number equals twice the spacing times the sine of the glancing angle. This is Bragg's law, and the paper of April 1913 already wrote it the way we write it today.*
 
 Each stretch is the plane spacing times the sine of the glancing angle. So the extra path is twice the spacing times the sine of the glancing angle.
 
@@ -240,21 +368,45 @@ When the extra path is exactly a whole number of wavelengths, the waves reflecte
 
 A mirror reflects at any angle. But a crystal reflects X-rays of one wavelength only at a few particular angles, because only at those angles do the waves from layer after layer keep in step. That is where the few peaks on the spectrometer come from.
 
+![A mirror reflects at any angle. But a crystal reflects X-rays of one wavelength only at a few particular angles, because only at those angles do the waves from layer after layer keep in step. That is where the few peaks on the spectrometer come from.](/content/images/2026/12/nobel-1915/1915-33-C12.gif)
+
+*Figure 33. A mirror reflects at any angle. But a crystal reflects X-rays of one wavelength only at a few particular angles, because only at those angles do the waves from layer after layer keep in step. That is where the few peaks on the spectrometer come from.*
+
 The 1912 paper printed a cosine, with the angle measured from the perpendicular to the planes, and it had no whole number either. That angle and the glancing angle add up to exactly a right angle, so it is the same law. He left out the whole number because he was talking about a series of wavelengths reflected at one angle: one wavelength, a half of it, a third of it, and on down. In today's way of writing, that series is n equals one, two, three. The same formula, seen two ways. Fix the wavelength, and n gives a few angles. Fix the angle, and n gives a series of wavelengths.
 
+![The 1912 paper printed a cosine, with the angle measured from the perpendicular to the planes, and it had no whole number either. That angle and the glancing angle add up to exactly a right angle, so it is the same law. He left out the whole number because he was talking about a series of wavelengths reflected at one angle: one wavelength, a half of it, a third of it, and on down. In today's way of writing, that series is n equals one, two, three. The same formula, seen two ways. Fix the wavelength, and n gives a few angles. Fix the angle, and n gives a series of wavelengths.](/content/images/2026/12/nobel-1915/1915-34-C13.gif)
+
+*Figure 34. The 1912 paper printed a cosine, with the angle measured from the perpendicular to the planes, and it had no whole number either. That angle and the glancing angle add up to exactly a right angle, so it is the same law. He left out the whole number because he was talking about a series of wavelengths reflected at one angle: one wavelength, a half of it, a third of it, and on down. In today's way of writing, that series is n equals one, two, three. The same formula, seen two ways. Fix the wavelength, and n gives a few angles. Fix the angle, and n gives a series of wavelengths.*
+
 He later said in his Nobel lecture that to regard the diffraction as a reflection involved no new principle that was not already contained in Laue's mathematics.
+
+![He later said in his Nobel lecture that to regard the diffraction as a reflection involved no new principle that was not already contained in Laue's mathematics.](/content/images/2026/12/nobel-1915/1915-35-C31a.gif)
+
+*Figure 35. He later said in his Nobel lecture that to regard the diffraction as a reflection involved no new principle that was not already contained in Laue's mathematics.*
 
 The "he" here is the younger Bragg; the elder Bragg gave no Nobel lecture. The words are on p. 372: "To regard the diffraction as a reflexion of the X-rays involved no new principle that was not already contained in von Laue's mathematical treatment."
 
 As the last episode told, Laue needed conditions in three directions to be met at once to fix a single spot. With reflection, the direction the ray leaves in is already fixed, and a set of planes leaves just one condition: the angle has to be right.
 
+![As the last episode told, Laue needed conditions in three directions to be met at once to fix a single spot. With reflection, the direction the ray leaves in is already fixed, and a set of planes leaves just one condition: the angle has to be right.](/content/images/2026/12/nobel-1915/1915-36-C13b.gif)
+
+*Figure 36. As the last episode told, Laue needed conditions in three directions to be met at once to fix a single spot. With reflection, the direction the ray leaves in is already fixed, and a set of planes leaves just one condition: the angle has to be right.*
+
 At the Solvay conference of 1913, Laue said that the Braggs' view was in principle the same as his theory. The elder Bragg said that Laue was entirely right, and that the reflection picture was only easier to grasp and easier to use.
+
+![At the Solvay conference of 1913, Laue said that the Braggs' view was in principle the same as his theory. The elder Bragg said that Laue was entirely right, and that the reflection picture was only easier to grasp and easier to use.](/content/images/2026/12/nobel-1915/1915-37-C31b.gif)
+
+*Figure 37. At the Solvay conference of 1913, Laue said that the Braggs' view was in principle the same as his theory. The elder Bragg said that Laue was entirely right, and that the reflection picture was only easier to grasp and easier to use.*
 
 The conference volume La structure de la matière (published 1921), p. 123: "Le professeur Laue fait observer que la façon dont MM. Bragg considèrent les phénomènes est identique, en principe, à la théorie qu'il a défendue dès le début. M. Bragg. — M. Laue a parfaitement raison. La seule prétention de la méthode d'interprétation par réflexion est la facilité avec laquelle elle peut être comprise et employée." The M. Bragg who answers here is the elder Bragg: the list of conference members has only "W.-H. Bragg, de Leeds", and in the paragraph above on the same page he refers to his son's paper in the third person, "un Mémoire de W.-Lawrence Bragg". This page is the discussion after the elder Bragg's report "La réflexion des rayons X et le spectromètre à rayons X" (Gauss looked at the page image).
 
 ### A worked example: rock salt
 
 To get the wavelength from the measured angle, one more thing is needed: the spacing of the planes. In rock salt, sodium and chlorine alternate one after another, each atom taking up a small cube, whose edge is the spacing of the planes parallel to the faces of the cube.
+
+![To get the wavelength from the measured angle, one more thing is needed: the spacing of the planes. In rock salt, sodium and chlorine alternate one after another, each atom taking up a small cube, whose edge is the spacing of the planes parallel to the faces of the cube. One sodium and one chlorine take up two small cubes. The density of rock salt times this volume should equal the mass of one sodium chloride. There are no molecules in the crystal, but by molecular weight one sodium and one chlorine together weigh 58.5 times the mass of a hydrogen atom. The mass of a hydrogen atom he used was 1.64 times ten to the minus twenty-four grams. This gives a plane spacing of about 0.282 nanometers. The middle peak on the spectrometer, on the cube face of rock salt, has a glancing angle of about 11.4 degrees. Put into Bragg's law with n equal to one, the wavelength of the X-rays comes out at about 0.11 nanometers.](/content/images/2026/12/nobel-1915/1915-38-C14.gif)
+
+*Figure 38. To get the wavelength from the measured angle, one more thing is needed: the spacing of the planes. In rock salt, sodium and chlorine alternate one after another, each atom taking up a small cube, whose edge is the spacing of the planes parallel to the faces of the cube. One sodium and one chlorine take up two small cubes. The density of rock salt times this volume should equal the mass of one sodium chloride. There are no molecules in the crystal, but by molecular weight one sodium and one chlorine together weigh 58.5 times the mass of a hydrogen atom. The mass of a hydrogen atom he used was 1.64 times ten to the minus twenty-four grams. This gives a plane spacing of about 0.282 nanometers. The middle peak on the spectrometer, on the cube face of rock salt, has a glancing angle of about 11.4 degrees. Put into Bragg's law with n equal to one, the wavelength of the X-rays comes out at about 0.11 nanometers.*
 
 One sodium and one chlorine take up two small cubes. The density of rock salt times this volume should equal the mass of one sodium chloride.
 
@@ -272,6 +424,10 @@ Page 271 gives the angles on the three faces as "11·4°, 16·0°, 9·8°", and 
 
 This number did not come out right the first time either. In the paper of April 1913 they first got 0.178 nanometers, and then said on the same page that it might have to be halved, to 0.089 nanometers.
 
+![This number did not come out right the first time either. In the paper of April 1913 they first got 0.178 nanometers, and then said on the same page that it might have to be halved, to 0.089 nanometers. Only when the younger Bragg had worked out how the atoms in rock salt are really arranged did it settle at 0.11 nanometers.](/content/images/2026/12/nobel-1915/1915-39-C32.gif)
+
+*Figure 39. This number did not come out right the first time either. In the paper of April 1913 they first got 0.178 nanometers, and then said on the same page that it might have to be halved, to 0.089 nanometers. Only when the younger Bragg had worked out how the atoms in rock salt are really arranged did it settle at 0.11 nanometers.*
+
 On p. 437 the April paper uses the same mass of the hydrogen atom, 1.64 × 10⁻²⁴ grams, and a density of 2.17, and gets a = 4.45 × 10⁻⁸ centimeters, "λ = 2a sin θ = 1·78 × 10⁻⁸ for the peak B". It then says that if the odd orders of the spectrum really are invisible for some reason, "we must halve the first estimate", that is, 0.89 × 10⁻⁸ centimeters. Abel's explanation: in April they did not yet know which spacing to take, the distance between two planes that are alike in every respect, or the distance between two neighboring layers. The first gives 1.78, the second 0.89.
 
 Only when the younger Bragg had worked out how the atoms in rock salt are really arranged did it settle at 0.11 nanometers.
@@ -279,6 +435,10 @@ Only when the younger Bragg had worked out how the atoms in rock salt are really
 The April calculation treated sodium and chlorine as the same kind of point, one atom per point. The younger Bragg's arrangement of June has sodium and chlorine alternating on a simple cube, each atom taking up d³, so that one sodium and one chlorine take up 2d³. That is where the 2 comes from. With the same density and twice the mass in the same 2d³, the spacing grows by the cube root of 2, that is, by a factor of 1.26 (Abel). A paper by the elder Bragg of June 1913 (Proceedings of the Royal Society A, vol. 89, p. 246) also writes out this step: "2 × 2·81 × 10⁻⁸ × 0·196 = 1·10 × 10⁻⁸". The angle taken there is 11.3 degrees and the density 2.15 (Gauss looked at the page image). From April's 0.89 to June's 1.10 is a factor of 1.236: the arrangement makes it 26 % larger, the angle makes it 2 % smaller, and the density differs by only 0.3 % (Abel).
 
 Once the wavelength was known, measuring the reflection angles of other crystals gave their plane spacings in turn. That is how diamond was done: first the spacing of its planes was measured, then the arrangement of its atoms was fixed, and only then came the 0.152 nanometers from before.
+
+![Once the wavelength was known, measuring the reflection angles of other crystals gave their plane spacings in turn. That is how diamond was done: first the spacing of its planes was measured, then the arrangement of its atoms was fixed, and only then came the 0.152 nanometers from before. The year after this work was done, the war began. Under what conditions was this prize given?](/content/images/2026/12/nobel-1915/1915-40-C15.gif)
+
+*Figure 40. Once the wavelength was known, measuring the reflection angles of other crystals gave their plane spacings in turn. That is how diamond was done: first the spacing of its planes was measured, then the arrangement of its atoms was fixed, and only then came the 0.152 nanometers from before. The year after this work was done, the war began. Under what conditions was this prize given?*
 
 The diamond paper used a rhodium target. Page 278 says the wavelength of rhodium's main line is 0.607 × 10⁻⁸ centimeters, derived on the (100) face of rock salt using the new structure of rock salt. Page 279 measures sin θ = 0.1495 on the (111) face of diamond, so the spacing of this set of planes is 0.607 ÷ (2 × 0.1495) = 2.03 × 10⁻⁸ centimeters. The missing second order shows that between every two layers there is a further layer, dividing the spacing in the ratio 1 to 3. The distance between atoms is the larger part, ¾ × 2.03 = 1.522 × 10⁻⁸ centimeters (Abel). So 1.522 is not a plane spacing. It is the spacing plus the arrangement.
 
@@ -337,6 +497,10 @@ Glancing angle 10 degrees, the reflected ray turns through 20 degrees, plate at 
 
 In January 1915 the book father and son had written together, X Rays and Crystal Structure, was about to come out. The preface was written by the elder Bragg alone.
 
+![In January 1915 the book father and son had written together, X Rays and Crystal Structure, was about to come out. The preface was written by the elder Bragg alone. He wrote that the book had been delayed by the difficulties of these times. The same circumstances had left him to write this preface alone. He also wrote that he was anxious to make one point clear: the reflection idea was his son's.](/content/images/2026/12/nobel-1915/1915-41-C33a.gif)
+
+*Figure 41. In January 1915 the book father and son had written together, X Rays and Crystal Structure, was about to come out. The preface was written by the elder Bragg alone. He wrote that the book had been delayed by the difficulties of these times. The same circumstances had left him to write this preface alone. He also wrote that he was anxious to make one point clear: the reflection idea was his son's.*
+
 The book is titled X Rays and Crystal Structure, published in London by G. Bell. On the title page the elder Bragg's title is still "Cavendish Professor of Physics" at the University of Leeds. Page vi: "In this little book my son and I have first made an attempt to set out the chief facts and principles relating to X-rays and to crystals".
 
 He wrote that the book had been delayed by the difficulties of these times. The same circumstances had left him to write this preface alone.
@@ -353,9 +517,17 @@ The younger Bragg's 1962 recollection: "I was called to the War Office and told 
 
 He later wrote that he would never forget the thrill of first seeing the recorder in the dugout barely respond to the sound of a shell flying over, and then respond strongly when the report of the gun arrived.
 
+![He later wrote that he would never forget the thrill of first seeing the recorder in the dugout barely respond to the sound of a shell flying over, and then respond strongly when the report of the gun arrived.](/content/images/2026/12/nobel-1915/1915-42-C16.gif)
+
+*Figure 42. He later wrote that he would never forget the thrill of first seeing the recorder in the dugout barely respond to the sound of a shell flying over, and then respond strongly when the report of the gun arrived.*
+
 The "he" here is the younger Bragg. His words: "I shall never forget the thrill when we first saw the recording apparatus in our dugout paying almost no attention to the 'shell-wave' … but giving a powerful response when the real report of the gun reached it."
 
 Among that year's nominations, the first choice of Arrhenius, a member of the Nobel Committee for Physics, was Moseley, the young man who had done similar experiments with Darwin. Using the Braggs' reflection method, he had put the elements in order by atomic number.
+
+![Among that year's nominations, the first choice of Arrhenius, a member of the Nobel Committee for Physics, was Moseley, the young man who had done similar experiments with Darwin. Using the Braggs' reflection method, he had put the elements in order by atomic number.](/content/images/2026/12/nobel-1915/1915-43-C34a.gif)
+
+*Figure 43. Among that year's nominations, the first choice of Arrhenius, a member of the Nobel Committee for Physics, was Moseley, the young man who had done similar experiments with Darwin. Using the Braggs' reflection method, he had put the elements in order by atomic number.*
 
 In nomination no. 4-1 of the archive, Arrhenius nominated three people, the elder Bragg, Darwin and Moseley, with the note: "First choice: Either H.G.J. Moseley alone or a division between H.G.J. Moseley, W.H. Bragg and C.G. Darwin. Second choice: H. Deslandres and G.E. Hale, divided". The same year he also nominated the elder Bragg for the chemistry prize. Arrhenius has appeared in this series in the 1902, 1908 and 1909 episodes. Moseley's work ordering the atomic numbers with the reflection method was published in the Philosophical Magazine in December 1913 and April 1914 (vol. 26, pp. 1024–1034, and vol. 27, pp. 703–713; Crossref records looked up by Gauss).
 
@@ -365,9 +537,17 @@ The obituary in Nature vol. 96, p. 33 (9 September 1915): "death in action at th
 
 The war also cut the nominations by more than half: in 1915 there were only 18. The elder Bragg was nominated 4 times, the younger Bragg only twice.
 
+![The war also cut the nominations by more than half: in 1915 there were only 18. The elder Bragg was nominated 4 times, the younger Bragg only twice.](/content/images/2026/12/nobel-1915/1915-44-C17.gif)
+
+*Figure 44. The war also cut the nominations by more than half: in 1915 there were only 18. The elder Bragg was nominated 4 times, the younger Bragg only twice.*
+
 Numbers of nominations: 39 in 1913, 38 in 1914, 18 in 1915 (in the archive, nos. 4 and 5 are each split into two entries). Counted by nominee, the elder Bragg was nominated 4 times (no. 2 Meyer, no. 3 Richards, no. 4-1 Arrhenius, no. 5-1 Bumstead), Laue 3 times, Hale 3 times, the younger Bragg 2 times (no. 3, no. 5-1), and Planck 2 times. Only these two entries name both father and son. Richards's note is "The nomination was divided between W.H. Bragg and W.L. Bragg.", and Bumstead's is "First choice: Either M. von Laue alone or a division between M. von Laue, W.H. Bragg and W.L. Bragg. Second choice: M. Planck". In his whole life the younger Bragg was nominated for the physics prize only these 2 times.
 
 On 12 November 1915 the Academy decided to divide that year's prize equally between the Braggs, father and son. Only the day before, it had given Laue the 1914 prize, delayed by a year.
+
+![On 12 November 1915 the Academy decided to divide that year's prize equally between the Braggs, father and son. Only the day before, it had given Laue the 1914 prize, delayed by a year. The diploma is dated 1 June 1916. The prizes of these years were all awarded without any ceremony.](/content/images/2026/12/nobel-1915/1915-45-C35a.gif)
+
+*Figure 45. On 12 November 1915 the Academy decided to divide that year's prize equally between the Braggs, father and son. Only the day before, it had given Laue the 1914 prize, delayed by a year. The diploma is dated 1 June 1916. The prizes of these years were all awarded without any ceremony.*
 
 The French text of the diploma (Les Prix Nobel en 1914–1918, p. 133; Gauss looked at the page image): "L'Académie Royale des Sciences de Suède dans sa séance du 12 novembre 1915, a décidé … de remettre la moitié du prix de l'année 1915 … à WILLIAM HENRY BRAGG", "Le diplôme de M. William Lawrence Bragg a la même rédaction que le précédant." Page 8 of the same volume says at its start that the 1915 prize was given to the Braggs "le jour suivant" (the page before it is missing from this scan). The Swedish heading says "tilldelades den 11 och 12 november", giving both days. Page 23 of Granqvist's account in the English version prints the year as "1919", which is a misprint.
 
@@ -377,11 +557,19 @@ The note on p. 5 of the same volume: a royal decree of 3 November 1914 postponed
 
 There was no presentation speech, only an account written by Granqvist, chairman of the Nobel Committee for Physics. He wrote that it was the younger Bragg who found the phenomenon could be treated as a reflection, and that the spectrometer had been built by the elder Bragg.
 
+![There was no presentation speech, only an account written by Granqvist, chairman of the Nobel Committee for Physics. He wrote that it was the younger Bragg who found the phenomenon could be treated as a reflection, and that the spectrometer had been built by the elder Bragg. The younger Bragg heard the news at the front in Belgium.](/content/images/2026/12/nobel-1915/1915-46-C33b.gif)
+
+*Figure 46. There was no presentation speech, only an account written by Granqvist, chairman of the Nobel Committee for Physics. He wrote that it was the younger Bragg who found the phenomenon could be treated as a reflection, and that the spectrometer had been built by the elder Bragg. The younger Bragg heard the news at the front in Belgium.*
+
 The first sentence of the "Award ceremony speech" page on the website is "The following account of the work of the Braggs is by Professor G. Granqvist, Chairman of the Nobel Committee for Physics". The two sentences in the original: "It was consequently a discovery of epoch-making significance when W.L. Bragg found out that the phenomenon could be treated mathematically as a reflection by the successive parallel planes", "The instrument requisite for the said purpose, the so-called X-ray spectrometer, was constructed by Professor W.H. Bragg, W.L. Bragg's father".
 
 The younger Bragg heard the news at the front in Belgium.
 
 On 1 June 1920, Stockholm held the delayed ceremony, the one from the last episode at which not a single member of the royal family was present. Neither father nor son went. The British physicist Barkla, the one who in the last episode said the Academy recognizes no nationality, explained for them at the banquet that the elder Bragg already had several engagements he could not break, and that the younger Bragg's invitation had arrived too late for him to get ready.
+
+![On 1 June 1920, Stockholm held the delayed ceremony, the one from the last episode at which not a single member of the royal family was present. Neither father nor son went. The British physicist Barkla, the one who in the last episode said the Academy recognizes no nationality, explained for them at the banquet that the elder Bragg already had several engagements he could not break, and that the younger Bragg's invitation had arrived too late for him to get ready. The younger Bragg himself said two years later that a series of unfortunate circumstances had made it impossible for him to accept the invitation.](/content/images/2026/12/nobel-1915/1915-47-C35b.gif)
+
+*Figure 47. On 1 June 1920, Stockholm held the delayed ceremony, the one from the last episode at which not a single member of the royal family was present. Neither father nor son went. The British physicist Barkla, the one who in the last episode said the Academy recognizes no nationality, explained for them at the banquet that the elder Bragg already had several engagements he could not break, and that the younger Bragg's invitation had arrived too late for him to get ready. The younger Bragg himself said two years later that a series of unfortunate circumstances had made it impossible for him to accept the invitation.*
 
 Barkla's banquet speech that evening (website): "When the invitation came to hand Professor Sir W.H. Bragg had already entered into several important engagements which could not conveniently be cancelled, and unfortunately Professor W.L. Bragg did not receive his invitation until too late to make preparations for the journey." Gullstrand's speech of welcome the same evening: "Only Messrs von Laue, Willstätter and Barkla have responded to our invitation to see them here to-day." The ceremony was held at five o'clock that afternoon in the great hall of the Academy of Music. The Crown Princess had died on 1 May, and no member of the royal family attended (Les Prix Nobel en 1919–1920).
 
@@ -417,9 +605,17 @@ VdK p. 276: "Father had reported some of their joint work in two letters to Natu
 
 In the same lecture he also spoke of Moseley. The war cut Moseley's brilliant career short at its outset.
 
+![In the same lecture he also spoke of Moseley. The war cut Moseley's brilliant career short at its outset.](/content/images/2026/12/nobel-1915/1915-48-C34b.gif)
+
+*Figure 48. In the same lecture he also spoke of Moseley. The war cut Moseley's brilliant career short at its outset.*
+
 Page 376: "Moseley's death in the war cut short his brilliant career at its outset."
 
 He said that the smallest scale a microscope can see is limited by the wavelength of light. With X-rays, whose wavelength is so short, this scale shrank ten thousand times at one step, and we are really looking into the inside of the molecule and the atom.
+
+![He said that the smallest scale a microscope can see is limited by the wavelength of light. With X-rays, whose wavelength is so short, this scale shrank ten thousand times at one step, and we are really looking into the inside of the molecule and the atom.](/content/images/2026/12/nobel-1915/1915-49-C18.gif)
+
+*Figure 49. He said that the smallest scale a microscope can see is limited by the wavelength of light. With X-rays, whose wavelength is so short, this scale shrank ten thousand times at one step, and we are really looking into the inside of the molecule and the atom.*
 
 Pages 377–378: "The study of structure by means of a microscope is limited by the coarseness of the light", "this limit of minuteness has at one step been decreased ten thousand times", "We are actually looking into the interior of the molecule and the atom with this fine-grained form of light." The ten thousand times is a round figure he gave himself; the lecture does not say how it was worked out.
 
@@ -433,6 +629,10 @@ The facts page on the website says 12 March, the last sentence of the biography 
 
 The younger Bragg later led the Cavendish Laboratory in Cambridge. In the 1960s he nominated Perutz, Kendrew and Hodgkin, and also Watson, Crick and Wilkins.
 
+![The younger Bragg later led the Cavendish Laboratory in Cambridge. In the 1960s he nominated Perutz, Kendrew and Hodgkin, and also Watson, Crick and Wilkins. With X-rays these younger scientists saw the structures of proteins, of DNA, and of penicillin and vitamin B12.](/content/images/2026/12/nobel-1915/1915-50-C37.gif)
+
+*Figure 50. The younger Bragg later led the Cavendish Laboratory in Cambridge. In the 1960s he nominated Perutz, Kendrew and Hodgkin, and also Watson, Crick and Wilkins. With X-rays these younger scientists saw the structures of proteins, of DNA, and of penicillin and vitamin B12.*
+
 The website biography gives him as "Cavendish Professor of Experimental Physics, Cambridge, from 1938 to 1953". In the nomination archive he appears as a nominator 24 times in all. Among these, for the physics prize he nominated Perutz, Kendrew and Hodgkin in 1960 and 1961, and for the chemistry prize he nominated Watson, Crick and Wilkins in 1960, Perutz and Kendrew in 1961 and 1963, and Hodgkin in 1963 and 1964.
 
 With X-rays these younger scientists saw the structures of proteins, of DNA, and of penicillin and vitamin B12.
@@ -440,6 +640,10 @@ With X-rays these younger scientists saw the structures of proteins, of DNA, and
 The citations of the three prizes: chemistry 1962, Perutz and Kendrew, "for their studies of the structures of globular proteins". Physiology or medicine 1962, Crick, Watson and Wilkins, "for their discoveries concerning the molecular structure of nucleic acids and its significance for information transfer in living material". Chemistry 1964, Hodgkin, "for her determinations by X-ray techniques of the structures of important biochemical substances". Only Hodgkin's citation names X-rays. DNA was studied with X-ray photographs of fibers, not of single crystals, so the narration says only "with X-rays".
 
 Today, about eight in ten of the structures in the Protein Data Bank were still worked out by shining X-rays on crystals.
+
+![Today, about eight in ten of the structures in the Protein Data Bank were still worked out by shining X-rays on crystals. But of the structures added in 2025, four in ten were already worked out with the electron microscope. Bragg's law itself is written today just as it was in 1913, and when crystallography describes how a set of planes diffracts, it still uses this condition.](/content/images/2026/12/nobel-1915/1915-51-C19.gif)
+
+*Figure 51. Today, about eight in ten of the structures in the Protein Data Bank were still worked out by shining X-rays on crystals. But of the structures added in 2025, four in ten were already worked out with the electron microscope. Bragg's law itself is written today just as it was in 1913, and when crystallography describes how a set of planes diffracts, it still uses this condition.*
 
 The search API of the Protein Data Bank (RCSB PDB), queried by Gauss on 21 December 2026: of all 264,433 experimental structures in the bank, 210,198 are X-ray, about eight in ten (79.5 %). Counting proteins only, 186,603 of 226,505 are X-ray, 82.4 %. X-ray here includes hybrid methods such as X-ray plus neutron.
 
@@ -453,6 +657,10 @@ Bragg's law itself is written today just as it was in 1913, and when crystallogr
 
 The method of getting wavelengths from crystal spacings was later corrected too. In 1931 X-ray wavelengths were measured directly with a ruled grating, and the values found from crystals turned out to be about two parts in a thousand too small.
 
+![The method of getting wavelengths from crystal spacings was later corrected too. In 1931 X-ray wavelengths were measured directly with a ruled grating, and the values found from crystals turned out to be about two parts in a thousand too small.](/content/images/2026/12/nobel-1915/1915-52-C38.gif)
+
+*Figure 52. The method of getting wavelengths from crystal spacings was later corrected too. In 1931 X-ray wavelengths were measured directly with a ruled grating, and the values found from crystals turned out to be about two parts in a thousand too small.*
+
 The 1931 work is Bearden's, Physical Review vol. 37, pp. 1210–1229. Gauss read the table in the abstract: the grating values are larger than the crystal values by 0.217 % to 0.224 %. For example, the Kα line of copper goes from 1.53838 Å to 1.54172 Å, and 1.54172 ÷ 1.53838 = 1.00217. The main text was not seen. The crystal values here are the later precision scale based on calcite, not the numbers computed from rock salt in 1913. The abstract does not say where the difference lies, so no cause is given here.
 
 At the end of his 1922 lecture, the younger Bragg said he wished there were more contributions of his own that he could have described, to justify the honor the Academy had paid him, but the war had interrupted work for so many years.
@@ -462,6 +670,10 @@ Page 382: "I wish that there were more contributions of my own to this subject w
 Laue and the Bragg father and son, like countless ordinary people, had their lives changed by that world war. Compared with many ordinary people, these scientists we remember were luckier, but the wounds the war left on them deserve to be faced as well.
 
 Science is objective and rigorous, but scientists are living people, one by one, people just like you and me.
+
+![Science is objective and rigorous, but scientists are living people, one by one, people just like you and me.](/content/images/2026/12/nobel-1915/1915-53-C23c.gif)
+
+*Figure 53. Science is objective and rigorous, but scientists are living people, one by one, people just like you and me.*
 
 This is the story of the 1915 Nobel Prize in Physics.
 
