@@ -11,6 +11,10 @@ seriesOrder: 16
 excerpt: "Between 1904 and 1911, the British physicist Charles Glover Barkla used a few sheets of paper, a few sheets of aluminum and gold-leaf electroscopes to measure three things. The rays given off by an X-ray tube are partly polarized. From how much is scattered, one can count how many electrons there are in a light atom. Every element, when struck by X-rays, gives off a kind of ray of its own, and these fall into two groups by hardness, which he called K and L."
 ---
 
+**Companion video (YouTube)**: original English narration, switchable Chinese dubbing, Chinese and English subtitles
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/pBtbEroSW7s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="One Nomination, One Prize: Charles Barkla | Nobel Physics 1917"></iframe>
+
 > The starting point of this series is a teacher of mine. He is always willing to share something with everyone on WeChat Moments.
 >
 > I am not an expert, nor a professor, just a person who likes science. In the age of artificial intelligence I often feel lost, but I have not given up the things I love.

@@ -11,6 +11,10 @@ seriesOrder: 16
 excerpt: "1904 年到 1911 年，英国物理学家巴克拉用几片纸、几片铝和金箔验电器，量出了三件事。X 射线管发出的射线有一部分是偏振的。从散射的多少，可以数出一个轻原子里有几个电子。每种元素被 X 射线照到，会发出自己特有的一种射线，按软硬分成两组，他叫它们 K 和 L。"
 ---
 
+**配套视频（YouTube）**：英文原声，可切换中文配音，中英字幕
+
+<iframe width="200" height="113" src="https://www.youtube.com/embed/pBtbEroSW7s?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen title="One Nomination, One Prize: Charles Barkla | Nobel Physics 1917"></iframe>
+
 > 这个系列的起点，是我的一位老师。他总愿意在朋友圈里和大家分享点什么。
 >
 > 我不是专家，也不是教授，只是一个喜欢科学的人。在人工智能的时代里，我常常感到迷茫，但我没有放弃自己热爱的事。
